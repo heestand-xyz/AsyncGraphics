@@ -20,6 +20,10 @@ extension Graphic3D {
     }
     
     public static func texture(_ texture: MTLTexture) throws -> Graphic3D {
+        try self.texture(texture, colorSpace: .sRGB)
+    }
+
+    public static func texture(_ texture: MTLTexture, colorSpace: TMColorSpace) throws -> Graphic3D {
         
         guard texture.textureType == .type3D else {
             throw Texture3DError.unsupportedType
@@ -27,6 +31,6 @@ extension Graphic3D {
         
         let bits = try TMBits(texture: texture)
         
-        return Graphic3D(name: "Texture", texture: texture, bits: bits, colorSpace: .sRGB)
+        return Graphic3D(name: "Texture", texture: texture, bits: bits, colorSpace: colorSpace)
     }
 }
