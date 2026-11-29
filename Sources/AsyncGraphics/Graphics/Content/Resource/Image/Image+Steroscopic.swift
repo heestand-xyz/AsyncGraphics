@@ -21,6 +21,7 @@ extension Graphic {
         case imageNotFound
         case stereoscopicResolutionMismatch
         case failedToCreateStereoImage
+        case invalidCalibration
         case failedToFinializeStereoImage
         var errorDescription: String? {
             switch self {
@@ -40,6 +41,8 @@ extension Graphic {
                 "AsyncGraphics: Image not found."
             case .stereoscopicResolutionMismatch:
                 "AsyncGraphics: Stereoscopic resolution mismatch."
+            case .invalidCalibration:
+                "Use a positive baseline, a horizontal field of view between 0 and 180 degrees, and a disparity adjustment between -1 and 1."
             case .failedToCreateStereoImage:
                 "AsyncGraphics: Failed to create stereo image."
             case .failedToFinializeStereoImage:
@@ -52,10 +55,18 @@ extension Graphic {
     public static func stereoscopicImageData(
         leftGraphic: Graphic,
         rightGraphic: Graphic,
-        spatialMetadata: SpatialGraphicMetadata = .default
+        spatialMetadata: SpatialGraphicMetadata? = .default,
+        preserveAlpha: Bool = false
     ) async throws -> Data {
         guard leftGraphic.resolution == rightGraphic.resolution else {
             throw StereoscopicError.stereoscopicResolutionMismatch
+        }
+        if let spatialMetadata {
+            guard spatialMetadata.baselineInMillimeters.isFinite, spatialMetadata.baselineInMillimeters > 0,
+                  spatialMetadata.horizontalFOV > 0, spatialMetadata.horizontalFOV < 180,
+                  (-1...1).contains(spatialMetadata.disparityAdjustment) else {
+                throw StereoscopicError.invalidCalibration
+            }
         }
         let leftCGImage = try await leftGraphic.cgImage
         let rightCGImage = try await rightGraphic.cgImage
@@ -65,7 +76,7 @@ extension Graphic {
         let data = NSMutableData()
         guard let destination = CGImageDestinationCreateWithData(
             data,
-            UTType.heic.description as CFString,
+            UTType.heic.identifier as CFString,
             2,
             destinationProperties as CFDictionary
         ) else {
@@ -77,6 +88,7 @@ extension Graphic {
             stereoscopicProperties(
                 isLeft: true,
                 with: spatialMetadata,
+                preserveAlpha: preserveAlpha,
                 at: leftGraphic.resolution
             ) as CFDictionary
         )
@@ -86,6 +98,7 @@ extension Graphic {
             stereoscopicProperties(
                 isLeft: false,
                 with: spatialMetadata,
+                preserveAlpha: preserveAlpha,
                 at: rightGraphic.resolution
             ) as CFDictionary
         )
@@ -97,9 +110,19 @@ extension Graphic {
     
     private static func stereoscopicProperties(
         isLeft: Bool,
-        with spatialMetadata: SpatialGraphicMetadata,
+        with spatialMetadata: SpatialGraphicMetadata?,
+        preserveAlpha: Bool,
         at resolution: CGSize
     ) -> [CFString: Any] {
+        var group: [CFString: Any] = [
+            kCGImagePropertyGroupIndex: 0,
+            kCGImagePropertyGroupType: kCGImagePropertyGroupTypeStereoPair,
+            (isLeft ? kCGImagePropertyGroupImageIsLeftImage : kCGImagePropertyGroupImageIsRightImage): true
+        ]
+        guard let spatialMetadata else {
+            return [kCGImagePropertyGroups: group, kCGImagePropertyHasAlpha: preserveAlpha]
+        }
+        group[kCGImagePropertyGroupImageDisparityAdjustment] = Int(spatialMetadata.disparityAdjustment * 10_000)
         let identityRotation: [Double] = [
             1, 0, 0,
             0, 1, 0,
@@ -111,12 +134,7 @@ extension Graphic {
         let position = isLeft ? leftPosition : rightPosition
         let intrinsics = intrinsics(fov: spatialMetadata.horizontalFOV, at: resolution)
         return [
-            kCGImagePropertyGroups: [
-                kCGImagePropertyGroupIndex: 0,
-                kCGImagePropertyGroupType: kCGImagePropertyGroupTypeStereoPair,
-                (isLeft ? kCGImagePropertyGroupImageIsLeftImage : kCGImagePropertyGroupImageIsRightImage): true,
-                kCGImagePropertyGroupImageDisparityAdjustment: spatialMetadata.disparityAdjustment
-            ],
+            kCGImagePropertyGroups: group,
             kCGImagePropertyHEIFDictionary: [
                 kIIOMetadata_CameraExtrinsicsKey: [
                     kIIOCameraExtrinsics_Position: position,
@@ -127,7 +145,7 @@ extension Graphic {
                     kIIOCameraModel_ModelType: kIIOCameraModelType_SimplifiedPinhole
                 ]
             ],
-            kCGImagePropertyHasAlpha: false
+            kCGImagePropertyHasAlpha: preserveAlpha
         ]
     }
     
@@ -165,8 +183,7 @@ extension Graphic {
             return false
         }
         guard let stereoGroup = groups.first(where: {
-            let groupType = $0[kCGImagePropertyGroupType] as! CFString
-            return groupType == kCGImagePropertyGroupTypeStereoPair
+            ($0[kCGImagePropertyGroupType] as? String) == (kCGImagePropertyGroupTypeStereoPair as String)
         }) else {
             return false
         }
@@ -255,8 +272,7 @@ extension Graphic {
             throw StereoscopicError.imageGroupsNotFound
         }
         guard let stereoGroup = groups.first(where: {
-            let groupType = $0[kCGImagePropertyGroupType] as! CFString
-            return groupType == kCGImagePropertyGroupTypeStereoPair
+            ($0[kCGImagePropertyGroupType] as? String) == (kCGImagePropertyGroupTypeStereoPair as String)
         }) else {
             throw StereoscopicError.imageStereoPairNotFound
         }
