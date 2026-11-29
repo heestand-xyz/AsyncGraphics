@@ -5,7 +5,7 @@
 //  Created by Anton Heestand on 2025-05-01.
 //
 
-public struct SpatialGraphicMetadata: Sendable {
+public struct SpatialGraphicMetadata: Hashable, Sendable {
     
     public static let `default` = SpatialGraphicMetadata()
     
