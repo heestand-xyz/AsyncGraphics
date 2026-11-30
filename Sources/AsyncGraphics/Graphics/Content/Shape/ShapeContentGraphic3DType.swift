@@ -16,15 +16,15 @@ extension ShapeContentGraphic3DType {
     public var symbolName: String {
         switch self {
         case .sphere:
-            "circle"
+            "rotate.3d"
         case .box:
-            "square"
+            "cube"
         case .cylinder:
-            "capsule.portrait"
+            "cylinder"
         case .torus:
-            "circle.circle"
+            "torus"
         case .cone:
-            "triangle"
+            "cone"
         case .tetrahedron:
             "triangle"
         }

@@ -17,7 +17,7 @@ extension SpaceEffectGraphic3DType {
         case .edge:
             "square"
         case .transform:
-            "arrow.up.left.and.down.right.and.arrow.up.right.and.down.left"
+            "move.3d"
         }
     }
 }

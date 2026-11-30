@@ -24,7 +24,7 @@ extension ShapeContentGraphicType {
         case .star:
             "star"
         case .arc:
-            "triangle"
+            "gauge.open"
         case .line:
             "line.diagonal"
         }
