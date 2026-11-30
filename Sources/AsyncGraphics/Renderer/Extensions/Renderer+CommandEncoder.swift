@@ -9,6 +9,7 @@ extension Renderer {
     
     static func commandEncoder(
         texture: MTLTexture,
+        secondaryColorTexture: MTLTexture? = nil,
         depthTexture: MTLTexture? = nil,
         stencil: Bool = false,
         clearColor: PixelColor = .clear,
@@ -16,6 +17,12 @@ extension Renderer {
     ) throws -> MTLRenderCommandEncoder {
         let renderPassDescriptor = MTLRenderPassDescriptor()
         renderPassDescriptor.colorAttachments[0].texture = texture
+        if let secondaryColorTexture {
+            let attachment = renderPassDescriptor.colorAttachments[1]!
+            attachment.texture = secondaryColorTexture
+            attachment.loadAction = .dontCare
+            attachment.storeAction = .store
+        }
         renderPassDescriptor.colorAttachments[0].loadAction = .clear
         renderPassDescriptor.colorAttachments[0].clearColor = MTLClearColor(red: clearColor.red, green: clearColor.green, blue: clearColor.blue, alpha: clearColor.opacity)
         if let depthTexture: MTLTexture {

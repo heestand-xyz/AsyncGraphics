@@ -47,7 +47,8 @@ extension Renderer {
                 depth: options.depth,
                 stencil: options.stencil,
                 bits: bits,
-                sampleCount: sampleCount
+                sampleCount: sampleCount,
+                secondaryColorFormat: options.secondaryColorTexture?.pixelFormat
             )))
         }
 

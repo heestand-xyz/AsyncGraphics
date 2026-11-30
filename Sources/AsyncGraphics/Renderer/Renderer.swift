@@ -424,6 +424,7 @@ public struct Renderer {
             if !is3D {
                 let renderCommandEncoder: MTLRenderCommandEncoder = try self.commandEncoder(
                     texture: targetTexture,
+                    secondaryColorTexture: options.secondaryColorTexture,
                     depthTexture: depthTexture,
                     clearColor: options.clearColor,
                     commandBuffer: commandBuffer)

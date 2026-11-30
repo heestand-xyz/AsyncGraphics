@@ -14,6 +14,7 @@ extension Renderer {
         let stencil: Bool
         let bits: TMBits
         let sampleCount: Int
+        var secondaryColorFormat: MTLPixelFormat? = nil
     }
         
     struct Pipeline3DProxy: Hashable {
@@ -50,7 +51,8 @@ extension Renderer {
             depth: proxy.depth,
             stencil: proxy.stencil,
             bits: proxy.bits,
-            sampleCount: proxy.sampleCount
+            sampleCount: proxy.sampleCount,
+            secondaryColorFormat: proxy.secondaryColorFormat
         )
         
         if optimization.contains(.cachePipelineState) {
@@ -67,13 +69,17 @@ extension Renderer {
         depth: Bool = false,
         stencil: Bool = false,
         bits: TMBits,
-        sampleCount: Int = 1
+        sampleCount: Int = 1,
+        secondaryColorFormat: MTLPixelFormat? = nil
     ) throws -> MTLRenderPipelineState {
         let pipeline = MTLRenderPipelineDescriptor()
         pipeline.label = "AsyncGraphics Render Pipeline"
         pipeline.fragmentFunction = fragmentFunction
         pipeline.vertexFunction = vertexFunction
         pipeline.rasterSampleCount = sampleCount
+        if let secondaryColorFormat {
+            pipeline.colorAttachments[1].pixelFormat = secondaryColorFormat
+        }
         pipeline.colorAttachments[0].pixelFormat = bits.metalPixelFormat()
         pipeline.colorAttachments[0].isBlendingEnabled = true
         if depth {

@@ -18,6 +18,7 @@ extension Renderer {
         var stencil: Bool = false
         var sampleCount: Int = 1
         var targetSourceTexture: Bool = false
+        var secondaryColorTexture: MTLTexture? = nil
         var overrideUniformArrayMaxLimit: Int? = nil
     }
 }
