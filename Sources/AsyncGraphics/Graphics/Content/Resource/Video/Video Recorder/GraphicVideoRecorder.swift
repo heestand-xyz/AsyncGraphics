@@ -213,7 +213,16 @@ public actor GraphicVideoRecorder: GraphicVideoRecordable {
         let pixelBuffer: CVPixelBuffer = try TextureMap.pixelBuffer(
             texture: graphic.texture
         )
-        
+
+        while !av.input.isReadyForMoreMediaData {
+            guard recording, !stopping, self.av?.writer === av.writer else { throw CancellationError() }
+            guard av.writer.status == .writing else {
+                throw RecordError.badWriterState(av.writer.status.rawValue, av.writer.error?.localizedDescription)
+            }
+            try await Task.sleep(for: .milliseconds(2))
+        }
+        try Task.checkCancellation()
+        guard recording, !stopping, self.av?.writer === av.writer else { throw CancellationError() }
         guard av.adaptor.append(pixelBuffer, withPresentationTime: time) else {
             throw RecordError.appendFailed
         }
@@ -249,10 +258,6 @@ public actor GraphicVideoRecorder: GraphicVideoRecordable {
             throw RecordError.noFramesRecorded
         }
         
-        guard av.input.isReadyForMoreMediaData else {
-            throw RecordError.isNotReadyForMoreMediaData
-        }
-        
         guard av.writer.status != .failed else {
             throw RecordError.writerFailed
         }
@@ -267,6 +272,9 @@ public actor GraphicVideoRecorder: GraphicVideoRecordable {
             }
         }
         
+        guard av.writer.status == .completed else {
+            throw RecordError.badWriterState(av.writer.status.rawValue, av.writer.error?.localizedDescription)
+        }
         return av.url
     }
     
