@@ -120,17 +120,13 @@ struct ImageFileRoundTripTests {
         #expect(difference < 0.001, "difference was \(difference)")
     }
 
-    @Test("EXR: translucent pixels lose their premultiplied alpha")
-    func exrLosesPremultipliedAlpha() async throws {
+    @Test("EXR: translucent pixels retain their premultiplied alpha")
+    func exrPreservesPremultipliedAlpha() async throws {
         let graphic: Graphic = try Self.translucentGraphic()
         let loaded: Graphic = try await Graphic.image(data: try await graphic.exrData)
 
-        /// `OpenEXR` stores straight alpha, colors are divided by their alpha when written
-        /// and are not multiplied back in when read, so translucent pixels come back brighter.
         let difference: Float = try await Self.maximumDifference(graphic, loaded)
-        withKnownIssue("Straight alpha is not premultiplied when an image is loaded") {
-            #expect(difference < 0.001, "difference was \(difference)")
-        }
+        #expect(difference < 0.001, "difference was \(difference)")
     }
 
     @Test("PNG: translucent pixels lose their premultiplied alpha")
@@ -138,7 +134,6 @@ struct ImageFileRoundTripTests {
         let graphic: Graphic = try Self.translucentGraphic()
         let loaded: Graphic = try await Graphic.image(data: try await graphic.pngData)
 
-        /// `PNG` stores straight alpha, with the same loss as `OpenEXR`.
         let difference: Float = try await Self.maximumDifference(graphic, loaded)
         withKnownIssue("Straight alpha is not premultiplied when an image is loaded") {
             #expect(difference < 0.001, "difference was \(difference)")
