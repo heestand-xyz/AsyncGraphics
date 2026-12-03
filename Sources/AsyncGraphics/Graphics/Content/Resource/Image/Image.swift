@@ -160,21 +160,27 @@ extension Graphic {
         }
         
         let data = try Data(contentsOf: url)
-        
-        guard let image = TMImage(data: data) else {
-            throw ImageError.imageNotFound
-        }
-        
-        return try await .image(image, options: options)
+        return try await decodedImage(data: data, options: options, decodingError: .imageNotFound)
     }
     
     public static func image(
         data: Data,
         options: ImageOptions = .default
     ) async throws -> Graphic {
-        
+        try await decodedImage(data: data, options: options, decodingError: .imageDataCorrupt)
+    }
+
+    private static func decodedImage(
+        data: Data,
+        options: ImageOptions,
+        decodingError: ImageError
+    ) async throws -> Graphic {
+        if options.contains(.colorCorrection),
+           let hdrImage: CIImage = try hdrHEIFImage(data: data, options: options) {
+            return try await linearHDRGraphic(from: hdrImage, name: "Image")
+        }
         guard let image = TMImage(data: data) else {
-            throw ImageError.imageDataCorrupt
+            throw decodingError
         }
         
         return try await .image(image, options: options)
