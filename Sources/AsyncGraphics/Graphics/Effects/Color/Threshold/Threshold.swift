@@ -8,6 +8,7 @@ import PixelColor
 extension Graphic {
     
     private struct ThresholdUniforms: Uniforms {
+        let premultiply: Bool
         let fraction: Float
         let foregroundColor: ColorUniform
         let backgroundColor: ColorUniform
@@ -25,6 +26,7 @@ extension Graphic {
             shader: .name("threshold"),
             graphics: [self],
             uniforms: ThresholdUniforms(
+                premultiply: options.premultiply,
                 fraction: Float(fraction),
                 foregroundColor: color.uniform,
                 backgroundColor: backgroundColor.uniform

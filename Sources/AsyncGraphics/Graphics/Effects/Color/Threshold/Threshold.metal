@@ -12,6 +12,7 @@ struct VertexOut {
 };
 
 struct Uniforms {
+    bool premultiply;
     float fraction;
     packed_float4 foregroundColor;
     packed_float4 backgroundColor;
@@ -34,5 +35,12 @@ fragment float4 threshold(VertexOut out [[stage_in]],
         value = 1.0;
     }
     
-    return mix(uniforms.backgroundColor, uniforms.foregroundColor, value);
+    float4 background = uniforms.backgroundColor;
+    float4 foreground = uniforms.foregroundColor;
+    if (uniforms.premultiply) {
+        background.rgb *= background.a;
+        foreground.rgb *= foreground.a;
+    }
+    
+    return mix(background, foreground, value);
 }
