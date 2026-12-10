@@ -8,8 +8,9 @@ using namespace metal;
 
 struct Uniforms {
     bool premultiply;
-    float4 backgroundColor;
-    float4 foregroundColor;
+    // Match Swift ColorUniform's four Float fields (4-byte alignment).
+    packed_float4 backgroundColor;
+    packed_float4 foregroundColor;
 };
 
 kernel void colorMap3d(const device Uniforms& uniforms [[ buffer(0) ]],
