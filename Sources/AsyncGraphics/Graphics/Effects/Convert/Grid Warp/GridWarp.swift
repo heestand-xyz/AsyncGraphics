@@ -190,7 +190,12 @@ extension Graphic {
     /// Perspective uses diagonal intersection instead of averaging to determine each quad center.
     ///
     /// When subdivisions are provided a corner pin on each quad will be performed.
-    public func warp(grid: Grid, perspective: Bool = false, subdivisions: Int? = nil) async throws -> Graphic {
+    public func warp(
+        grid: Grid,
+        perspective: Bool = false,
+        subdivisions: Int? = nil,
+        resolution: CGSize? = nil
+    ) async throws -> Graphic {
         try await Renderer.render(
             name: "Grid Warp",
             shader: .passthrough,
@@ -201,6 +206,11 @@ extension Graphic {
                     subdivisions: subdivisions
                 ),
                 type: .triangle
+            ),
+            metadata: Renderer.Metadata(
+                resolution: resolution ?? self.resolution,
+                colorSpace: colorSpace,
+                bits: bits
             )
         )
     }

@@ -16,9 +16,10 @@ extension Graphic {
         perspective: Bool = true,
         subdivisions: Int = 32,
         backgroundColor: PixelColor = .clear,
+        resolution: CGSize? = nil,
         options: EffectOptions = []
     ) async throws -> Graphic {
-       
+        let resolution: CGSize = resolution ?? self.resolution
         var relativeTopLeft: CGPoint = (topLeft ?? .zero) / resolution
         var relativeTopRight: CGPoint = (topRight ?? CGPoint(x: resolution.width, y: 0.0)) / resolution
         var relativeBottomLeft: CGPoint = (bottomLeft ?? CGPoint(x: 0.0, y: resolution.height)) / resolution
@@ -88,6 +89,11 @@ extension Graphic {
             shader: .passthrough,
             graphics: [self],
             vertices: .direct(vertices, type: .triangle),
+            metadata: Renderer.Metadata(
+                resolution: resolution,
+                colorSpace: colorSpace,
+                bits: bits
+            ),
             options: Renderer.Options(
                 clearColor: backgroundColor
             )
