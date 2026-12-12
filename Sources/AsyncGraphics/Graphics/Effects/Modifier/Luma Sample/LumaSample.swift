@@ -11,9 +11,10 @@ extension [Graphic] {
     
     public func lumaSampled(
         with graphic: Graphic,
+        resolution: CGSize? = nil,
         options: Graphic.EffectOptions = []
     ) async throws -> Graphic {
-        try await merge().lumaSampled(with: graphic, options: options)
+        try await merge().lumaSampled(with: graphic, resolution: resolution, options: options)
     }
 }
 
@@ -21,6 +22,7 @@ extension Graphic3D {
 
     public func lumaSampled(
         with graphic: Graphic,
+        resolution: CGSize? = nil,
         options: Graphic.EffectOptions = []
     ) async throws -> Graphic {
         
@@ -32,7 +34,7 @@ extension Graphic3D {
                 self
             ],
             metadata: Renderer.Metadata(
-                resolution: CGSize(width: width, height: height),
+                resolution: resolution ?? CGSize(width: width, height: height),
                 colorSpace: colorSpace,
                 bits: bits
             ),

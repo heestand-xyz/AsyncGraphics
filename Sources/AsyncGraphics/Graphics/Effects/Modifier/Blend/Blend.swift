@@ -81,6 +81,7 @@ extension Graphic {
         blendingMode: BlendMode,
         placement: Placement = .fit,
         alignment: Alignment = .center,
+        referenceResolutions: (main: CGSize, modifier: CGSize)? = nil,
         options: EffectOptions = []
     ) async throws -> Graphic {
         
@@ -100,8 +101,8 @@ extension Graphic {
                 size: .one,
                 horizontalAlignment: alignment.horizontalIndex,
                 verticalAlignment: alignment.verticalIndex,
-                mainResolution: resolution.uniform,
-                modifierResolution: graphic.resolution.uniform
+                mainResolution: (referenceResolutions?.main ?? resolution).uniform,
+                modifierResolution: (referenceResolutions?.modifier ?? graphic.resolution).uniform
             ),
             options: Renderer.Options(
                 addressMode: options.addressMode, 

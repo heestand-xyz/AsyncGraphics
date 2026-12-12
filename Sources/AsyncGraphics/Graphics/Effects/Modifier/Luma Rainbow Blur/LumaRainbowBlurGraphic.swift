@@ -4,7 +4,7 @@ import CoreGraphics
 extension CodableGraphic.Effect.Modifier {
     
     @GraphicMacro
-    public final class LumaRainbowBlur: ModifierEffectGraphicProtocol {
+    public final class LumaRainbowBlur: ModifierEffectGraphicProtocol, PlacedModifierEffectGraphicProtocol {
         
         public var docs: String {
             "Rainbow blur the first graphic based on the second graphic's luminance."
@@ -45,19 +45,22 @@ extension CodableGraphic.Effect.Modifier {
         public func render(
             with graphic: Graphic,
             modifier modifierGraphic: Graphic,
+            geometry: Graphic.ModifierGeometry? = nil,
             options: Graphic.EffectOptions = []
         ) async throws -> Graphic {
+            let resolution: CGSize = geometry?.mainResolution ?? graphic.resolution
            
-            try await graphic.lumaRainbowBlurred(
+            return try await graphic.lumaRainbowBlurred(
                 with: modifierGraphic,
                 type: style.value,
-                radius: radius.value.eval(at: graphic.resolution),
-                position: position.value.eval(at: graphic.resolution),
-                angle: rotation.value.eval(at: graphic.resolution),
-                light: light.value.eval(at: graphic.resolution),
-                lumaGamma: lumaGamma.value.eval(at: graphic.resolution),
-                sampleCount: sampleCount.value.eval(at: graphic.resolution),
+                radius: radius.value.eval(at: resolution),
+                position: position.value.eval(at: resolution),
+                angle: rotation.value.eval(at: resolution),
+                light: light.value.eval(at: resolution),
+                lumaGamma: lumaGamma.value.eval(at: resolution),
+                sampleCount: sampleCount.value.eval(at: resolution),
                 placement: placement.value,
+                geometry: geometry,
                 options: options.union(extendMode.value.options))
         }
         

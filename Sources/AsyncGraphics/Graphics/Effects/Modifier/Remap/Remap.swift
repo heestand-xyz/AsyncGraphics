@@ -14,6 +14,7 @@ extension Graphic {
     
     public func remap(
         with graphic: Graphic,
+        resolution: CGSize? = nil,
         options: EffectOptions = []
     ) async throws -> Graphic {
         
@@ -25,6 +26,7 @@ extension Graphic {
                 self
             ],
             uniforms: RemapUniforms(),
+            metadata: resolution.map { Renderer.Metadata(resolution: $0, colorSpace: graphic.colorSpace, bits: graphic.bits) },
             options: options.spatialRenderOptions
         )
     }

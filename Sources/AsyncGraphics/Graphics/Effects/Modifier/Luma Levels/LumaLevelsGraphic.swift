@@ -5,7 +5,7 @@ import PixelColor
 extension CodableGraphic.Effect.Modifier {
     
     @GraphicMacro
-    public final class LumaLevels: ModifierEffectGraphicProtocol {
+    public final class LumaLevels: ModifierEffectGraphicProtocol, PlacedModifierEffectGraphicProtocol {
         
         public var docs: String {
             "Level the first graphic based on the second graphic's luminance."
@@ -43,21 +43,24 @@ extension CodableGraphic.Effect.Modifier {
         public func render(
             with graphic: Graphic,
             modifier modifierGraphic: Graphic,
+            geometry: Graphic.ModifierGeometry? = nil,
             options: Graphic.EffectOptions = [.edgeStretch]
         ) async throws -> Graphic {
+            let resolution: CGSize = geometry?.mainResolution ?? graphic.resolution
            
-            try await graphic.lumaLevels(
+            return try await graphic.lumaLevels(
                 with: modifierGraphic,
-                brightness: brightness.value.eval(at: graphic.resolution),
-                darkness: darkness.value.eval(at: graphic.resolution),
-                contrast: contrast.value.eval(at: graphic.resolution),
-                gamma: gamma.value.eval(at: graphic.resolution),
-                invert: isInverted.value.eval(at: graphic.resolution),
-                smooth: isSmooth.value.eval(at: graphic.resolution),
-                opacity: opacity.value.eval(at: graphic.resolution),
-                offset: offset.value.eval(at: graphic.resolution),
-                lumaGamma: lumaGamma.value.eval(at: graphic.resolution),
+                brightness: brightness.value.eval(at: resolution),
+                darkness: darkness.value.eval(at: resolution),
+                contrast: contrast.value.eval(at: resolution),
+                gamma: gamma.value.eval(at: resolution),
+                invert: isInverted.value.eval(at: resolution),
+                smooth: isSmooth.value.eval(at: resolution),
+                opacity: opacity.value.eval(at: resolution),
+                offset: offset.value.eval(at: resolution),
+                lumaGamma: lumaGamma.value.eval(at: resolution),
                 placement: placement.value,
+                geometry: geometry,
                 options: options
             )
         }

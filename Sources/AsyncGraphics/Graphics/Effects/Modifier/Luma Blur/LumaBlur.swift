@@ -10,7 +10,8 @@ extension Graphic {
     
     private struct LumaBlurUniforms: Uniforms {
         let type: UInt32
-        let placement: UInt32
+        let modifierUVScale: SizeUniform
+        let aspectRatio: Float
         let count: UInt32
         let radius: Float
         let position: PointUniform
@@ -34,6 +35,7 @@ extension Graphic {
         lumaGamma: CGFloat = 1.0,
         layerCount: Int = 10,
         placement: Placement = .fit,
+        geometry: ModifierGeometry? = nil,
         options: EffectOptions = [.edgeStretch]
     ) async throws -> Graphic {
         if layerCount < 1 { return self }
@@ -47,6 +49,7 @@ extension Graphic {
                 radius: radius,
                 lumaGamma: lumaGamma,
                 placement: placement,
+                geometry: geometry,
                 options: passOptions
             )
             radius /= 2.0
@@ -59,6 +62,7 @@ extension Graphic {
         radius: CGFloat,
         lumaGamma: CGFloat = 1.0,
         placement: Placement = .fit,
+        geometry: ModifierGeometry? = nil,
         options: EffectOptions = [.edgeStretch]
     ) async throws -> Graphic {
         
@@ -69,6 +73,7 @@ extension Graphic {
             lumaGamma: lumaGamma,
             sampleCount: 1,
             placement: placement,
+            geometry: geometry,
             options: options
         )
     }
@@ -162,13 +167,15 @@ extension Graphic {
         lumaGamma: CGFloat = 1.0,
         sampleCount: Int = 100,
         placement: Placement = .fit,
+        geometry: ModifierGeometry? = nil,
         options: EffectOptions = [.edgeStretch]
     ) async throws -> Graphic {
             
-        let relativeRadius: CGFloat = radius / height
+        let canvas: CGSize = geometry?.mainResolution ?? resolution
+        let relativeRadius: CGFloat = radius / canvas.height
        
-        let position: CGPoint = position ?? resolution.asPoint / 2
-        let relativePosition: CGPoint = (position - resolution / 2) / height
+        let position: CGPoint = position ?? canvas.asPoint / 2
+        let relativePosition: CGPoint = (position - canvas / 2) / canvas.height
         
         return try await Renderer.render(
             name: "Luma Blur",
@@ -179,7 +186,8 @@ extension Graphic {
             ],
             uniforms: LumaBlurUniforms(
                 type: type.index,
-                placement: placement.index,
+                modifierUVScale: placement.modifierUVScale(main: self, modifier: graphic, geometry: geometry),
+                aspectRatio: Float(canvas.width / canvas.height),
                 count: UInt32(sampleCount),
                 radius: Float(relativeRadius),
                 position: relativePosition.uniform,
@@ -187,6 +195,7 @@ extension Graphic {
                 lumaGamma: Float(lumaGamma),
                 pureAlpha: options.contains(.pureAlpha) ? 1 : 0
             ),
+            metadata: geometry?.metadata(for: self),
             options: options.spatialRenderOptions
         )
     }

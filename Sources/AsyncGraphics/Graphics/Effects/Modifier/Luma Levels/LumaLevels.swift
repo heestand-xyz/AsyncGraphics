@@ -9,7 +9,7 @@ import PixelColor
 extension Graphic {
     
     private struct LumaLevelsUniforms: Uniforms {
-        let placement: UInt32
+        let modifierUVScale: SizeUniform
         let brightness: Float
         let darkness: Float
         let contrast: Float
@@ -240,6 +240,7 @@ extension Graphic {
         offset: CGFloat = 0.0,
         lumaGamma: CGFloat = 1.0,
         placement: Placement = .fit,
+        geometry: ModifierGeometry? = nil,
         options: EffectOptions = []
     ) async throws -> Graphic {
         
@@ -251,7 +252,7 @@ extension Graphic {
                 graphic
             ],
             uniforms: LumaLevelsUniforms(
-                placement: placement.index,
+                modifierUVScale: placement.modifierUVScale(main: self, modifier: graphic, geometry: geometry),
                 brightness: Float(brightness),
                 darkness: Float(darkness),
                 contrast: Float(contrast),
@@ -262,6 +263,7 @@ extension Graphic {
                 offset: Float(offset),
                 lumaGamma: Float(lumaGamma)
             ),
+            metadata: geometry?.metadata(for: self),
             options: options.colorRenderOptions
         )
     }

@@ -1,11 +1,12 @@
 import SwiftUI
 import CoreGraphics
+import CoreGraphicsExtensions
 import PixelColor
 
 extension CodableGraphic.Effect.Modifier {
     
     @GraphicMacro
-    public final class LumaTransform: ModifierEffectGraphicProtocol {
+    public final class LumaTransform: ModifierEffectGraphicProtocol, PlacedModifierEffectGraphicProtocol {
         
         public var docs: String {
             "Transform the first graphic based on the second graphic's luminance."
@@ -40,20 +41,30 @@ extension CodableGraphic.Effect.Modifier {
             docs: "Pixels outside the main bounds will use the extend mode when sampled. This will mainly affect pixels on the edges."
         )
         
+        public func requiresFullResolutionSource(at resolution: CGSize) -> Bool {
+            translation.value.eval(at: resolution) != .zero ||
+                rotation.value.eval(at: resolution) != .zero ||
+                scale.value.eval(at: resolution) != 1 ||
+                scaleSize.value.eval(at: resolution) != .one
+        }
+
         public func render(
             with graphic: Graphic,
             modifier modifierGraphic: Graphic,
+            geometry: Graphic.ModifierGeometry? = nil,
             options: Graphic.EffectOptions = []
         ) async throws -> Graphic {
+            let resolution: CGSize = geometry?.mainResolution ?? graphic.resolution
             
-            try await graphic.lumaTransformed(
+            return try await graphic.lumaTransformed(
                 with: modifierGraphic,
-                translation: translation.value.eval(at: graphic.resolution),
-                rotation: rotation.value.eval(at: graphic.resolution),
-                scale: scale.value.eval(at: graphic.resolution),
-                scaleSize: scaleSize.value.eval(at: graphic.resolution),
-                lumaGamma: lumaGamma.value.eval(at: graphic.resolution),
+                translation: translation.value.eval(at: resolution),
+                rotation: rotation.value.eval(at: resolution),
+                scale: scale.value.eval(at: resolution),
+                scaleSize: scaleSize.value.eval(at: resolution),
+                lumaGamma: lumaGamma.value.eval(at: resolution),
                 placement: placement.value,
+                geometry: geometry,
                 options: options.union(extendMode.value.options)
             )
         }

@@ -11,7 +11,7 @@ extension Graphic {
     private struct DisplaceUniforms: Uniforms {
         let offset: Float
         let origin: PointUniform
-        let placement: UInt32
+        let modifierUVScale: SizeUniform
     }
     
     public func displaced(
@@ -19,10 +19,11 @@ extension Graphic {
         offset: CGFloat,
         origin: PixelColor = .rawGray,
         placement: Placement = .fill,
+        geometry: ModifierGeometry? = nil,
         options: EffectOptions = []
     ) async throws -> Graphic {
         
-        let relativeOffset: CGFloat = offset / resolution.height
+        let relativeOffset: CGFloat = offset / (geometry?.mainResolution ?? resolution).height
         
         return try await Renderer.render(
             name: "Displace",
@@ -37,8 +38,9 @@ extension Graphic {
                     x: Float(origin.red),
                     y: Float(origin.green)
                 ),
-                placement: placement.index
+                modifierUVScale: placement.modifierUVScale(main: self, modifier: graphic, geometry: geometry)
             ),
+            metadata: geometry?.metadata(for: self),
             options: options.spatialRenderOptions
         )
     }

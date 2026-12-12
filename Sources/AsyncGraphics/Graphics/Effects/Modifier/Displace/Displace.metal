@@ -6,8 +6,6 @@
 #include <metal_stdlib>
 using namespace metal;
 
-#import "../../../../Shaders/Effects/place_header.metal"
-
 struct VertexOut {
     float4 position [[position]];
     float2 texCoord;
@@ -16,7 +14,7 @@ struct VertexOut {
 struct Uniforms {
     float offset;
     packed_float2 origin;
-    uint placement;
+    packed_float2 modifierUVScale;
 };
 
 fragment float4 displace(VertexOut out [[stage_in]],
@@ -29,11 +27,7 @@ fragment float4 displace(VertexOut out [[stage_in]],
     float v = out.texCoord[1];
     float2 uv = float2(u, v);
     
-    uint leadingWidth = leadingTexture.get_width();
-    uint leadingHeight = leadingTexture.get_height();
-    uint trailingWidth = trailingTexture.get_width();
-    uint trailingHeight = trailingTexture.get_height();
-    float2 uvPlacement = place(uniforms.placement, uv, leadingWidth, leadingHeight, trailingWidth, trailingHeight);
+    float2 uvPlacement = (uv - 0.5) * uniforms.modifierUVScale + 0.5;
     
     float4 sampleColor = trailingTexture.sample(sampler, uvPlacement);
     float2 sampleUV = float2(u + (sampleColor.r - uniforms.origin.x) * uniforms.offset,

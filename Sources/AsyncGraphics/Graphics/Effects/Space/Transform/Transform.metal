@@ -16,6 +16,7 @@ struct Uniforms {
     float rotation;
     float scale;
     packed_float2 size;
+    float aspectRatio;
 };
 
 fragment float4 transform(VertexOut out [[stage_in]],
@@ -28,9 +29,7 @@ fragment float4 transform(VertexOut out [[stage_in]],
     float u = out.texCoord[0];
     float v = out.texCoord[1];
     
-    uint width = texture.get_width();
-    uint height = texture.get_height();
-    float aspectRatio = float(width) / float(height);
+    float aspectRatio = uniforms.aspectRatio;
     
     float2 size = float2(uniforms.size.x * uniforms.scale,
                          uniforms.size.y * uniforms.scale);

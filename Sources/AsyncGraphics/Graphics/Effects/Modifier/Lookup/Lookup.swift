@@ -25,15 +25,17 @@ extension Graphic {
         with graphic: Graphic,
         axis: LookupAxis,
         sampleCoordinate: CGFloat = 0.5,
+        referenceResolution: CGSize? = nil,
         options: EffectOptions = []
     ) async throws -> Graphic {
         
+        let canvas: CGSize = referenceResolution ?? resolution
         let holdEdgeFraction: CGFloat = {
             switch axis {
             case .horizontal:
-                return 1.0 / resolution.width
+                return 1.0 / canvas.width
             case .vertical:
-                return 1.0 / resolution.height
+                return 1.0 / canvas.height
             }
         }()
         

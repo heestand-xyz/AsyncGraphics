@@ -4,7 +4,7 @@ import CoreGraphics
 extension CodableGraphic.Effect.Modifier {
     
     @GraphicMacro
-    public final class LumaBlur: ModifierEffectGraphicProtocol {
+    public final class LumaBlur: ModifierEffectGraphicProtocol, PlacedModifierEffectGraphicProtocol {
         
         public var docs: String {
             "Blur the first graphic based on the second graphic's luminance."
@@ -46,30 +46,34 @@ extension CodableGraphic.Effect.Modifier {
         public func render(
             with graphic: Graphic,
             modifier modifierGraphic: Graphic,
+            geometry: Graphic.ModifierGeometry? = nil,
             options: Graphic.EffectOptions = []
         ) async throws -> Graphic {
+            let resolution: CGSize = geometry?.mainResolution ?? graphic.resolution
            
             if style.value == .layered {
     
-                try await graphic.lumaBlurredLayered(
+                return try await graphic.lumaBlurredLayered(
                     with: modifierGraphic,
-                    radius: radius.value.eval(at: graphic.resolution),
-                    lumaGamma: lumaGamma.value.eval(at: graphic.resolution),
-                    layerCount: layerCount.value.eval(at: graphic.resolution),
+                    radius: radius.value.eval(at: resolution),
+                    lumaGamma: lumaGamma.value.eval(at: resolution),
+                    layerCount: layerCount.value.eval(at: resolution),
                     placement: placement.value,
+                    geometry: geometry,
                     options: options.union(extendMode.value.options))
                 
             } else {
                 
-                try await graphic.lumaBlurred(
+                return try await graphic.lumaBlurred(
                     with: modifierGraphic,
                     type: style.value,
-                    radius: radius.value.eval(at: graphic.resolution),
-                    position: position.value.eval(at: graphic.resolution),
-                    angle: rotation.value.eval(at: graphic.resolution),
-                    lumaGamma: lumaGamma.value.eval(at: graphic.resolution),
-                    sampleCount: sampleCount.value.eval(at: graphic.resolution),
+                    radius: radius.value.eval(at: resolution),
+                    position: position.value.eval(at: resolution),
+                    angle: rotation.value.eval(at: resolution),
+                    lumaGamma: lumaGamma.value.eval(at: resolution),
+                    sampleCount: sampleCount.value.eval(at: resolution),
                     placement: placement.value,
+                    geometry: geometry,
                     options: options.union(extendMode.value.options))
             }
         }

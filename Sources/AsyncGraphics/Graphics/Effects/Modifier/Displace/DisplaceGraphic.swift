@@ -5,7 +5,7 @@ import PixelColor
 extension CodableGraphic.Effect.Modifier {
     
     @GraphicMacro
-    public final class Displace: ModifierEffectGraphicProtocol {
+    public final class Displace: ModifierEffectGraphicProtocol, PlacedModifierEffectGraphicProtocol {
         
         public var docs: String {
             "Displace the first graphic with the seconds graphics red (x) and green (y) colors."
@@ -23,17 +23,24 @@ extension CodableGraphic.Effect.Modifier {
             docs: "Pixels outside the main bounds will use the extend mode when sampled. This will mainly affect pixels on the edges."
         )
         
+        public func requiresFullResolutionSource(at resolution: CGSize) -> Bool {
+            offset.value.eval(at: resolution) != 0
+        }
+
         public func render(
             with graphic: Graphic,
             modifier modifierGraphic: Graphic,
+            geometry: Graphic.ModifierGeometry? = nil,
             options: Graphic.EffectOptions = []
         ) async throws -> Graphic {
+            let resolution: CGSize = geometry?.mainResolution ?? graphic.resolution
            
-            try await graphic.displaced(
+            return try await graphic.displaced(
                 with: modifierGraphic,
-                offset: offset.value.eval(at: graphic.resolution),
-                origin: origin.value.eval(at: graphic.resolution),
+                offset: offset.value.eval(at: resolution),
+                origin: origin.value.eval(at: resolution),
                 placement: placement.value,
+                geometry: geometry,
                 options: options.union(extendMode.value.options)
             )
         }

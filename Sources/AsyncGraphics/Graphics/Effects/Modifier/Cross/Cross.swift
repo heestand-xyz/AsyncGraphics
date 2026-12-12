@@ -8,13 +8,14 @@ extension Graphic {
     
     private struct CrossUniforms: Uniforms {
         let fraction: Float
-        let placement: Int32
+        let modifierUVScale: SizeUniform
     }
     
     public func cross(
         with graphic: Graphic,
         fraction: CGFloat,
         placement: Placement = .fit,
+        geometry: ModifierGeometry? = nil,
         options: EffectOptions = []
     ) async throws -> Graphic {
         
@@ -27,8 +28,9 @@ extension Graphic {
             ],
             uniforms: CrossUniforms(
                 fraction: Float(fraction),
-                placement: Int32(placement.index)
+                modifierUVScale: placement.modifierUVScale(main: self, modifier: graphic, geometry: geometry)
             ),
+            metadata: geometry?.metadata(for: self),
             options: options.colorRenderOptions
         )
     }

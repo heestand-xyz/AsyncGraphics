@@ -6,7 +6,6 @@
 #include <metal_stdlib>
 using namespace metal;
 
-#import "../../../../Shaders/Effects/place_header.metal"
 #import "../../../../Shaders/Effects/blur_alpha_header.metal"
 #import "../../../../Shaders/Content/random_header.metal"
 
@@ -17,7 +16,8 @@ struct VertexOut {
 
 struct Uniforms {
     uint type;
-    uint placement;
+    packed_float2 modifierUVScale;
+    float aspectRatio;
     uint count;
     float radius;
     packed_float2 position;
@@ -41,20 +41,14 @@ fragment float4 lumaBlur(VertexOut out [[stage_in]],
     
     float4 ca = leadingTexture.sample(sampler, uv);
     
-    uint leadingWidth = leadingTexture.get_width();
-    uint leadingHeight = leadingTexture.get_height();
-    uint trailingWidth = trailingTexture.get_width();
-    uint trailingHeight = trailingTexture.get_height();
-    float2 uvPlacement = place(uniforms.placement, uv, leadingWidth, leadingHeight, trailingWidth, trailingHeight);
+    float2 uvPlacement = (uv - 0.5) * uniforms.modifierUVScale + 0.5;
     
     float4 cb = trailingTexture.sample(sampler, uvPlacement);
     
     float lum = (cb.r + cb.g + cb.b) / 3;
     lum = pow(lum, 1 / max(0.001, uniforms.lumaGamma));
     
-    uint w = leadingWidth;
-    uint h = leadingHeight;
-    float aspectRatio = float(w) / float(h);
+    float aspectRatio = uniforms.aspectRatio;
     
     int res = uniforms.count;
     

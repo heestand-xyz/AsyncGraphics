@@ -4,9 +4,16 @@ import CoreGraphics
 extension CodableGraphic.Effect.Modifier {
     
     @GraphicMacro
-    public final class Mask: ModifierEffectGraphicProtocol {
+    public final class Mask: ModifierEffectGraphicProtocol, BlendEffectGraphicProtocol {
         
         public var includeAlpha: GraphicMetadata<Bool> = .init(value: .fixed(true))
+
+        public func blendParameters(at resolution: CGSize) -> Graphic.BlendParameters {
+            Graphic.BlendParameters(
+                blendingMode: includeAlpha.value.eval(at: resolution) ? .multiply : .multiplyWithoutAlpha,
+                placement: .fit, alignment: .center, size: resolution
+            )
+        }
         
         public func render(
             with graphic: Graphic,

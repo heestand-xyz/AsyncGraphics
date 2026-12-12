@@ -5,7 +5,6 @@
 #include <metal_stdlib>
 using namespace metal;
 
-#import "../../../../Shaders/Effects/place_header.metal"
 #import "../../../../Shaders/Effects/hsv_header.metal"
 
 struct VertexOut {
@@ -14,7 +13,7 @@ struct VertexOut {
 };
 
 struct Uniforms {
-    uint placement;
+    packed_float2 modifierUVScale;
     float hue;
     float saturation;
     packed_float4 tintColor;
@@ -33,11 +32,7 @@ fragment float4 lumaColorShift(VertexOut out [[stage_in]],
     
     float4 c = leadingTexture.sample(sampler, uv);
    
-    uint leadingWidth = leadingTexture.get_width();
-    uint leadingHeight = leadingTexture.get_height();
-    uint trailingWidth = trailingTexture.get_width();
-    uint trailingHeight = trailingTexture.get_height();
-    float2 uvPlacement = place(uniforms.placement, uv, leadingWidth, leadingHeight, trailingWidth, trailingHeight);
+    float2 uvPlacement = (uv - 0.5) * uniforms.modifierUVScale + 0.5;
     
     float4 cb = trailingTexture.sample(sampler, uvPlacement);
     float lum = (cb.r + cb.g + cb.b) / 3;

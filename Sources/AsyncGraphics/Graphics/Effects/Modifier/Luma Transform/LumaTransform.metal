@@ -6,15 +6,14 @@
 #include <metal_stdlib>
 using namespace metal;
 
-#import "../../../../Shaders/Effects/place_header.metal"
-
 struct VertexOut {
     float4 position [[position]];
     float2 texCoord;
 };
 
 struct Uniforms {
-    uint placement;
+    packed_float2 modifierUVScale;
+    float aspectRatio;
     packed_float2 translation;
     float rotation;
     float scale;
@@ -34,19 +33,13 @@ fragment float4 lumaTransform(VertexOut out [[stage_in]],
     float v = out.texCoord[1];
     float2 uv = float2(u, v);
    
-    uint leadingWidth = leadingTexture.get_width();
-    uint leadingHeight = leadingTexture.get_height();
-    uint trailingWidth = trailingTexture.get_width();
-    uint trailingHeight = trailingTexture.get_height();
-    float2 uvPlacement = place(uniforms.placement, uv, leadingWidth, leadingHeight, trailingWidth, trailingHeight);
+    float2 uvPlacement = (uv - 0.5) * uniforms.modifierUVScale + 0.5;
     
     float4 cb = trailingTexture.sample(sampler, uvPlacement);
     float lum = (cb.r + cb.g + cb.b) / 3;
     lum = pow(lum, 1 / max(0.001, uniforms.lumaGamma));
     
-    uint w = leadingWidth;
-    uint h = leadingHeight;
-    float aspect = float(w) / float(h);
+    float aspect = uniforms.aspectRatio;
     
     float2 size = float2(uniforms.size.x * uniforms.scale,
                          uniforms.size.y * uniforms.scale);

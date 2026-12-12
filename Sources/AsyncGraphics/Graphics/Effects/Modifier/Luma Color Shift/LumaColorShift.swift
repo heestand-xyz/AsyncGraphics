@@ -9,7 +9,7 @@ import PixelColor
 extension Graphic {
     
     private struct LumaColorShiftUniforms: Uniforms {
-        let placement: UInt32
+        let modifierUVScale: SizeUniform
         let hue: Float
         let saturation: Float
         let tintColor: ColorUniform
@@ -90,6 +90,7 @@ extension Graphic {
         tintColor: PixelColor = .white,
         lumaGamma: CGFloat = 1.0,
         placement: Placement = .fit,
+        geometry: ModifierGeometry? = nil,
         options: EffectOptions = []
     ) async throws -> Graphic {
         
@@ -101,12 +102,13 @@ extension Graphic {
                 graphic
             ],
             uniforms: LumaColorShiftUniforms(
-                placement: placement.index,
+                modifierUVScale: placement.modifierUVScale(main: self, modifier: graphic, geometry: geometry),
                 hue: hue.uniform,
                 saturation: Float(saturation),
                 tintColor: tintColor.uniform,
                 lumaGamma: Float(lumaGamma)
             ),
+            metadata: geometry?.metadata(for: self),
             options: options.colorRenderOptions
         )
     }

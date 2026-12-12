@@ -9,7 +9,8 @@ import CoreGraphicsExtensions
 extension Graphic {
     
     private struct LumaTransformUniforms: Uniforms {
-        let placement: UInt32
+        let modifierUVScale: SizeUniform
+        let aspectRatio: Float
         let translation: PointUniform
         let rotation: Float
         let scale: Float
@@ -112,10 +113,12 @@ extension Graphic {
         scaleSize: CGSize = .one,
         lumaGamma: CGFloat = 1.0,
         placement: Placement = .fit,
+        geometry: ModifierGeometry? = nil,
         options: EffectOptions = []
     ) async throws -> Graphic {
         
-        let relativeTranslation: CGPoint = translation / resolution.height
+        let canvas: CGSize = geometry?.mainResolution ?? resolution
+        let relativeTranslation: CGPoint = translation / canvas.height
         
         return try await Renderer.render(
             name: "Luma Transform",
@@ -125,13 +128,15 @@ extension Graphic {
                 graphic
             ],
             uniforms: LumaTransformUniforms(
-                placement: placement.index,
+                modifierUVScale: placement.modifierUVScale(main: self, modifier: graphic, geometry: geometry),
+                aspectRatio: Float(canvas.width / canvas.height),
                 translation: relativeTranslation.uniform,
                 rotation: rotation.uniform,
                 scale: Float(scale),
                 size: scaleSize.uniform,
                 lumaGamma: Float(lumaGamma)
             ),
+            metadata: geometry?.metadata(for: self),
             options: options.spatialRenderOptions
         )
     }

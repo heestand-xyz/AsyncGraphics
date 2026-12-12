@@ -5,7 +5,7 @@ import PixelColor
 extension CodableGraphic.Effect.Modifier {
     
     @GraphicMacro
-    public final class LumaColorShift: ModifierEffectGraphicProtocol {
+    public final class LumaColorShift: ModifierEffectGraphicProtocol, PlacedModifierEffectGraphicProtocol {
         
         public var docs: String {
             "Shift colors in the first graphic based on the second graphic's luminance."
@@ -31,16 +31,19 @@ extension CodableGraphic.Effect.Modifier {
         public func render(
             with graphic: Graphic,
             modifier modifierGraphic: Graphic,
+            geometry: Graphic.ModifierGeometry? = nil,
             options: Graphic.EffectOptions = []
         ) async throws -> Graphic {
+            let resolution: CGSize = geometry?.mainResolution ?? graphic.resolution
            
-            try await graphic.lumaColorShifted(
+            return try await graphic.lumaColorShifted(
                 with: modifierGraphic,
-                hue: hue.value.eval(at: graphic.resolution),
-                saturation: saturation.value.eval(at: graphic.resolution),
-                tintColor: tintColor.value.eval(at: graphic.resolution),
-                lumaGamma: lumaGamma.value.eval(at: graphic.resolution),
+                hue: hue.value.eval(at: resolution),
+                saturation: saturation.value.eval(at: resolution),
+                tintColor: tintColor.value.eval(at: resolution),
+                lumaGamma: lumaGamma.value.eval(at: resolution),
                 placement: placement.value,
+                geometry: geometry,
                 options: options
             )
         }

@@ -13,6 +13,7 @@ extension Graphic {
         let rotation: Float
         let scale: Float
         let size: SizeUniform
+        let aspectRatio: Float
     }
     
     public func offset(
@@ -85,11 +86,14 @@ extension Graphic {
         rotation: Angle = .zero,
         scale: CGFloat = 1.0,
         size: CGSize? = nil,
+        referenceResolution: CGSize? = nil,
+        outputResolution: CGSize? = nil,
         options: EffectOptions = []
     ) async throws -> Graphic {
         
-        let relativeTranslation: CGPoint = translation / resolution.height
-        let relativeSize: CGSize = (size ?? resolution) / resolution
+        let canvas: CGSize = referenceResolution ?? resolution
+        let relativeTranslation: CGPoint = translation / canvas.height
+        let relativeSize: CGSize = (size ?? canvas) / canvas
 
         return try await Renderer.render(
             name: "Transform",
@@ -99,8 +103,10 @@ extension Graphic {
                 translation: relativeTranslation.uniform,
                 rotation: rotation.uniform,
                 scale: Float(scale),
-                size: relativeSize.uniform
+                size: relativeSize.uniform,
+                aspectRatio: Float(canvas.width / canvas.height)
             ),
+            metadata: Renderer.Metadata(resolution: outputResolution ?? resolution, colorSpace: colorSpace, bits: bits),
             options: options.spatialRenderOptions
         )
     }

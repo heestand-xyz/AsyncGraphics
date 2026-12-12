@@ -13,7 +13,8 @@ extension Graphic {
     
     private struct LumaRainbowBlurUniforms: Uniforms {
         let type: UInt32
-        let placement: UInt32
+        let modifierUVScale: SizeUniform
+        let aspectRatio: Float
         let count: UInt32
         let radius: Float
         let angle: Float
@@ -112,13 +113,15 @@ extension Graphic {
         lumaGamma: CGFloat = 1.0,
         sampleCount: Int = 100,
         placement: Placement = .fit,
+        geometry: ModifierGeometry? = nil,
         options: EffectOptions = []
     ) async throws -> Graphic {
         
-        let position: CGPoint = position ?? resolution.asPoint / 2
-        let relativePosition: CGPoint = (position - resolution / 2) / height
+        let canvas: CGSize = geometry?.mainResolution ?? resolution
+        let position: CGPoint = position ?? canvas.asPoint / 2
+        let relativePosition: CGPoint = (position - canvas / 2) / canvas.height
         
-        let relativeRadius: CGFloat = radius / height
+        let relativeRadius: CGFloat = radius / canvas.height
         
         return try await Renderer.render(
             name: "Luma Rainbow Blur",
@@ -129,7 +132,8 @@ extension Graphic {
             ],
             uniforms: LumaRainbowBlurUniforms(
                 type: type.index,
-                placement: placement.index,
+                modifierUVScale: placement.modifierUVScale(main: self, modifier: graphic, geometry: geometry),
+                aspectRatio: Float(canvas.width / canvas.height),
                 count: UInt32(sampleCount),
                 radius: Float(relativeRadius),
                 angle: angle.uniform,
@@ -138,6 +142,7 @@ extension Graphic {
                 position: relativePosition.uniform,
                 pureAlpha: options.contains(.pureAlpha) ? 1 : 0
             ),
+            metadata: geometry?.metadata(for: self),
             options: options.spatialRenderOptions
         )
     }

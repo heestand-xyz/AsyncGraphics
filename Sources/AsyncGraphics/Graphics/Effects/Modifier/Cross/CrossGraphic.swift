@@ -4,7 +4,7 @@ import CoreGraphics
 extension CodableGraphic.Effect.Modifier {
     
     @GraphicMacro
-    public final class Cross: ModifierEffectGraphicProtocol {
+    public final class Cross: ModifierEffectGraphicProtocol, PlacedModifierEffectGraphicProtocol {
         
         public var docs: String {
             "Average two graphics together."
@@ -21,13 +21,16 @@ extension CodableGraphic.Effect.Modifier {
         public func render(
             with graphic: Graphic,
             modifier modifierGraphic: Graphic,
+            geometry: Graphic.ModifierGeometry? = nil,
             options: Graphic.EffectOptions = [.edgeStretch]
         ) async throws -> Graphic {
+            let resolution: CGSize = geometry?.mainResolution ?? graphic.resolution
                        
-            try await graphic.cross(
+            return try await graphic.cross(
                 with: modifierGraphic,
-                fraction: fraction.value.eval(at: graphic.resolution),
+                fraction: fraction.value.eval(at: resolution),
                 placement: placement.value,
+                geometry: geometry,
                 options: options
             )
         }
