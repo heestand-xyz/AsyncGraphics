@@ -37,6 +37,8 @@ public struct Renderer {
         public static let cacheQuadVertexBuffer = Optimization(rawValue: 1 << 1)
         public static let cachePipelineState = Optimization(rawValue: 1 << 2)
         public static let cacheSampler = Optimization(rawValue: 1 << 3)
+        /// Reuse vertex buffers for Corner Pin and Grid Warp when their geometry is stable.
+        public static let cacheWarpVertexBuffers = Optimization(rawValue: 1 << 4)
         
         public static var all: Optimization {
             [
@@ -44,6 +46,7 @@ public struct Renderer {
                 .cacheQuadVertexBuffer,
                 .cachePipelineState,
                 .cacheSampler,
+                .cacheWarpVertexBuffers,
             ]
         }
         
@@ -733,6 +736,8 @@ public struct Renderer {
             switch vertices {
             case .direct(let vertices, _):
                 renderCommandEncoder.setVertexBuffer(try buffer(vertices: vertices), offset: 0, index: 0)
+            case .buffer(let vertexBuffer, _):
+                renderCommandEncoder.setVertexBuffer(vertexBuffer.buffer, offset: 0, index: 0)
             case .indirect:
                 // Particle vertex shaders derive their input from vertex_id and textures.
                 break

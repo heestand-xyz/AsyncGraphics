@@ -2,7 +2,7 @@
 //  Created by Anton Heestand on 2022-04-21.
 //
 
-import Metal
+@preconcurrency import Metal
 import CoreGraphics
 
 protocol Vertexable {
@@ -31,16 +31,33 @@ extension Renderer {
         }
     }
     
+    struct VertexBuffer: Sendable {
+        let buffer: MTLBuffer
+        let count: Int
+
+        init(vertices: [Vertex]) throws {
+            precondition(!vertices.isEmpty)
+            let packed: [SIMD4<Float>] = vertices.map { vertex in
+                SIMD4(Float(vertex.x), Float(vertex.y), Float(vertex.u), Float(vertex.v))
+            }
+            let length: Int = packed.count * MemoryLayout<SIMD4<Float>>.stride
+            guard let buffer: MTLBuffer = metalDevice.makeBuffer(bytes: packed, length: length) else {
+                throw RendererError.failedToMakeVertexQuadBuffer
+            }
+            self.buffer = buffer
+            self.count = packed.count
+        }
+    }
+
     enum Vertices {
         
         case indirect(count: Int, type: MTLPrimitiveType)
         case direct([any Vertexable], type: MTLPrimitiveType)
+        case buffer(VertexBuffer, type: MTLPrimitiveType)
         
         var type: MTLPrimitiveType {
             switch self {
-            case .indirect(_, let type):
-                return type
-            case .direct(_, let type):
+            case .indirect(_, let type), .direct(_, let type), .buffer(_, let type):
                 return type
             }
         }
@@ -51,6 +68,8 @@ extension Renderer {
                 return count
             case .direct(let vertices, _):
                 return vertices.count
+            case .buffer(let vertexBuffer, _):
+                return vertexBuffer.count
             }
         }
     }

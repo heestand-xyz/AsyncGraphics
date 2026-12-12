@@ -72,23 +72,21 @@ extension Graphic {
             by: overlapNudge
         )
         
-        let vertices: [Renderer.Vertex] = Self.mapVertices(
-            Self.cornerPinVertices(
-                topLeft: Self.uvFlipY(relativeTopLeft),
-                topRight: Self.uvFlipY(relativeTopRight),
-                bottomLeft: Self.uvFlipY(relativeBottomLeft),
-                bottomRight: Self.uvFlipY(relativeBottomRight),
-                perspective: perspective,
-                subdivisions: subdivisions
-            ),
+        let geometry: WarpMeshCache.Geometry = .cornerPin(
+            topLeft: Self.uvFlipY(relativeTopLeft),
+            topRight: Self.uvFlipY(relativeTopRight),
+            bottomLeft: Self.uvFlipY(relativeBottomLeft),
+            bottomRight: Self.uvFlipY(relativeBottomRight),
+            perspective: perspective,
             subdivisions: subdivisions
         )
+        let vertexBuffer: Renderer.VertexBuffer = try await WarpMeshCache.shared.vertexBuffer(for: geometry)
         
         return try await Renderer.render(
             name: "Corner Pin",
             shader: .passthrough,
             graphics: [self],
-            vertices: .direct(vertices, type: .triangle),
+            vertices: .buffer(vertexBuffer, type: .triangle),
             metadata: Renderer.Metadata(
                 resolution: resolution,
                 colorSpace: colorSpace,

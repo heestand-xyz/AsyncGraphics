@@ -11,9 +11,9 @@ import CoreGraphicsExtensions
 extension Graphic {
     
     /// A grid with fractional vertices.
-    public struct Grid: Sendable {
+    public struct Grid: Equatable, Sendable {
         /// Fractional location.
-        public struct Vertex: Sendable {
+        public struct Vertex: Equatable, Sendable {
             public var x: CGFloat
             public var y: CGFloat
             public var u: CGFloat
@@ -196,17 +196,13 @@ extension Graphic {
         subdivisions: Int? = nil,
         resolution: CGSize? = nil
     ) async throws -> Graphic {
-        try await Renderer.render(
+        let geometry: WarpMeshCache.Geometry = .grid(grid, perspective: perspective, subdivisions: subdivisions)
+        let vertexBuffer: Renderer.VertexBuffer = try await WarpMeshCache.shared.vertexBuffer(for: geometry)
+        return try await Renderer.render(
             name: "Grid Warp",
             shader: .passthrough,
             graphics: [self],
-            vertices: .direct(
-                grid.flatVertices(
-                    perspective: perspective,
-                    subdivisions: subdivisions
-                ),
-                type: .triangle
-            ),
+            vertices: .buffer(vertexBuffer, type: .triangle),
             metadata: Renderer.Metadata(
                 resolution: resolution ?? self.resolution,
                 colorSpace: colorSpace,
