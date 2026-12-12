@@ -4,7 +4,7 @@ import CoreGraphics
 extension CodableGraphic.Effect.Modifier {
     
     @GraphicMacro
-    public final class Blend: ModifierEffectGraphicProtocol {
+    public final class Blend: ModifierEffectGraphicProtocol, BlendEffectGraphicProtocol {
         
         public var docs: String {
             "Blend two graphics together."
@@ -19,6 +19,13 @@ extension CodableGraphic.Effect.Modifier {
         public var placement: GraphicEnumMetadata<Graphic.Placement> = .init(value: .fill)
 
         public var alignment: GraphicEnumMetadata<Graphic.Alignment> = .init(value: .center)
+
+        public func blendParameters(at resolution: CGSize) -> Graphic.BlendParameters {
+            return Graphic.BlendParameters(
+                blendingMode: blendingMode.value, placement: placement.value, alignment: alignment.value,
+                size: resolution
+            )
+        }
 
         public func render(
             with graphic: Graphic,

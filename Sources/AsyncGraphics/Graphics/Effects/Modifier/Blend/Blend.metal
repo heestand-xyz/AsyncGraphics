@@ -23,6 +23,8 @@ struct Uniforms {
     packed_float2 size;
     int horizontalAlignment;
     int verticalAlignment;
+    packed_float2 mainResolution;
+    packed_float2 modifierResolution;
 };
 
 fragment float4 blend(VertexOut out [[stage_in]],
@@ -37,11 +39,6 @@ fragment float4 blend(VertexOut out [[stage_in]],
     
     float4 leadingColor = leadingTexture.sample(sampler, uv);
     
-    uint leadingWidth = leadingTexture.get_width();
-    uint leadingHeight = leadingTexture.get_height();
-    uint trailingWidth = trailingTexture.get_width();
-    uint trailingHeight = trailingTexture.get_height();
-    
     float2 scale = uniforms.size * uniforms.scale;
     if (scale.x <= 0.0 || scale.y <= 0.0) {
         return 0.0;
@@ -49,10 +46,10 @@ fragment float4 blend(VertexOut out [[stage_in]],
     
     float2 uvPlacement = transformPlace(uniforms.placement,
                                         uv,
-                                        leadingWidth,
-                                        leadingHeight,
-                                        trailingWidth,
-                                        trailingHeight,
+                                        uint(uniforms.mainResolution.x),
+                                        uint(uniforms.mainResolution.y),
+                                        uint(uniforms.modifierResolution.x),
+                                        uint(uniforms.modifierResolution.y),
                                         uniforms.translation,
                                         uniforms.size * uniforms.scale,
                                         uniforms.rotation,

@@ -17,6 +17,8 @@ extension Graphic {
         let size: SizeUniform
         let horizontalAlignment: Int32
         let verticalAlignment: Int32
+        let mainResolution: SizeUniform
+        let modifierResolution: SizeUniform
     }
     
     @EnumMacro
@@ -97,7 +99,9 @@ extension Graphic {
                 scale: 1.0,
                 size: .one,
                 horizontalAlignment: alignment.horizontalIndex,
-                verticalAlignment: alignment.verticalIndex
+                verticalAlignment: alignment.verticalIndex,
+                mainResolution: resolution.uniform,
+                modifierResolution: graphic.resolution.uniform
             ),
             options: Renderer.Options(
                 addressMode: options.addressMode, 
@@ -185,16 +189,7 @@ extension Graphic {
         rotation: Angle = .zero,
         options: EffectOptions = []
     ) async throws -> Graphic {
-        let size: CGSize = switch placement {
-        case .stretch:
-            frame.size
-        case .fit:
-            resolution.pixelPlace(in: frame.size, placement: .fill)
-        case .fill:
-            resolution.pixelPlace(in: frame.size, placement: .fit)
-        case .fixed:
-            resolution
-        }
+        let size: CGSize = placement.frameBlendSize(for: frame, at: resolution)
         let offset: CGPoint = frame.center - resolution / 2
         return try await transformBlended(
             with: graphic,
@@ -246,8 +241,25 @@ extension Graphic {
         options: EffectOptions = []
     ) async throws -> Graphic {
         
-        let relativeOffset: CGPoint = offset / resolution.height
-        let relativeSize: CGSize = (size ?? resolution) / resolution
+        try await renderBlend(
+            with: graphic,
+            parameters: BlendParameters(
+                blendingMode: blendingMode, placement: placement, alignment: alignment,
+                offset: offset, rotation: rotation, scale: scale, size: size ?? resolution
+            ),
+            mainResolution: resolution, modifierResolution: graphic.resolution, options: options
+        )
+    }
+
+    func renderBlend(
+        with graphic: Graphic,
+        parameters: BlendParameters,
+        mainResolution: CGSize,
+        modifierResolution: CGSize,
+        options: EffectOptions
+    ) async throws -> Graphic {
+        let relativeOffset: CGPoint = parameters.offset / mainResolution.height
+        let relativeSize: CGSize = parameters.size / mainResolution
 
         return try await Renderer.render(
             name: "Blend with Transform",
@@ -257,16 +269,18 @@ extension Graphic {
                 graphic
             ],
             uniforms: BlendUniforms(
-                blendingMode: Int32(blendingMode.rawIndex),
-                placement: Int32(placement.index),
+                blendingMode: Int32(parameters.blendingMode.rawIndex),
+                placement: Int32(parameters.placement.index),
                 offset: relativeOffset.uniform,
-                rotation: rotation.uniform,
-                scale: Float(scale),
+                rotation: parameters.rotation.uniform,
+                scale: Float(parameters.scale),
                 size: relativeSize.uniform,
-                horizontalAlignment: alignment.horizontalIndex,
-                verticalAlignment: alignment.verticalIndex
+                horizontalAlignment: parameters.alignment.horizontalIndex,
+                verticalAlignment: parameters.alignment.verticalIndex,
+                mainResolution: mainResolution.uniform,
+                modifierResolution: modifierResolution.uniform
             ),
-            options: options.spatialRenderOptions
+            options: options.union(parameters.options).spatialRenderOptions
         )
     }
 }

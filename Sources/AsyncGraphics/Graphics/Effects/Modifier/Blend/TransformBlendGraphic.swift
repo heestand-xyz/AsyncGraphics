@@ -4,7 +4,7 @@ import CoreGraphics
 extension CodableGraphic.Effect.Modifier {
     
     @GraphicMacro
-    public final class TransformBlend: ModifierEffectGraphicProtocol {
+    public final class TransformBlend: ModifierEffectGraphicProtocol, BlendEffectGraphicProtocol {
         
         public var docs: String {
             "Blend two graphics together and apply a transform to the trailing graphic."
@@ -43,22 +43,24 @@ extension CodableGraphic.Effect.Modifier {
             docs: "Pixels outside the main bounds will use the extend mode when sampled. This will mainly affect pixels on the edges."
         )
         
+        public func blendParameters(at resolution: CGSize) -> Graphic.BlendParameters {
+            return Graphic.BlendParameters(
+                blendingMode: blendingMode.value, placement: placement.value, alignment: alignment.value,
+                offset: offset.value.eval(at: resolution), rotation: rotation.value.eval(at: resolution),
+                scale: scale.value.eval(at: resolution), size: size.value.eval(at: resolution),
+                options: extendMode.value.options
+            )
+        }
+
         public func render(
             with graphic: Graphic,
             modifier modifierGraphic: Graphic,
             options: Graphic.EffectOptions = []
         ) async throws -> Graphic {
                        
-            try await graphic.transformBlended(
-                with: modifierGraphic,
-                blendingMode: blendingMode.value,
-                placement: placement.value,
-                alignment: alignment.value,
-                offset: offset.value.eval(at: graphic.resolution),
-                rotation: rotation.value.eval(at: graphic.resolution),
-                scale: scale.value.eval(at: graphic.resolution),
-                size: size.value.eval(at: graphic.resolution),
-                options: options.union(extendMode.value.options)
+            try await blendParameters(at: graphic.resolution).render(
+                with: graphic, modifier: modifierGraphic, mainResolution: graphic.resolution,
+                modifierResolution: modifierGraphic.resolution, options: options
             )
         }
         
