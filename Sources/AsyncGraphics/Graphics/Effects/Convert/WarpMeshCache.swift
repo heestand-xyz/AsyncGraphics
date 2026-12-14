@@ -4,15 +4,15 @@ actor WarpMeshCache {
 
     enum Geometry: Equatable, Sendable {
         case cornerPin(topLeft: CGPoint, topRight: CGPoint, bottomLeft: CGPoint, bottomRight: CGPoint,
-                       perspective: Bool, subdivisions: Int)
+                       perspective: Bool, subdivisions: Int, inverse: Bool = false)
         case grid(Graphic.Grid, perspective: Bool, subdivisions: Int?)
 
         func makeVertexBuffer() throws -> Renderer.VertexBuffer {
             switch self {
-            case let .cornerPin(topLeft, topRight, bottomLeft, bottomRight, perspective, subdivisions):
+            case let .cornerPin(topLeft, topRight, bottomLeft, bottomRight, perspective, subdivisions, inverse):
                 let grid: [[Renderer.Vertex]] = Graphic.cornerPinVertices(
                     topLeft: topLeft, topRight: topRight, bottomLeft: bottomLeft, bottomRight: bottomRight,
-                    perspective: perspective, subdivisions: subdivisions
+                    perspective: perspective, subdivisions: subdivisions, inverse: inverse
                 )
                 return try Renderer.VertexBuffer(vertices: Graphic.mapVertices(grid, subdivisions: subdivisions))
             case let .grid(grid, perspective, subdivisions):
@@ -26,7 +26,7 @@ actor WarpMeshCache {
 
         var fitsCache: Bool {
             switch self {
-            case .cornerPin(_, _, _, _, _, let subdivisions):
+            case .cornerPin(_, _, _, _, _, let subdivisions, _):
                 return Self.maximumCellCount(subdivisions: subdivisions) >= 1
             case .grid(let grid, _, let subdivisions):
                 var remainingCells: Int = Self.maximumCellCount(subdivisions: subdivisions)

@@ -115,7 +115,8 @@ extension Graphic {
         bottomLeftUV: CGPoint = CGPoint(x: 0.0, y: 1.0),
         bottomRightUV: CGPoint = CGPoint(x: 1.0, y: 1.0),
         perspective: Bool,
-        subdivisions: Int
+        subdivisions: Int,
+        inverse: Bool = false
     ) -> [[Renderer.Vertex]] {
         
         let cx = [bottomLeft.x, bottomRight.x, topRight.x, topLeft.x]
@@ -177,11 +178,15 @@ extension Graphic {
                     let top = topLeft * (1.0 - u) + topRight * u
                     pos = bottom * (1.0 - v) + top * v
                 }
+                // Invert each triangle by exchanging its positions and texture coordinates.
+                // Positions are Y-up, while texture coordinates are Y-down.
+                let position: CGPoint = inverse ? uvFlipY(uv) : pos
+                let texture: CGPoint = inverse ? uvFlipY(pos) : uv
                 let vert = Renderer.Vertex(
-                    x: CGFloat(pos.x * 2 - 1),
-                    y: CGFloat(pos.y * 2 - 1),
-                    u: CGFloat(uv.x),
-                    v: CGFloat(uv.y)
+                    x: position.x * 2 - 1,
+                    y: position.y * 2 - 1,
+                    u: texture.x,
+                    v: texture.y
                 )
                 col_verts.append(vert)
             }

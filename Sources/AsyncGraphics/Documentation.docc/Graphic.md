@@ -498,9 +498,14 @@ Fade two graphics by crossing them with opacity.
 
 ### Corner Pin
 
-- ``cornerPinned(topLeft:topRight:bottomLeft:bottomRight:perspective:subdivisions:backgroundColor:options:)``
+- ``cornerPinned(topLeft:topRight:bottomLeft:bottomRight:perspective:subdivisions:backgroundColor:resolution:options:)``
 - ``Grid``
-- ``warp(grid:perspective:subdivisions:)``
+- ``warp(grid:perspective:subdivisions:resolution:)``
+
+### Extrapolate
+
+- ``extrapolated(topLeft:topRight:bottomLeft:bottomRight:perspective:subdivisions:resolution:options:)``
+- ``ExtrapolateError``
 
 ### Chroma Key
 

@@ -103,6 +103,7 @@ See the [**Graphic**](https://heestand-xyz.github.io/AsyncGraphics-Docs/document
 [Crop](https://heestand-xyz.github.io/AsyncGraphics-Docs/documentation/asyncgraphics/graphic/#Crop),
 [Padding](https://heestand-xyz.github.io/AsyncGraphics-Docs/documentation/asyncgraphics/graphic/#Padding),
 [Corner Pin](https://heestand-xyz.github.io/AsyncGraphics-Docs/documentation/asyncgraphics/graphic/#Corner-Pin),
+[Extrapolate](https://heestand-xyz.github.io/AsyncGraphics-Docs/documentation/asyncgraphics/graphic/#Extrapolate),
 [Sample Line](https://heestand-xyz.github.io/AsyncGraphics-Docs/documentation/asyncgraphics/graphic/#Sample-Line),
 [Slope](https://heestand-xyz.github.io/AsyncGraphics-Docs/documentation/asyncgraphics/graphic/#Slope),
 [Remap](https://heestand-xyz.github.io/AsyncGraphics-Docs/documentation/asyncgraphics/graphic/#Remap),
