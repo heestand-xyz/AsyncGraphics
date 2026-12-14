@@ -96,6 +96,12 @@ extension Graphic3D {
         
         let relativeRadius: CGFloat = radius / height
         
+        // Match the shader's mode values. The 2D effect reserves mode 1 for Angle.
+        let shaderMode: UInt32 = switch type {
+        case .circle: 0
+        case .zoom: 2
+        }
+
         return try await Renderer.render(
             name: "Luma Rainbow Blur 3D",
             shader: .name("lumaRainbowBlur3d"),
@@ -104,7 +110,7 @@ extension Graphic3D {
                 graphic
             ],
             uniforms: LumaRainbowBlur3DUniforms(
-                type: type.index,
+                type: shaderMode,
                 placement: placement.index,
                 count: UInt32(sampleCount),
                 radius: Float(relativeRadius),
