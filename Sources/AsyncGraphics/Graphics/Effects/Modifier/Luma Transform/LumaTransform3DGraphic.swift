@@ -32,8 +32,6 @@ extension CodableGraphic3D.Effect.Modifier {
                                                                                      height: 2.0,
                                                                                      depth: 2.0)))
         
-        public var isTransparent: GraphicMetadata<Bool> = .init(value: .fixed(false))
-        
         public var placement: GraphicEnumMetadata<Graphic.Placement> = .init(value: .fill)
         
         public var lumaGamma: GraphicMetadata<CGFloat> = .init(value: .fixed(1.0),
