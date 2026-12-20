@@ -1,3 +1,4 @@
+import Foundation
 
 public enum EffectGraphic3DType: Codable, Equatable {
     
@@ -7,18 +8,20 @@ public enum EffectGraphic3DType: Codable, Equatable {
     case convert(ConvertEffectGraphic3DType)
 }
 
-extension EffectGraphic3DType {
+extension EffectGraphic3DType: GraphicName {
     
-    public var name: String {
+    public var name: String { String(localized: nameResource) }
+
+    public var nameResource: LocalizedStringResource {
         switch self {
         case .color(let color):
-            color.name
+            color.nameResource
         case .space(let space):
-            space.name
+            space.nameResource
         case .modifier(let modifier):
-            modifier.name
+            modifier.nameResource
         case .convert(let convert):
-            convert.name
+            convert.nameResource
         }
     }
 }

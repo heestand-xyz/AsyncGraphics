@@ -53,6 +53,9 @@ public struct EnumMacro: MemberMacro {
             }
             """),
             DeclSyntax(stringLiteral: """
+            public var catalogNameResource: LocalizedStringResource? { nameResource }
+            """),
+            DeclSyntax(stringLiteral: """
             public var index: UInt32 {
                 switch self {
                 \(indexCases.joined(separator: "\n"))

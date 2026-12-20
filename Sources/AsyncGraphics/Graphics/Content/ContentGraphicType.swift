@@ -1,3 +1,4 @@
+import Foundation
 
 public enum ContentGraphicType: Codable, Equatable {
     
@@ -5,14 +6,16 @@ public enum ContentGraphicType: Codable, Equatable {
     case solid(SolidContentGraphicType)
 }
 
-extension ContentGraphicType {
+extension ContentGraphicType: GraphicName {
     
-    public var name: String {
+    public var name: String { String(localized: nameResource) }
+
+    public var nameResource: LocalizedStringResource {
         switch self {
         case .shape(let shape):
-            shape.name
+            shape.nameResource
         case .solid(let solid):
-            solid.name
+            solid.nameResource
         }
     }
 }

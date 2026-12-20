@@ -1,3 +1,4 @@
+import Foundation
 
 public enum CodableGraphicType: Codable, Equatable {
     
@@ -6,14 +7,16 @@ public enum CodableGraphicType: Codable, Equatable {
     
 }
 
-extension CodableGraphicType {
+extension CodableGraphicType: GraphicName {
     
-    public var name: String {
+    public var name: String { String(localized: nameResource) }
+
+    public var nameResource: LocalizedStringResource {
         switch self {
         case .content(let content):
-            content.name
+            content.nameResource
         case .effect(let effect):
-            effect.name
+            effect.nameResource
         }
     }
 }

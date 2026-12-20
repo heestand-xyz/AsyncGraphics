@@ -12,7 +12,7 @@ public class GraphicEnumProperty<T: GraphicEnum> where T.RawValue == String {
     
     public var allCases: [GraphicEnumCase] {
         T.allCases.map { enumCase in
-            GraphicEnumCase(rawValue: enumCase.rawValue, name: enumCase.name)
+            GraphicEnumCase(rawValue: enumCase.rawValue, name: enumCase.name, nameResource: enumCase.catalogNameResource)
         }
     }
     
