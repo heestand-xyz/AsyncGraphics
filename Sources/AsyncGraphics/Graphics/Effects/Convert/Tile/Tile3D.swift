@@ -11,9 +11,16 @@ import SpatialExtensions
 
 extension Graphic3D {
     
-    public enum TileError: Error {
+    public enum TileError: AGLocalizedError {
         case badResolution(Size3D)
         case badCount(Tile.Size)
+
+        public func errorResource(in locale: Locale) -> LocalizedStringResource {
+            switch self {
+            case .badResolution: return .ag("error.tile.badResolution", locale: locale)
+            case .badCount: return .ag("error.tile.badCount", locale: locale)
+            }
+        }
     }
     
     /// Tile render a ``Graphic3D`` with a very large resolution.

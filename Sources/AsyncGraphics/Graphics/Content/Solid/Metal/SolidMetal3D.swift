@@ -7,14 +7,13 @@ import Spatial
 
 extension Graphic3D {
     
-    public enum SolidMetal3DError: LocalizedError {
+    public enum SolidMetal3DError: AGLocalizedError {
         
         case metalFileNotFound
-        
-        public var errorDescription: String? {
+
+        public func errorResource(in locale: Locale) -> LocalizedStringResource {
             switch self {
-            case .metalFileNotFound:
-                return "AsyncGraphics - Graphic3D - Metal - Metal File Not Found"
+            case .metalFileNotFound: return .ag("error.metal.metalFileNotFound", locale: locale)
             }
         }
     }

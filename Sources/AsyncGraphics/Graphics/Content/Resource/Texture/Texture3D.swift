@@ -2,19 +2,19 @@
 //  Created by Anton Heestand on 2022-04-13.
 //
 
+import Foundation
 import Metal
 import TextureMap
 
 extension Graphic3D {
     
-    public enum Texture3DError: LocalizedError {
+    public enum Texture3DError: AGLocalizedError {
         
         case unsupportedType
-        
-        public var errorDescription: String? {
+
+        public func errorResource(in locale: Locale) -> LocalizedStringResource {
             switch self {
-            case .unsupportedType:
-                return "AsyncGraphics - Graphic3D - Texture - Unsupported Type"
+            case .unsupportedType: return .ag("error.texture3D.unsupportedType", locale: locale)
             }
         }
     }

@@ -10,19 +10,16 @@ import CoreGraphicsExtensions
 
 extension Graphic {
 
-    public enum ExtrapolateError: LocalizedError {
+    public enum ExtrapolateError: AGLocalizedError {
         case invalidCorners
         case invalidResolution
         case invalidSubdivisions
 
-        public var errorDescription: String? {
+        public func errorResource(in locale: Locale) -> LocalizedStringResource {
             switch self {
-            case .invalidCorners:
-                "Choose four distinct corners that form a convex quadrilateral."
-            case .invalidResolution:
-                "Set the output width and height to at least one pixel each."
-            case .invalidSubdivisions:
-                "Set the number of subdivisions to at least one."
+            case .invalidCorners: return .ag("error.extrapolate.invalidCorners", locale: locale)
+            case .invalidResolution: return .ag("error.extrapolate.invalidResolution", locale: locale)
+            case .invalidSubdivisions: return .ag("error.extrapolate.invalidSubdivisions", locale: locale)
             }
         }
     }

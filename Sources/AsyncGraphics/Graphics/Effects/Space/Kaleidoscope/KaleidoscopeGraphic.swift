@@ -1,3 +1,4 @@
+import Foundation
 import SwiftUI
 import CoreGraphics
 import PixelColor
@@ -21,7 +22,7 @@ extension CodableGraphic.Effect.Space {
         
         public var extendMode: GraphicEnumMetadata<Graphic.ExtendMode> = .init(
             value: .mirror,
-            docs: "Pixels outside the main bounds will use the extend mode when sampled. This will mainly affect pixels on the edges."
+            documentation: .localized("docs.graphic.effect.space.kaleidoscope.property.extendMode")
         )
         
         public func render(

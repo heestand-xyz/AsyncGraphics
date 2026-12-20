@@ -36,15 +36,14 @@ extension Graphic {
         let halfHeight: Float
     }
 
-    public enum LocationFromDepthError: String, LocalizedError {
+    public enum LocationFromDepthError: String, AGLocalizedError {
         case nonInvertibleViewProjectionMatrix
         case invalidOrthographicDepthRange
-        public var errorDescription: String? {
+
+        public func errorResource(in locale: Locale) -> LocalizedStringResource {
             switch self {
-            case .nonInvertibleViewProjectionMatrix:
-                "View-projection matrix is non-invertible."
-            case .invalidOrthographicDepthRange:
-                "Orthographic depth range is invalid."
+            case .nonInvertibleViewProjectionMatrix: return .ag("error.locationFromDepth.nonInvertibleViewProjectionMatrix", locale: locale)
+            case .invalidOrthographicDepthRange: return .ag("error.locationFromDepth.invalidOrthographicDepthRange", locale: locale)
             }
         }
     }

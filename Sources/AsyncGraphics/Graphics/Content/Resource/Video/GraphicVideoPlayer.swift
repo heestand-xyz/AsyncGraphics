@@ -3,6 +3,7 @@
 //
 
 @preconcurrency import AVKit
+import Foundation
 import Combine
 
 protocol GraphicVideoPlayerDelegate: AnyObject {
@@ -16,18 +17,20 @@ public final class GraphicVideoPlayer: Sendable {
     
     let id = UUID()
     
-    enum VideoPlayerError: LocalizedError {
+    enum VideoPlayerError: AGLocalizedError {
         case assetNotFound
         case resolutionNotFound
         case videoNotFound(name: String)
-        var errorDescription: String? {
+
+        func errorResource(in locale: Locale) -> LocalizedStringResource {
             switch self {
-            case .assetNotFound:
-                return "AsyncGraphics - Graphic - VideoPlayer - Asset Not Found"
-            case .resolutionNotFound:
-                return "AsyncGraphics - Graphic - VideoPlayer - Resolution Not Found"
+            case .assetNotFound: return .ag("error.videoPlayer.assetNotFound", locale: locale)
+            case .resolutionNotFound: return .ag("error.videoPlayer.resolutionNotFound", locale: locale)
             case .videoNotFound(let name):
-                return "AsyncGraphics - Graphic - VideoPlayer - Video Not Found \"\(name)\""
+                return LocalizedStringResource(
+                    "error.videoPlayer.videoNotFound", defaultValue: "The video “\(name)” could not be found.",
+                    locale: locale, bundle: .atURL(Bundle.module.bundleURL)
+                )
             }
         }
     }

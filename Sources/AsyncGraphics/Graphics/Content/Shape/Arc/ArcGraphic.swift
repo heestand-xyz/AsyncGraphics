@@ -1,3 +1,4 @@
+import Foundation
 import CoreGraphics
 import PixelColor
 import SwiftUI
@@ -14,12 +15,12 @@ extension CodableGraphic.Content.Shape {
                                                             options: .spatial)
         
         public var angle: GraphicMetadata<Angle> = .init(value: .fixed(.degrees(-90)),
-                                                         docs: "Center of the arc.")
+                                                         documentation: .localized("docs.graphic.content.shape.arc.property.angle"))
         public var length: GraphicMetadata<Angle> = .init(value: .fixed(.degrees(90)),
                                                           minimum: .fixed(.zero),
                                                           maximum: .fixed(.degrees(360)),
                                                           options: .spatial,
-                                                          docs: "The angle length of the arc.")
+                                                          documentation: .localized("docs.graphic.content.shape.arc.property.length"))
         
         public var foregroundColor: GraphicMetadata<PixelColor> = .init(value: .fixed(.white))
         public var backgroundColor: GraphicMetadata<PixelColor> = .init(value: .fixed(.clear))

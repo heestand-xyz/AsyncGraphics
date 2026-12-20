@@ -2,17 +2,17 @@
 //  Created by Anton Heestand on 2022-04-13.
 //
 
+import Foundation
 import TextureMap
 import Metal
 
-enum ArrayMergeError: LocalizedError {
+enum ArrayMergeError: AGLocalizedError {
     
     case emptyArray
-    
-    var errorDescription: String? {
+
+    func errorResource(in locale: Locale) -> LocalizedStringResource {
         switch self {
-        case .emptyArray:
-            return "AsyncGraphics - Merge - Empty Array"
+        case .emptyArray: return .ag("error.arrayMerge.emptyArray", locale: locale)
         }
     }
 }

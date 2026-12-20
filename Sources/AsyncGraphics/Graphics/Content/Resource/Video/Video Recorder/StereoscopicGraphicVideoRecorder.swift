@@ -5,6 +5,7 @@
 #if !os(tvOS)
 
 @preconcurrency import AVFoundation
+import Foundation
 import TextureMap
 import VideoToolbox
 
@@ -41,7 +42,7 @@ public actor StereoscopicGraphicVideoRecorder: GraphicVideoRecordable {
     
     private let spatialMetadata: SpatialGraphicMetadata
     
-    enum RecordError: LocalizedError {
+    enum RecordError: AGLocalizedError {
         
         case alreadyStarted
         case settingsFailedToApply
@@ -57,37 +58,32 @@ public actor StereoscopicGraphicVideoRecorder: GraphicVideoRecordable {
         case currentlyAppending
         case bufferPoolNotFound
         case failedToConvertFrame(code: Int)
-        
-        var errorDescription: String? {
+
+        func errorResource(in locale: Locale) -> LocalizedStringResource {
             switch self {
-            case .alreadyStarted:
-                return "AsyncGraphics - StereoscopicGraphicVideoRecorder - Already Started"
-            case .settingsFailedToApply:
-                return "AsyncGraphics - StereoscopicGraphicVideoRecorder - Settings Failed to Apply"
-            case .failedToCreateSession:
-                return "AsyncGraphics - StereoscopicGraphicVideoRecorder - Failed to Create Session"
-            case .startNotCalled:
-                return "AsyncGraphics - StereoscopicGraphicVideoRecorder - Start Not Called"
-            case .noFramesRecorded:
-                return "AsyncGraphics - StereoscopicGraphicVideoRecorder - No Frames Recorded"
-            case .mismatchResolution:
-                return "AsyncGraphics - StereoscopicGraphicVideoRecorder - Mismatch Resolution"
-            case .failedToGetImageBuffer:
-                return "AsyncGraphics - StereoscopicGraphicVideoRecorder - Failed to Get Image Buffer"
-            case .isNotReadyForMoreMediaData:
-                return "AsyncGraphics - StereoscopicGraphicVideoRecorder - Is Not Ready For More Media Data"
+            case .alreadyStarted: return .ag("error.record.alreadyStarted", locale: locale)
+            case .settingsFailedToApply: return .ag("error.record.settingsFailedToApply", locale: locale)
+            case .failedToCreateSession: return .ag("error.record.failedToCreateSession", locale: locale)
+            case .startNotCalled: return .ag("error.record.startNotCalled", locale: locale)
+            case .noFramesRecorded: return .ag("error.record.noFramesRecorded", locale: locale)
+            case .mismatchResolution: return .ag("error.record.mismatchResolution", locale: locale)
+            case .failedToGetImageBuffer: return .ag("error.record.failedToGetImageBuffer", locale: locale)
+            case .isNotReadyForMoreMediaData: return .ag("error.record.isNotReadyForMoreMediaData", locale: locale)
             case .badWriterState(let status, let error):
-                return "AsyncGraphics - StereoscopicGraphicVideoRecorder - Bad Writer State (\(status))\(error != nil ? "\n\n\(error!)" : "")"
-            case .writerFailed:
-                return "AsyncGraphics - StereoscopicGraphicVideoRecorder - Writer Failed"
-            case .appendFailed:
-                return "AsyncGraphics - StereoscopicGraphicVideoRecorder - Append Failed"
-            case .currentlyAppending:
-                return "AsyncGraphics - StereoscopicGraphicVideoRecorder - Currently Appending"
-            case .bufferPoolNotFound:
-                return "AsyncGraphics - StereoscopicGraphicVideoRecorder - Buffer Pool Not Found"
+                let detail: String = error.map { "\n\n" + $0 } ?? ""
+                return LocalizedStringResource(
+                    "error.record.badWriterState", defaultValue: "The video writer is in an invalid state (\(status)).\(detail)",
+                    locale: locale, bundle: .atURL(Bundle.module.bundleURL)
+                )
+            case .writerFailed: return .ag("error.record.writerFailed", locale: locale)
+            case .appendFailed: return .ag("error.record.appendFailed", locale: locale)
+            case .currentlyAppending: return .ag("error.record.currentlyAppending", locale: locale)
+            case .bufferPoolNotFound: return .ag("error.record.bufferPoolNotFound", locale: locale)
             case .failedToConvertFrame(let code):
-                return "AsyncGraphics - StereoscopicGraphicVideoRecorder - Failed to Convert Frame with Code \(code)"
+                return LocalizedStringResource(
+                    "error.record.failedToConvertFrame", defaultValue: "The stereo frame could not be converted (code \(code)).",
+                    locale: locale, bundle: .atURL(Bundle.module.bundleURL)
+                )
             }
         }
     }
@@ -196,11 +192,7 @@ public actor StereoscopicGraphicVideoRecorder: GraphicVideoRecordable {
         }
         
         guard av.writer.status == .writing else {
-            var errorString: String?
-            if let error = av.writer.error {
-                errorString = error.localizedDescription + "\n\n" + String(describing: error)
-            }
-            throw RecordError.badWriterState(av.writer.status.rawValue, errorString)
+            throw RecordError.badWriterState(av.writer.status.rawValue, av.writer.error?.localizedDescription)
         }
         
         guard leftGraphic.resolution == resolution,

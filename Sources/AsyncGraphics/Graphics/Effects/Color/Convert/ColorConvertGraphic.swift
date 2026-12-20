@@ -1,3 +1,4 @@
+import Foundation
 import SwiftUI
 import CoreGraphics
 import PixelColor
@@ -7,15 +8,12 @@ extension CodableGraphic.Effect.Color {
     @GraphicMacro
     public final class ColorConvert: ColorEffectGraphicProtocol {
         
-        public var docs: String {
-            """
-            Convert between color models.
-            For HSV and the all channel option; hue is red, saturation is green, and value / brightness is blue.
-            """
+        public var docsResource: LocalizedStringResource? {
+            .ag("docs.graphic.effect.color.colorConvert")
         }
         
-        public var tags: [String] {
-            ["RGB", "HSV", "Channels"]
+        public var tagResources: [LocalizedStringResource] {
+            [.ag("tag.rgb"), .ag("tag.hsv"), .ag("tag.channels")]
         }
         
         public var conversion: GraphicEnumMetadata<Graphic.ColorConversion> = .init(value: .rgbToHSV)

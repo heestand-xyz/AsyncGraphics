@@ -8,12 +8,12 @@ import PixelColor
 
 extension Graphic {
     
-    enum StackError: LocalizedError {
+    enum StackError: AGLocalizedError {
         case noGraphicsProvided
-        var errorDescription: String? {
+
+        func errorResource(in locale: Locale) -> LocalizedStringResource {
             switch self {
-            case .noGraphicsProvided:
-                return "AsyncGraphics - Stack - No Graphics Provided"
+            case .noGraphicsProvided: return .ag("error.stack.noGraphicsProvided", locale: locale)
             }
         }
     }

@@ -1,3 +1,4 @@
+import Foundation
 import SwiftUI
 import CoreGraphics
 
@@ -6,12 +7,12 @@ extension CodableGraphic.Effect.Space {
     @GraphicMacro
     public final class RainbowBlur: SpaceEffectGraphicProtocol {
         
-        public var docs: String {
-            "Rainbow Blur a graphic."
+        public var docsResource: LocalizedStringResource? {
+            .ag("docs.graphic.effect.space.rainbowBlur")
         }
         
-        public var tags: [String] {
-            Graphic.RainbowBlurType.allCases.map(\.name)
+        public var tagResources: [LocalizedStringResource] {
+            Graphic.RainbowBlurType.allCases.map(\.nameResource)
         }
         
         public var style: GraphicEnumMetadata<Graphic.RainbowBlurType> = .init(value: .circle)
@@ -33,7 +34,7 @@ extension CodableGraphic.Effect.Space {
         
         public var extendMode: GraphicEnumMetadata<Graphic.ExtendMode> = .init(
             value: .stretch,
-            docs: "Pixels outside the main bounds will use the extend mode when sampled. This will mainly affect pixels on the edges."
+            documentation: .localized("docs.graphic.effect.space.rainbowBlur.property.extendMode")
         )
         
         public func render(

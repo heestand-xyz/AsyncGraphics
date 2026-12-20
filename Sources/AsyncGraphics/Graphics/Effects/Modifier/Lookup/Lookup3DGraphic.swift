@@ -1,3 +1,4 @@
+import Foundation
 import SwiftUI
 import Spatial
 import CoreGraphics
@@ -8,8 +9,8 @@ extension CodableGraphic3D.Effect.Modifier {
     @GraphicMacro
     public final class Lookup: ModifierEffectGraphic3DProtocol {
         
-        public var docs: String {
-            "Lookup colors in the second graphic based on the first graphics luminance."
+        public var docsResource: LocalizedStringResource? {
+            .ag("docs.graphic.effect.modifier.lookup")
         }
         
         public var sampleCoordinate: GraphicMetadata<CGFloat> = .init(value: .fixed(0.5))

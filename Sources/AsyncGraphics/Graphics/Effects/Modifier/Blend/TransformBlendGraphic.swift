@@ -1,3 +1,4 @@
+import Foundation
 import SwiftUI
 import CoreGraphics
 
@@ -6,12 +7,12 @@ extension CodableGraphic.Effect.Modifier {
     @GraphicMacro
     public final class TransformBlend: ModifierEffectGraphicProtocol, BlendEffectGraphicProtocol {
         
-        public var docs: String {
-            "Blend two graphics together and apply a transform to the trailing graphic."
+        public var docsResource: LocalizedStringResource? {
+            .ag("docs.graphic.effect.modifier.transformBlend")
         }
         
-        public var tags: [String] {
-            Graphic.BlendMode.allCases.map(\.name)
+        public var tagResources: [LocalizedStringResource] {
+            Graphic.BlendMode.allCases.map(\.nameResource)
         }
         
         public var blendingMode: GraphicEnumMetadata<Graphic.BlendMode> = .init(value: .add)
@@ -40,7 +41,7 @@ extension CodableGraphic.Effect.Modifier {
         
         public var extendMode: GraphicEnumMetadata<Graphic.ExtendMode> = .init(
             value: .zero,
-            docs: "Pixels outside the main bounds will use the extend mode when sampled. This will mainly affect pixels on the edges."
+            documentation: .localized("docs.graphic.effect.modifier.transformBlend.property.extendMode")
         )
         
         public func blendParameters(at resolution: CGSize) -> Graphic.BlendParameters {

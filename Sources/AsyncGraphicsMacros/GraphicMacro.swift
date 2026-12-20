@@ -9,6 +9,8 @@ public struct GraphicMacro: MemberMacro, MemberAttributeMacro {
         "properties",
         "docs",
         "tags",
+        "docsResource",
+        "tagResources",
     ]
     
     public static func expansion(

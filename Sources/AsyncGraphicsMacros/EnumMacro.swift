@@ -28,7 +28,7 @@ public struct EnumMacro: MemberMacro {
         
         let nameCases: [String] = enumCases.map { enumCase in
             """
-            case .\(enumCase): String(localized: "option.\(rawCamelCaseName).\(enumCase)", bundle: .module)
+            case .\(enumCase): LocalizedStringResource("option.\(rawCamelCaseName).\(enumCase)", bundle: .atURL(Bundle.module.bundleURL))
             """
         }
         
@@ -43,7 +43,10 @@ public struct EnumMacro: MemberMacro {
             public var id: String { rawValue }
             """),
             DeclSyntax(stringLiteral: """
-            public var name: String {
+            public var name: String { String(localized: nameResource) }
+            """),
+            DeclSyntax(stringLiteral: """
+            public var nameResource: LocalizedStringResource {
                 switch self {
                 \(nameCases.joined(separator: "\n"))
                 }

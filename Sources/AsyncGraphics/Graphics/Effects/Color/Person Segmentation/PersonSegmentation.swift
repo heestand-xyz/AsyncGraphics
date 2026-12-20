@@ -1,14 +1,15 @@
+import Foundation
 import Vision
 import TextureMap
 
 extension Graphic {
     
-    enum PersonSegmentationError: LocalizedError {
+    enum PersonSegmentationError: AGLocalizedError {
         case noResults
-        var errorDescription: String? {
+
+        func errorResource(in locale: Locale) -> LocalizedStringResource {
             switch self {
-            case .noResults:
-                return "AsyncGraphics - Person Segmentation - No Results"
+            case .noResults: return .ag("error.personSegmentation.noResults", locale: locale)
             }
         }
     }

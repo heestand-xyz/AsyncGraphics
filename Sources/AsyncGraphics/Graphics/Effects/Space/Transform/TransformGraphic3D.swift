@@ -1,3 +1,4 @@
+import Foundation
 import SwiftUI
 import Spatial
 import SpatialExtensions
@@ -9,8 +10,15 @@ extension CodableGraphic3D.Effect.Space {
     @GraphicMacro
     public final class Transform: SpaceEffectGraphic3DProtocol {
         
-        public var tags: [String] {
-            ["Translation", "Offset", "Position", "Size", "Scale", "Rotation"]
+        public var tagResources: [LocalizedStringResource] {
+            [
+                .ag("tag.translation"),
+                .ag("tag.offset"),
+                .ag("tag.position"),
+                .ag("tag.size"),
+                .ag("tag.scale"),
+                .ag("tag.rotation"),
+            ]
         }
         
         public var translation: GraphicMetadata<Point3D> = .init(value: .zero,
@@ -25,7 +33,7 @@ extension CodableGraphic3D.Effect.Space {
         
         public var extendMode: GraphicEnumMetadata<Graphic.ExtendMode> = .init(
             value: .stretch,
-            docs: "Voxels outside the main bounds will use the extend mode when sampled. This will mainly affect voxels on the edges."
+            documentation: .localized("docs.graphic3D.effect.space.transform.property.extendMode")
         )
         
         public func render(

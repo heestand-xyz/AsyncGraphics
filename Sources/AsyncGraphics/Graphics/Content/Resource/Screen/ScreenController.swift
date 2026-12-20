@@ -4,6 +4,7 @@
 
 #if os(macOS)
 
+import Foundation
 import Metal
 @preconcurrency import AVKit
 
@@ -11,26 +12,21 @@ import Metal
 
 final class ScreenController: NSObject, Sendable {
     
-    enum ScreenError: LocalizedError {
+    enum ScreenError: AGLocalizedError {
         
         case indexOutOfBounds
         case inputCanNotBeCreated
         case inputCanNotBeAdded
         case outputCanNotBeAdded
         case sessionPresetCanNotBeSet
-        
-        var errorDescription: String? {
+
+        func errorResource(in locale: Locale) -> LocalizedStringResource {
             switch self {
-            case .indexOutOfBounds:
-                return "AsyncGraphics - Screen - Index Out of Bounds"
-            case .inputCanNotBeCreated:
-                return "AsyncGraphics - Screen - Input Can Not be Created"
-            case .inputCanNotBeAdded:
-                return "AsyncGraphics - Screen - Input Can Not be Added"
-            case .outputCanNotBeAdded:
-                return "AsyncGraphics - Screen - Output Can Not be Added"
-            case .sessionPresetCanNotBeSet:
-                return "AsyncGraphics - Screen - Session Preset Can Not be Added"
+            case .indexOutOfBounds: return .ag("error.screen.indexOutOfBounds", locale: locale)
+            case .inputCanNotBeCreated: return .ag("error.screen.inputCanNotBeCreated", locale: locale)
+            case .inputCanNotBeAdded: return .ag("error.screen.inputCanNotBeAdded", locale: locale)
+            case .outputCanNotBeAdded: return .ag("error.screen.outputCanNotBeAdded", locale: locale)
+            case .sessionPresetCanNotBeSet: return .ag("error.screen.sessionPresetCanNotBeSet", locale: locale)
             }
         }
     }

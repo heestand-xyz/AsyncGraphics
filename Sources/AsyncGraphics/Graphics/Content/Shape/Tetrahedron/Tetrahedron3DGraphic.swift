@@ -1,3 +1,4 @@
+import Foundation
 import Spatial
 import CoreGraphics
 import PixelColor
@@ -7,12 +8,12 @@ extension CodableGraphic3D.Content.Shape {
     @GraphicMacro
     public final class Tetrahedron: ShapeContentGraphic3DProtocol {
         
-        public var docs: String {
-            "A 3D shape with four triangular faces, six edges, and four vertices."
+        public var docsResource: LocalizedStringResource? {
+            .ag("docs.graphic.content.shape.tetrahedron")
         }
         
         public var axis: GraphicEnumMetadata<Graphic3D.Axis> = .init(value: .z,
-         docs: "The axis in which the base plane and top point goes through.")
+         documentation: .localized("docs.graphic.content.shape.tetrahedron.property.axis"))
         
         public var position: GraphicMetadata<Point3D> = .init(options: .spatial)
         

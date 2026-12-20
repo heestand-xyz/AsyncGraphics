@@ -2,6 +2,7 @@
 //  Created by Anton Heestand on 2022-04-27.
 //
 
+import Foundation
 import Metal
 @preconcurrency import AVKit
 import os
@@ -18,23 +19,19 @@ extension Graphic {
             let handler: @Sendable (Graphic?) -> Void
         }
         
-        public enum CameraError: LocalizedError, Sendable {
+        public enum CameraError: AGLocalizedError, Sendable {
             
             case captureDeviceNotSupported
             case inputCanNotBeAdded
             case outputCanNotBeAdded
             case sessionPresetCanNotBeSet
-            
-            public var errorDescription: String? {
+
+            public func errorResource(in locale: Locale) -> LocalizedStringResource {
                 switch self {
-                case .captureDeviceNotSupported:
-                    return "AsyncGraphics - Camera - Capture Device Not Supported"
-                case .inputCanNotBeAdded:
-                    return "AsyncGraphics - Camera - Input Can Not be Added"
-                case .outputCanNotBeAdded:
-                    return "AsyncGraphics - Camera - Output Can Not be Added"
-                case .sessionPresetCanNotBeSet:
-                    return "AsyncGraphics - Camera - Session Preset Can Not be Set"
+                case .captureDeviceNotSupported: return .ag("error.camera.captureDeviceNotSupported", locale: locale)
+                case .inputCanNotBeAdded: return .ag("error.camera.inputCanNotBeAdded", locale: locale)
+                case .outputCanNotBeAdded: return .ag("error.camera.outputCanNotBeAdded", locale: locale)
+                case .sessionPresetCanNotBeSet: return .ag("error.camera.sessionPresetCanNotBeSet", locale: locale)
                 }
             }
         }

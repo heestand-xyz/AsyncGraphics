@@ -1,3 +1,4 @@
+import Foundation
 import SwiftUI
 import CoreGraphics
 import PixelColor
@@ -7,12 +8,12 @@ extension CodableGraphic.Effect.Modifier {
     @GraphicMacro
     public final class LumaLevels: ModifierEffectGraphicProtocol, PlacedModifierEffectGraphicProtocol {
         
-        public var docs: String {
-            "Level the first graphic based on the second graphic's luminance."
+        public var docsResource: LocalizedStringResource? {
+            .ag("docs.graphic.effect.modifier.lumaLevels")
         }
         
-        public var tags: [String] {
-            ["Luminance"]
+        public var tagResources: [LocalizedStringResource] {
+            [.ag("tag.luminance")]
         }
         
         public var brightness: GraphicMetadata<CGFloat> = .init(value: .fixed(1.0),
@@ -23,20 +24,20 @@ extension CodableGraphic.Effect.Modifier {
         public var contrast: GraphicMetadata<CGFloat> = .init()
         
         public var gamma: GraphicMetadata<CGFloat> = .init(value: .fixed(1.0),
-                                                           docs: "Adjustment of light.")
+                                                           documentation: .localized("docs.graphic.effect.modifier.lumaLevels.property.gamma"))
         
         public var isInverted: GraphicMetadata<Bool> = .init()
         
-        public var isSmooth: GraphicMetadata<Bool> = .init(docs: "Applies an s-curve of smooth contrast to the graphic. (With a sine curve)")
+        public var isSmooth: GraphicMetadata<Bool> = .init(documentation: .localized("docs.graphic.effect.modifier.lumaLevels.property.isSmooth"))
         
         public var opacity: GraphicMetadata<CGFloat> = .init(value: .fixed(1.0))
         
         public var offset: GraphicMetadata<CGFloat> = .init(minimum: .fixed(-1.0),
-                                                            docs: "Exposure offset. (With addition)")
+                                                            documentation: .localized("docs.graphic.effect.modifier.lumaLevels.property.offset"))
         
         public var lumaGamma: GraphicMetadata<CGFloat> = .init(value: .fixed(1.0),
                                                                maximum: .fixed(2.0),
-                                                               docs: "Adjustment of light on the modifier graphic.")
+                                                               documentation: .localized("docs.graphic.effect.modifier.lumaLevels.property.lumaGamma"))
         
         public var placement: GraphicEnumMetadata<Graphic.Placement> = .init(value: .fill)
 

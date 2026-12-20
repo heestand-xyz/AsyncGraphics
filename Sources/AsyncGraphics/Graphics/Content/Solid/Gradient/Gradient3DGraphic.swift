@@ -1,3 +1,4 @@
+import Foundation
 import Spatial
 import CoreGraphics
 import PixelColor
@@ -24,10 +25,10 @@ extension CodableGraphic3D.Content.Solid {
         
         public var gamma: GraphicMetadata<CGFloat> = .init(value: .fixed(1.0),
                                                            maximum: .fixed(2.0),
-                                                           docs: "Adjustment of light.")
+                                                           documentation: .localized("docs.graphic.content.solid.gradient.property.gamma"))
         
         public var extend: GraphicEnumMetadata<Graphic.GradientExtend> = .init(value: .zero,
-                                                                               docs: "Property for what to do with values extending above 1.0 and below 0.0. This property has no effect until position, scale or offset are modified.")
+                                                                               documentation: .localized("docs.graphic.content.solid.gradient.property.extend"))
         
         public func render(
             at resolution: Size3D,

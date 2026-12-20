@@ -1,3 +1,4 @@
+import Foundation
 import CoreGraphics
 import Metal
 import PixelColor
@@ -5,16 +6,16 @@ import TextureMap
 
 extension Graphic {
 
-    public enum RasterizedPathError: LocalizedError {
+    public enum RasterizedPathError: AGLocalizedError {
         case invalidResolution
         case bitmapCreationFailed
         case textureCreationFailed
 
-        public var errorDescription: String? {
+        public func errorResource(in locale: Locale) -> LocalizedStringResource {
             switch self {
-            case .invalidResolution: "AsyncGraphics - Rasterized Path - Invalid resolution."
-            case .bitmapCreationFailed: "AsyncGraphics - Rasterized Path - Could not create the bitmap."
-            case .textureCreationFailed: "AsyncGraphics - Rasterized Path - Could not create the texture."
+            case .invalidResolution: return .ag("error.rasterizedPath.invalidResolution", locale: locale)
+            case .bitmapCreationFailed: return .ag("error.rasterizedPath.bitmapCreationFailed", locale: locale)
+            case .textureCreationFailed: return .ag("error.rasterizedPath.textureCreationFailed", locale: locale)
             }
         }
     }

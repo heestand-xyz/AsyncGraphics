@@ -1,3 +1,4 @@
+import Foundation
 import SwiftUI
 import CoreGraphics
 import PixelColor
@@ -7,17 +8,17 @@ extension CodableGraphic.Effect.Color {
     @GraphicMacro
     public final class Saliency: ColorEffectGraphicProtocol {
         
-        public var docs: String {
-            "Detect attention or objectness of a graphic, as a monochrome heat map."
+        public var docsResource: LocalizedStringResource? {
+            .ag("docs.graphic.effect.color.saliency")
         }
         
-        public var tags: [String] {
-            ["Attention", "Objectness", "Heat Map"]
+        public var tagResources: [LocalizedStringResource] {
+            [.ag("tag.attention"), .ag("tag.objectness"), .ag("tag.heatMap")]
         }
         
-        public var saliencyType: GraphicEnumMetadata<Graphic.SaliencyType> = .init(value: .attention, docs: "The saliency type defines the strategy used to estimate visual importance in an image, attention for relevance weighting and objectness for detecting potential object regions.")
+        public var saliencyType: GraphicEnumMetadata<Graphic.SaliencyType> = .init(value: .attention, documentation: .localized("docs.graphic.effect.color.saliency.property.saliencyType"))
         
-        public var keepResolution: GraphicMetadata<Bool> = .init(value: .fixed(false), docs: "Keep the same resolution as the input, by scaling up the output.")
+        public var keepResolution: GraphicMetadata<Bool> = .init(value: .fixed(false), documentation: .localized("docs.graphic.effect.color.saliency.property.keepResolution"))
         
         public func render(
             with graphic: Graphic,

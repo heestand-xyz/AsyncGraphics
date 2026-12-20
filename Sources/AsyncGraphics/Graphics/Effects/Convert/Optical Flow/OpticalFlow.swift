@@ -5,6 +5,7 @@
 //  Created by Anton Heestand on 2025-08-04.
 //
 
+import Foundation
 import Vision
 import TextureMap
 import CoreVideo
@@ -27,12 +28,12 @@ extension Graphic {
         }
     }
     
-    enum OpticalFlowError: String, LocalizedError {
+    enum OpticalFlowError: String, AGLocalizedError {
         case opticalFlowRequestFailed
-        var errorDescription: String? {
+
+        func errorResource(in locale: Locale) -> LocalizedStringResource {
             switch self {
-            case .opticalFlowRequestFailed:
-                "Optical flow request failed."
+            case .opticalFlowRequestFailed: return .ag("error.opticalFlow.opticalFlowRequestFailed", locale: locale)
             }
         }
     }

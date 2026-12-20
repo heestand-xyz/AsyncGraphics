@@ -7,14 +7,13 @@ import CoreGraphics
 
 extension Graphic {
     
-    public enum ArrayMetalError: LocalizedError {
+    public enum ArrayMetalError: AGLocalizedError {
         
         case metalFileNotFound
-        
-        public var errorDescription: String? {
+
+        public func errorResource(in locale: Locale) -> LocalizedStringResource {
             switch self {
-            case .metalFileNotFound:
-                return "AsyncGraphics - Graphic - Metal - Metal File Not Found"
+            case .metalFileNotFound: return .ag("error.metal.metalFileNotFound", locale: locale)
             }
         }
     }

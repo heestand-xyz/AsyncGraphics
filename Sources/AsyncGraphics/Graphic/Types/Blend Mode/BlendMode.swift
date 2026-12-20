@@ -2,6 +2,8 @@
 //  Created by Anton Heestand on 2022-04-03.
 //
 
+import Foundation
+
 @available(*, deprecated, renamed: "Graphic.BlendMode")
 typealias BlendingMode = Graphic.BlendMode
 

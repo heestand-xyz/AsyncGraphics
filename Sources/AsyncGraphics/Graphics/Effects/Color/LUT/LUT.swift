@@ -19,7 +19,7 @@ extension Graphic {
         case linear
     }
     
-    public enum LUTError: Error {
+    public enum LUTError: AGLocalizedError {
         case fileNotFound
         case resolutionIsNonSquareAspectRatio
         case resolutionIsNotPowerOfTwo
@@ -35,6 +35,26 @@ extension Graphic {
         case corruptFormat
         case dataToStringFailed
         case indexOutOfBounds
+
+        public func errorResource(in locale: Locale) -> LocalizedStringResource {
+            switch self {
+            case .fileNotFound: return .ag("error.lut.fileNotFound", locale: locale)
+            case .resolutionIsNonSquareAspectRatio: return .ag("error.lut.resolutionIsNonSquareAspectRatio", locale: locale)
+            case .resolutionIsNotPowerOfTwo: return .ag("error.lut.resolutionIsNotPowerOfTwo", locale: locale)
+            case .resolutionIsNotLinear: return .ag("error.lut.resolutionIsNotLinear", locale: locale)
+            case .resolutionUnknown: return .ag("error.lut.resolutionUnknown", locale: locale)
+            case .sizeCorrupt: return .ag("error.lut.sizeCorrupt", locale: locale)
+            case .sizeNotFound: return .ag("error.lut.sizeNotFound", locale: locale)
+            case .sizeNotAPowerOfTwo: return .ag("error.lut.sizeNotAPowerOfTwo", locale: locale)
+            case .badColorCount: return .ag("error.lut.badColorCount", locale: locale)
+            case .tooSmallSize: return .ag("error.lut.tooSmallSize", locale: locale)
+            case .tooLargeSize: return .ag("error.lut.tooLargeSize", locale: locale)
+            case .unknownFormat: return .ag("error.lut.unknownFormat", locale: locale)
+            case .corruptFormat: return .ag("error.lut.corruptFormat", locale: locale)
+            case .dataToStringFailed: return .ag("error.lut.dataToStringFailed", locale: locale)
+            case .indexOutOfBounds: return .ag("error.lut.indexOutOfBounds", locale: locale)
+            }
+        }
     }
     
     // MARK: Apply LUT
@@ -606,8 +626,14 @@ extension Graphic {
         (n > 0) && ((n & (n - 1)) == 0)
     }
     
-    enum CubeRootError: Error {
+    enum CubeRootError: AGLocalizedError {
         case nonIntAfterCubeRoot
+
+        func errorResource(in locale: Locale) -> LocalizedStringResource {
+            switch self {
+            case .nonIntAfterCubeRoot: return .ag("error.cubeRoot.nonIntAfterCubeRoot", locale: locale)
+            }
+        }
     }
     
     private static func cubeRoot(_ value: Int) throws -> Int {

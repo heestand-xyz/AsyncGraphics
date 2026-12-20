@@ -1,3 +1,4 @@
+import Foundation
 import SwiftUI
 import CoreGraphics
 import PixelColor
@@ -7,12 +8,12 @@ extension CodableGraphic.Effect.Color {
     @GraphicMacro
     public final class PersonSegmentation: ColorEffectGraphicProtocol {
         
-        public var docs: String {
-            "Background removal."
+        public var docsResource: LocalizedStringResource? {
+            .ag("docs.graphic.effect.color.personSegmentation")
         }
         
-        public var tags: [String] {
-            ["Background Removal"]
+        public var tagResources: [LocalizedStringResource] {
+            [.ag("tag.backgroundRemoval")]
         }
         
         public var isMask: GraphicMetadata<Bool> = .init(value: .fixed(false))

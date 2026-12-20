@@ -11,11 +11,13 @@ import PixelColor
 
 extension Graphic3D {
 
-    public enum StackError: LocalizedError {
+    public enum StackError: AGLocalizedError {
         case noGraphicsProvided
 
-        public var errorDescription: String? {
-            "Provide at least one 3D graphic to stack."
+        public func errorResource(in locale: Locale) -> LocalizedStringResource {
+            switch self {
+            case .noGraphicsProvided: return .ag("error.stack3D.noGraphicsProvided", locale: locale)
+            }
         }
     }
 

@@ -5,7 +5,9 @@ public class AnyGraphicEnumProperty: AnyGraphicProperty {
     
     public let key: String
     public let name: String
-    public let docs: String
+    private let documentation: GraphicPropertyDocumentation
+    public var docs: String { documentation.text }
+    public var docsResource: LocalizedStringResource? { documentation.resource }
     
     public let rawValue: String
     public let defaultRawValue: String
@@ -16,7 +18,7 @@ public class AnyGraphicEnumProperty: AnyGraphicProperty {
     init<T: GraphicEnum>(
         key: String,
         name: String,
-        docs: String,
+        documentation: GraphicPropertyDocumentation,
         value: T,
         defaultValue: T,
         allCases: [GraphicEnumCase],
@@ -25,7 +27,7 @@ public class AnyGraphicEnumProperty: AnyGraphicProperty {
         
         self.key = key
         self.name = name
-        self.docs = docs
+        self.documentation = documentation
         
         rawValue = value.rawValue
         defaultRawValue = defaultValue.rawValue
@@ -61,7 +63,13 @@ public extension AnyGraphicEnumProperty {
 
 extension AnyGraphicEnumProperty {
     
-    enum GraphicEnumError: Error {
+    enum GraphicEnumError: AGLocalizedError {
         case caseUnknown
+
+        func errorResource(in locale: Locale) -> LocalizedStringResource {
+            switch self {
+            case .caseUnknown: return .ag("error.graphicEnum.caseUnknown", locale: locale)
+            }
+        }
     }
 }

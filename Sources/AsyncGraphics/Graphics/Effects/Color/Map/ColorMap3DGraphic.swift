@@ -1,3 +1,4 @@
+import Foundation
 import SwiftUI
 import Spatial
 import CoreGraphics
@@ -8,8 +9,8 @@ extension CodableGraphic3D.Effect.Color {
     @GraphicMacro
     public final class ColorMap: ColorEffectGraphic3DProtocol {
         
-        public var docs: String {
-            "Map colors with a 2 stop gradient, from background to foreground."
+        public var docsResource: LocalizedStringResource? {
+            .ag("docs.graphic.effect.color.colorMap")
         }
         
         public var foregroundColor: GraphicMetadata<PixelColor> = .init(value: .fixed(.white))

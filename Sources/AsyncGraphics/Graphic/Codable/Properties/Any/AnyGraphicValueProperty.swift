@@ -7,7 +7,9 @@ public class AnyGraphicValueProperty: AnyGraphicProperty {
     
     public let key: String
     public let name: String
-    public let docs: String
+    private let documentation: GraphicPropertyDocumentation
+    public var docs: String { documentation.text }
+    public var docsResource: LocalizedStringResource? { documentation.resource }
     
     public let value: String
     public let defaultValue: String
@@ -21,7 +23,7 @@ public class AnyGraphicValueProperty: AnyGraphicProperty {
     init<T: GraphicValue>(type: GraphicValueType,
                           key: String,
                           name: String,
-                          docs: String,
+                          documentation: GraphicPropertyDocumentation,
                           value: GraphicMetadataValue<T>,
                           defaultValue: GraphicMetadataValue<T>,
                           minimumValue: GraphicMetadataValue<T>,
@@ -33,7 +35,7 @@ public class AnyGraphicValueProperty: AnyGraphicProperty {
         
         self.key = key
         self.name = name
-        self.docs = docs
+        self.documentation = documentation
         
         self.value = try Self.encode(value)
         self.defaultValue = try Self.encode(defaultValue)

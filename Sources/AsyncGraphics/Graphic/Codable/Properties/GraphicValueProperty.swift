@@ -30,7 +30,7 @@ extension GraphicValueProperty {
             type: type,
             key: key,
             name: name,
-            docs: wrappedValue.docs,
+            documentation: wrappedValue.documentation,
             value: wrappedValue.value,
             defaultValue: wrappedValue.defaultValue,
             minimumValue: wrappedValue.minimumValue,

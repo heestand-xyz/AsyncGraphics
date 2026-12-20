@@ -11,7 +11,7 @@ import ImageIO
 import UniformTypeIdentifiers
 
 extension Graphic {
-    enum StereoscopicError: String, LocalizedError {
+    enum StereoscopicError: String, AGLocalizedError {
         case imageSourceCreateFailed
         case imageSourcePropertiesNotFound
         case imageGroupsNotFound
@@ -23,30 +23,20 @@ extension Graphic {
         case failedToCreateStereoImage
         case invalidCalibration
         case failedToFinializeStereoImage
-        var errorDescription: String? {
+
+        func errorResource(in locale: Locale) -> LocalizedStringResource {
             switch self {
-            case .imageSourceCreateFailed:
-                "AsyncGraphics: Image source create failed"
-            case .imageSourcePropertiesNotFound:
-                "AsyncGraphics: Image source properties not found."
-            case .imageGroupsNotFound:
-                "AsyncGraphics: Image groups not found."
-            case .imageStereoPairNotFound:
-                "AsyncGraphics: Image stereo pair not found."
-            case .imageStereoPropertiesNotFound:
-                "AsyncGraphics: Image stereo properties not found."
-            case .imageIsNotStereoscopic:
-                "AsyncGraphics: Image is not stereoscopic."
-            case .imageNotFound:
-                "AsyncGraphics: Image not found."
-            case .stereoscopicResolutionMismatch:
-                "AsyncGraphics: Stereoscopic resolution mismatch."
-            case .invalidCalibration:
-                "Use a positive baseline, a horizontal field of view between 0 and 180 degrees, and a disparity adjustment between -1 and 1."
-            case .failedToCreateStereoImage:
-                "AsyncGraphics: Failed to create stereo image."
-            case .failedToFinializeStereoImage:
-                "AsyncGraphics: Failed to finalize stereo image."
+            case .imageSourceCreateFailed: return .ag("error.stereoscopic.imageSourceCreateFailed", locale: locale)
+            case .imageSourcePropertiesNotFound: return .ag("error.stereoscopic.imageSourcePropertiesNotFound", locale: locale)
+            case .imageGroupsNotFound: return .ag("error.stereoscopic.imageGroupsNotFound", locale: locale)
+            case .imageStereoPairNotFound: return .ag("error.stereoscopic.imageStereoPairNotFound", locale: locale)
+            case .imageStereoPropertiesNotFound: return .ag("error.stereoscopic.imageStereoPropertiesNotFound", locale: locale)
+            case .imageIsNotStereoscopic: return .ag("error.stereoscopic.imageIsNotStereoscopic", locale: locale)
+            case .imageNotFound: return .ag("error.stereoscopic.imageNotFound", locale: locale)
+            case .stereoscopicResolutionMismatch: return .ag("error.stereoscopic.stereoscopicResolutionMismatch", locale: locale)
+            case .failedToCreateStereoImage: return .ag("error.stereoscopic.failedToCreateStereoImage", locale: locale)
+            case .invalidCalibration: return .ag("error.stereoscopic.invalidCalibration", locale: locale)
+            case .failedToFinializeStereoImage: return .ag("error.stereoscopic.failedToFinializeStereoImage", locale: locale)
             }
         }
     }

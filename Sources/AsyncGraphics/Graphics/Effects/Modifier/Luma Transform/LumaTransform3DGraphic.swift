@@ -1,3 +1,4 @@
+import Foundation
 import SwiftUI
 import Spatial
 import CoreGraphics
@@ -8,12 +9,12 @@ extension CodableGraphic3D.Effect.Modifier {
     @GraphicMacro
     public final class LumaTransform: ModifierEffectGraphic3DProtocol {
         
-        public var docs: String {
-            "Transform the first graphic based on the second graphic's luminance."
+        public var docsResource: LocalizedStringResource? {
+            .ag("docs.graphic.effect.modifier.lumaTransform")
         }
         
-        public var tags: [String] {
-            ["Luminance"]
+        public var tagResources: [LocalizedStringResource] {
+            [.ag("tag.luminance")]
         }
         
         public var translation: GraphicMetadata<Point3D> = .init(value: .zero,
@@ -36,11 +37,11 @@ extension CodableGraphic3D.Effect.Modifier {
         
         public var lumaGamma: GraphicMetadata<CGFloat> = .init(value: .fixed(1.0),
                                                                maximum: .fixed(2.0),
-                                                               docs: "Adjustment of light on the modifier graphic.")
+                                                               documentation: .localized("docs.graphic.effect.modifier.lumaTransform.property.lumaGamma"))
         
         public var extendMode: GraphicEnumMetadata<Graphic.ExtendMode> = .init(
             value: .zero,
-            docs: "Voxels outside the main bounds will use the extend mode when sampled. This will mainly affect voxels on the edges."
+            documentation: .localized("docs.graphic3D.effect.modifier.lumaTransform.property.extendMode")
         )
         
         public func render(

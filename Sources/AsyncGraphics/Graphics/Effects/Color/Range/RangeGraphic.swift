@@ -1,3 +1,4 @@
+import Foundation
 import SwiftUI
 import CoreGraphics
 import PixelColor
@@ -7,8 +8,8 @@ extension CodableGraphic.Effect.Color {
     @GraphicMacro
     public final class Range: ColorEffectGraphicProtocol {
         
-        public var docs: String {
-            "Range a graphics colors from a reference low and high to a target low and high."
+        public var docsResource: LocalizedStringResource? {
+            .ag("docs.graphic.effect.color.range")
         }
         
         public var referenceLow: GraphicMetadata<CGFloat> = .init(value: .zero)

@@ -2,6 +2,7 @@
 //  Created by Anton Heestand on 2023-01-23.
 //
 
+import Foundation
 import CoreVideo
 import Metal
 import TextureMap
@@ -9,17 +10,15 @@ import CoreMedia
 
 extension Graphic {
     
-    public enum BufferError: LocalizedError {
+    public enum BufferError: AGLocalizedError {
         
         case unsupportedType
         case cmSampleBufferGetImageBufferFailed
-        
-        public var errorDescription: String? {
+
+        public func errorResource(in locale: Locale) -> LocalizedStringResource {
             switch self {
-            case .unsupportedType:
-                "AsyncGraphics - Graphic - Buffer - Unsupported Type"
-            case .cmSampleBufferGetImageBufferFailed:
-                "AsyncGraphics - Graphic - Buffer - CM Sample Buffer to Pixel Buffer Failed"
+            case .unsupportedType: return .ag("error.buffer.unsupportedType", locale: locale)
+            case .cmSampleBufferGetImageBufferFailed: return .ag("error.buffer.cmSampleBufferGetImageBufferFailed", locale: locale)
             }
         }
     }

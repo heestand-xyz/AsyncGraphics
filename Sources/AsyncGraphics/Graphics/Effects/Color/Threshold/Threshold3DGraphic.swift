@@ -1,3 +1,4 @@
+import Foundation
 import SwiftUI
 import Spatial
 import CoreGraphics
@@ -8,8 +9,8 @@ extension CodableGraphic3D.Effect.Color {
     @GraphicMacro
     public final class Threshold: ColorEffectGraphic3DProtocol {
         
-        public var docs: String {
-            "Divide the graphic into two regions: one with a value below the threshold (background), and one with a value above (foreground)."
+        public var docsResource: LocalizedStringResource? {
+            .ag("docs.graphic.effect.color.threshold")
         }
         
         public var fraction: GraphicMetadata<CGFloat> = .init(value: .fixed(0.5))

@@ -2,6 +2,7 @@
 //  Created by Anton Heestand on 2022-05-04.
 //
 
+import Foundation
 import PixelColor
 
 extension Graphic {

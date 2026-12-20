@@ -1,3 +1,4 @@
+import Foundation
 import SwiftUI
 import CoreGraphics
 
@@ -6,12 +7,12 @@ extension CodableGraphic.Effect.Modifier {
     @GraphicMacro
     public final class LumaBlur: ModifierEffectGraphicProtocol, PlacedModifierEffectGraphicProtocol {
         
-        public var docs: String {
-            "Blur the first graphic based on the second graphic's luminance."
+        public var docsResource: LocalizedStringResource? {
+            .ag("docs.graphic.effect.modifier.lumaBlur")
         }
         
-        public var tags: [String] {
-            ["Luminance"]
+        public var tagResources: [LocalizedStringResource] {
+            [.ag("tag.luminance")]
         }
         
         public var style: GraphicEnumMetadata<Graphic.LumaBlurType> = .init(value: .layered)
@@ -26,7 +27,7 @@ extension CodableGraphic.Effect.Modifier {
         
         public var lumaGamma: GraphicMetadata<CGFloat> = .init(value: .fixed(1.0),
                                                                maximum: .fixed(2.0),
-                                                               docs: "Adjustment of light on the modifier graphic.")
+                                                               documentation: .localized("docs.graphic.effect.modifier.lumaBlur.property.lumaGamma"))
         
         public var sampleCount: GraphicMetadata<Int> = .init(value: .fixed(100),
                                                              minimum: .fixed(1),
@@ -40,7 +41,7 @@ extension CodableGraphic.Effect.Modifier {
         
         public var extendMode: GraphicEnumMetadata<Graphic.ExtendMode> = .init(
             value: .stretch,
-            docs: "Pixels outside the main bounds will use the extend mode when sampled. This will mainly affect pixels on the edges."
+            documentation: .localized("docs.graphic.effect.modifier.lumaBlur.property.extendMode")
         )
         
         public func render(

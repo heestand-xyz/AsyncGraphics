@@ -1,3 +1,4 @@
+import Foundation
 import SwiftUI
 import Spatial
 import CoreGraphics
@@ -8,12 +9,12 @@ extension CodableGraphic3D.Effect.Color {
     @GraphicMacro
     public final class Slope: ColorEffectGraphic3DProtocol {
         
-        public var docs: String {
-            "Calculate the slope between neighboring voxels by generating a normal map. 16 or 32 bit recommended."
+        public var docsResource: LocalizedStringResource? {
+            .ag("docs.graphic3D.effect.color.slope")
         }
         
-        public var tags: [String] {
-            ["Normal Map"]
+        public var tagResources: [LocalizedStringResource] {
+            [.ag("tag.normalMap")]
         }
         
         public var amplitude: GraphicMetadata<CGFloat> = .init(value: .fixed(100.0),

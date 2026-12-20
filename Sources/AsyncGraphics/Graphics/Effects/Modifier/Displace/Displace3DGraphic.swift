@@ -1,3 +1,4 @@
+import Foundation
 import SwiftUI
 import Spatial
 import CoreGraphics
@@ -8,8 +9,8 @@ extension CodableGraphic3D.Effect.Modifier {
     @GraphicMacro
     public final class Displace: ModifierEffectGraphic3DProtocol {
         
-        public var docs: String {
-            "Displace the first graphic with the seconds graphics red (x), green (y) and blue (z) colors."
+        public var docsResource: LocalizedStringResource? {
+            .ag("docs.graphic3D.effect.modifier.displace")
         }
         
         public var offset: GraphicMetadata<CGFloat> = .init(value: .resolutionMinimum(fraction: 0.1),
@@ -21,7 +22,7 @@ extension CodableGraphic3D.Effect.Modifier {
         
         public var extendMode: GraphicEnumMetadata<Graphic.ExtendMode> = .init(
             value: .stretch,
-            docs: "Voxels outside the main bounds will use the extend mode when sampled. This will mainly affect voxels on the edges."
+            documentation: .localized("docs.graphic3D.effect.modifier.displace.property.extendMode")
         )
         
         public func render(

@@ -62,17 +62,15 @@ extension Graphic3D {
 
 extension Graphic3D {
     
-    enum VoxelError: LocalizedError {
+    enum VoxelError: AGLocalizedError {
         
         case noChannelsFound
         case badChannelCount
 
-        var errorDescription: String? {
+        func errorResource(in locale: Locale) -> LocalizedStringResource {
             switch self {
-            case .noChannelsFound:
-                return "Async Graphics - Texture - Pixels - No Channels Found"
-            case .badChannelCount:
-                return "Async Graphics - Texture - Pixels - Bad Channel Count"
+            case .noChannelsFound: return .ag("error.voxel.noChannelsFound", locale: locale)
+            case .badChannelCount: return .ag("error.voxel.badChannelCount", locale: locale)
             }
         }
     }

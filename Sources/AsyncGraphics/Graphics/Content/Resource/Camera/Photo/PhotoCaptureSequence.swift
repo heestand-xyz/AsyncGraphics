@@ -11,19 +11,28 @@ import os
 /// Orders processed photo bytes without making cancellation end the native capture.
 /// The delegate must finish the sequence only from its final capture callback.
 final class PhotoCaptureSequence: Sendable {
-    enum SequenceError: LocalizedError, Equatable, Sendable {
+    enum SequenceError: AGLocalizedError, Equatable, Sendable {
         case invalidIndex(Int)
         case duplicateIndex(Int)
         case incompleteCapture(expected: Int, received: Int)
 
-        var errorDescription: String? {
+        func errorResource(in locale: Locale) -> LocalizedStringResource {
             switch self {
             case .invalidIndex(let index):
-                "The camera returned an invalid photo index (\(index)). Try capturing again."
+                return LocalizedStringResource(
+                    "error.sequence.invalidIndex", defaultValue: "The camera returned an invalid photo index (\(index)). Try capturing again.",
+                    locale: locale, bundle: .atURL(Bundle.module.bundleURL)
+                )
             case .duplicateIndex(let index):
-                "The camera returned photo index \(index) more than once. Try capturing again."
+                return LocalizedStringResource(
+                    "error.sequence.duplicateIndex", defaultValue: "The camera returned photo index \(index) more than once. Try capturing again.",
+                    locale: locale, bundle: .atURL(Bundle.module.bundleURL)
+                )
             case .incompleteCapture(let expected, let received):
-                "The camera returned \(received) of \(expected) requested photos. Try capturing again."
+                return LocalizedStringResource(
+                    "error.sequence.incompleteCapture", defaultValue: "The camera returned \(received) of \(expected) requested photos. Try capturing again.",
+                    locale: locale, bundle: .atURL(Bundle.module.bundleURL)
+                )
             }
         }
     }

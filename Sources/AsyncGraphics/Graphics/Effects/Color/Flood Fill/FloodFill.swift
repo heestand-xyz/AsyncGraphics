@@ -5,6 +5,7 @@
 //  Created by a-heestand on 2025/01/10.
 //
 
+import Foundation
 import CoreGraphics
 import PixelColor
 
@@ -213,8 +214,14 @@ extension Graphic {
         return try .pixels(pixels, options: options)
     }
     
-    enum FloodFillError: Error {
+    enum FloodFillError: AGLocalizedError {
         case positionOutOfBounds
+
+        func errorResource(in locale: Locale) -> LocalizedStringResource {
+            switch self {
+            case .positionOutOfBounds: return .ag("error.floodFill.positionOutOfBounds", locale: locale)
+            }
+        }
     }
     
     public func floodFillPrecisely(

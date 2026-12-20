@@ -1,3 +1,4 @@
+import Foundation
 import SwiftUI
 import Spatial
 import CoreGraphics
@@ -8,12 +9,12 @@ extension CodableGraphic3D.Effect.Modifier {
     @GraphicMacro
     public final class LumaColorShift: ModifierEffectGraphic3DProtocol {
         
-        public var docs: String {
-            "Shift colors in the first graphic based on the second graphic's luminance."
+        public var docsResource: LocalizedStringResource? {
+            .ag("docs.graphic.effect.modifier.lumaColorShift")
         }
         
-        public var tags: [String] {
-            ["Luminance"]
+        public var tagResources: [LocalizedStringResource] {
+            [.ag("tag.luminance")]
         }
         
         public var saturation: GraphicMetadata<CGFloat> = .init(value: .fixed(1.0),
@@ -25,7 +26,7 @@ extension CodableGraphic3D.Effect.Modifier {
         
         public var lumaGamma: GraphicMetadata<CGFloat> = .init(value: .fixed(1.0),
                                                                maximum: .fixed(2.0),
-                                                               docs: "Adjustment of light on the modifier graphic.")
+                                                               documentation: .localized("docs.graphic.effect.modifier.lumaColorShift.property.lumaGamma"))
         
         public var placement: GraphicEnumMetadata<Graphic.Placement> = .init(value: .fill)
 

@@ -2,20 +2,20 @@
 //  Created by Anton Heestand on 2022-08-21.
 //
 
+import Foundation
 import CoreGraphics
 import AVFoundation
 
 final class GraphicVideoController: NSObject, GraphicVideoPlayerDelegate, Sendable {
     
-    enum VideoControllerError: LocalizedError {
+    enum VideoControllerError: AGLocalizedError {
         case hasNoNewPixelBuffer
         case copyPixelBufferFailed
-        var errorDescription: String? {
+
+        func errorResource(in locale: Locale) -> LocalizedStringResource {
             switch self {
-            case .hasNoNewPixelBuffer:
-                return "AsyncGraphics - Graphic - VideoController - Has No New Pixel Buffer"
-            case .copyPixelBufferFailed:
-                return "AsyncGraphics - Graphic - VideoController - Copy Pixel Buffer Failed"
+            case .hasNoNewPixelBuffer: return .ag("error.videoController.hasNoNewPixelBuffer", locale: locale)
+            case .copyPixelBufferFailed: return .ag("error.videoController.copyPixelBufferFailed", locale: locale)
             }
         }
     }

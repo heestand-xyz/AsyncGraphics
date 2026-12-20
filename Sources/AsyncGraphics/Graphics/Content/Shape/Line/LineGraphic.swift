@@ -1,3 +1,4 @@
+import Foundation
 import CoreGraphics
 import PixelColor
 
@@ -19,7 +20,7 @@ extension CodableGraphic.Content.Shape {
                                                                options: .spatial)
         
         public var lineCap: GraphicEnumMetadata<Graphic.LineCap> = .init(value: .square,
-                                                                         docs: "The shape of the ends of the line.")
+                                                                         documentation: .localized("docs.graphic.content.shape.line.property.lineCap"))
         
         public var premultiply: GraphicMetadata<Bool> = .init(value: .fixed(true))
         

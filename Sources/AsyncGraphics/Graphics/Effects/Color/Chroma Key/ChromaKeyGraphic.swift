@@ -1,3 +1,4 @@
+import Foundation
 import SwiftUI
 import CoreGraphics
 import PixelColor
@@ -7,28 +8,28 @@ extension CodableGraphic.Effect.Color {
     @GraphicMacro
     public final class ChromaKey: ColorEffectGraphicProtocol {
         
-        public var docs: String {
-            "Green screen background removal."
+        public var docsResource: LocalizedStringResource? {
+            .ag("docs.graphic.effect.color.chromaKey")
         }
         
-        public var tags: [String] {
-            ["Green Screen", "Background Removal"]
+        public var tagResources: [LocalizedStringResource] {
+            [.ag("tag.greenScreen"), .ag("tag.backgroundRemoval")]
         }
         
         public var color: GraphicMetadata<PixelColor> = .init(value: .fixed(.rawGreen),
-                                                              docs: "Key color to remove.")
+                                                              documentation: .localized("docs.graphic.effect.color.chromaKey.property.color"))
         
         public var range: GraphicMetadata<CGFloat> = .init(value: .fixed(0.1),
-                                                           docs: "Hue range of the key color.")
+                                                           documentation: .localized("docs.graphic.effect.color.chromaKey.property.range"))
         
         public var softness: GraphicMetadata<CGFloat> = .init(value: .fixed(0.1),
-                                                              docs: "Smooths the alpha mask.")
+                                                              documentation: .localized("docs.graphic.effect.color.chromaKey.property.softness"))
         
         public var edgeDesaturation: GraphicMetadata<CGFloat> = .init(value: .fixed(0.5),
-                                                                      docs: "A higher value makes the edges of the alpha mask more monochrome.")
+                                                                      documentation: .localized("docs.graphic.effect.color.chromaKey.property.edgeDesaturation"))
         
         public var alphaCrop: GraphicMetadata<CGFloat> = .init(value: .fixed(0.5),
-                                                               docs: "Clip semi transparent pixels.")
+                                                               documentation: .localized("docs.graphic.effect.color.chromaKey.property.alphaCrop"))
         
         public func parameters(at resolution: CGSize) -> Graphic.ChromaKeyParameters {
             var parameters = Graphic.ChromaKeyParameters()

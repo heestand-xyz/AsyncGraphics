@@ -2,6 +2,7 @@
 //  Created by Anton Heestand on 2022-04-12.
 //
 
+import Foundation
 import SwiftUI
 import CoreGraphics
 import CoreGraphicsExtensions
@@ -149,15 +150,18 @@ extension Graphic {
         }
     }
 
-    enum SpritesError: LocalizedError {
+    enum SpritesError: AGLocalizedError {
         case mixedSpriteGraphicResolutions
         case maximumSpriteCountExceeded
-        var localizedDescription: String {
+
+        func errorResource(in locale: Locale) -> LocalizedStringResource {
             switch self {
-            case .mixedSpriteGraphicResolutions:
-                "Mixed sprite graphic resolutions. All graphics need the same resolution."
+            case .mixedSpriteGraphicResolutions: return .ag("error.sprites.mixedSpriteGraphicResolutions", locale: locale)
             case .maximumSpriteCountExceeded:
-                "Maximum sprite count of \(Graphic.maximumSpriteCount) exceeded."
+                return LocalizedStringResource(
+                    "error.sprites.maximumSpriteCountExceeded", defaultValue: "Reduce the sprite count to \(Graphic.maximumSpriteCount) or fewer.",
+                    locale: locale, bundle: .atURL(Bundle.module.bundleURL)
+                )
             }
         }
     }

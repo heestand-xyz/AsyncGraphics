@@ -9,18 +9,16 @@ import MetalKit
 
 extension Graphic {
     
-    enum PixelsError: LocalizedError {
+    enum PixelsError: AGLocalizedError {
         case unsupportedOS
         case noPixels
         case unevenPixels
-        var errorDescription: String? {
+
+        func errorResource(in locale: Locale) -> LocalizedStringResource {
             switch self {
-            case .unsupportedOS:
-                return "AsyncGraphics - Pixels - Unsupported OS"
-            case .noPixels:
-                return "AsyncGraphics - Pixels - No Pixels"
-            case .unevenPixels:
-                return "AsyncGraphics - Pixels - Uneven Pixels"
+            case .unsupportedOS: return .ag("error.pixels.unsupportedOS", locale: locale)
+            case .noPixels: return .ag("error.pixels.noPixels", locale: locale)
+            case .unevenPixels: return .ag("error.pixels.unevenPixels", locale: locale)
             }
         }
     }

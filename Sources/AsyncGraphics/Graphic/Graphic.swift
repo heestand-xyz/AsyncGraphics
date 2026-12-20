@@ -78,7 +78,7 @@ extension Graphic {
 
 extension Graphic {
     
-    enum ImageDataError: LocalizedError {
+    enum ImageDataError: AGLocalizedError {
         
         case exrDataNotFound
         case pngDataNotFound
@@ -86,21 +86,15 @@ extension Graphic {
         case jpegDataNotFound
         case heicDataNotFound
         case mappingFailed
-        
-        var errorDescription: String? {
+
+        func errorResource(in locale: Locale) -> LocalizedStringResource {
             switch self {
-            case .exrDataNotFound:
-                return "AsyncGraphics - Image - EXR Data Not Found"
-            case .pngDataNotFound:
-                return "AsyncGraphics - Image - PNG Data Not Found"
-            case .tiffDataNotFound:
-                return "AsyncGraphics - Image - TIFF Data Not Found"
-            case .jpegDataNotFound:
-                return "AsyncGraphics - Image - JPEG Data Not Found"
-            case .heicDataNotFound:
-                return "AsyncGraphics - Image - HEIC Data Not Found"
-            case .mappingFailed:
-                return "AsyncGraphics - Image - Mapping Failed"
+            case .exrDataNotFound: return .ag("error.imageData.exrDataNotFound", locale: locale)
+            case .pngDataNotFound: return .ag("error.imageData.pngDataNotFound", locale: locale)
+            case .tiffDataNotFound: return .ag("error.imageData.tiffDataNotFound", locale: locale)
+            case .jpegDataNotFound: return .ag("error.imageData.jpegDataNotFound", locale: locale)
+            case .heicDataNotFound: return .ag("error.imageData.heicDataNotFound", locale: locale)
+            case .mappingFailed: return .ag("error.imageData.mappingFailed", locale: locale)
             }
         }
     }
@@ -364,17 +358,15 @@ extension Graphic {
 
 extension Graphic {
     
-    enum PixelError: LocalizedError {
+    enum PixelError: AGLocalizedError {
         
         case noChannelsFound
         case badChannelCount
 
-        var errorDescription: String? {
+        func errorResource(in locale: Locale) -> LocalizedStringResource {
             switch self {
-            case .noChannelsFound:
-                return "AsyncGraphics - Pixels - No Channels Found"
-            case .badChannelCount:
-                return "AsyncGraphics - Pixels - Bad Channel Count"
+            case .noChannelsFound: return .ag("error.pixel.noChannelsFound", locale: locale)
+            case .badChannelCount: return .ag("error.pixel.badChannelCount", locale: locale)
             }
         }
     }

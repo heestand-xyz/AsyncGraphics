@@ -1,3 +1,4 @@
+import Foundation
 import SwiftUI
 import Spatial
 import CoreGraphics
@@ -8,12 +9,12 @@ extension CodableGraphic3D.Effect.Color {
     @GraphicMacro
     public final class ColorShift: ColorEffectGraphic3DProtocol {
         
-        public var docs: String {
-            "Shift colors in a graphic."
+        public var docsResource: LocalizedStringResource? {
+            .ag("docs.graphic.effect.color.colorShift")
         }
         
-        public var tags: [String] {
-            ["Hue", "Saturation", "Tint"]
+        public var tagResources: [LocalizedStringResource] {
+            [.ag("tag.hue"), .ag("tag.saturation"), .ag("tag.tint")]
         }
         
         public var hue: GraphicMetadata<Angle> = .init()

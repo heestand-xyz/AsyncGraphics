@@ -18,23 +18,19 @@ import UniformTypeIdentifiers
 
 extension Graphic {
     
-    enum ImageError: LocalizedError {
+    enum ImageError: AGLocalizedError {
         
         case imageNotFound
         case rawPhotoNotSupported
         case rawPhotoCorrupt
         case imageDataCorrupt
-        
-        var errorDescription: String? {
+
+        func errorResource(in locale: Locale) -> LocalizedStringResource {
             switch self {
-            case .imageNotFound:
-                return "AsyncGraphics - Image - Not Found"
-            case .rawPhotoNotSupported:
-                return "AsyncGraphics - Image - RAW Photo Not Supported"
-            case .rawPhotoCorrupt:
-                return "AsyncGraphics - Image - RAW Photo Corrupt"
-            case .imageDataCorrupt:
-                return "AsyncGraphics - Image - Data Corrupt"
+            case .imageNotFound: return .ag("error.image.imageNotFound", locale: locale)
+            case .rawPhotoNotSupported: return .ag("error.image.rawPhotoNotSupported", locale: locale)
+            case .rawPhotoCorrupt: return .ag("error.image.rawPhotoCorrupt", locale: locale)
+            case .imageDataCorrupt: return .ag("error.image.imageDataCorrupt", locale: locale)
             }
         }
     }

@@ -1,3 +1,4 @@
+import Foundation
 import Spatial
 import CoreGraphics
 import PixelColor
@@ -7,8 +8,8 @@ extension CodableGraphic3D.Content.Shape {
     @GraphicMacro
     public final class Cylinder: ShapeContentGraphic3DProtocol {
         
-        public var docs: String {
-            "A 3D tube shape."
+        public var docsResource: LocalizedStringResource? {
+            .ag("docs.graphic.content.shape.cylinder")
         }
         
         public var axis: GraphicEnumMetadata<Graphic3D.Axis> = .init(value: .y)
@@ -26,7 +27,7 @@ extension CodableGraphic3D.Content.Shape {
         public var cornerRadius: GraphicMetadata<Double> = .init(value: .fixed(0.0),
                                                                  maximum: .resolutionMinimum(fraction: 0.5),
                                                                  options: .spatial,
-                                                                 docs: "Also know as fillet radius.")
+                                                                 documentation: .localized("docs.graphic.content.shape.cylinder.property.cornerRadius"))
         
         public var foregroundColor: GraphicMetadata<PixelColor> = .init(value: .fixed(.white))
         public var backgroundColor: GraphicMetadata<PixelColor> = .init(value: .fixed(.clear))

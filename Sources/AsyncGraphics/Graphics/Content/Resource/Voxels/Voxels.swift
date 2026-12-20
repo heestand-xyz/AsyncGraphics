@@ -10,15 +10,14 @@ import MetalKit
 
 extension Graphic3D {
     
-    enum VoxelsError: LocalizedError {
+    enum VoxelsError: AGLocalizedError {
         case unsupportedOS
         case noVoxels
-        var errorDescription: String? {
+
+        func errorResource(in locale: Locale) -> LocalizedStringResource {
             switch self {
-            case .unsupportedOS:
-                return "AsyncGraphics - Voxels - Unsupported OS"
-            case .noVoxels:
-                return "AsyncGraphics - Voxels - No Voxels"
+            case .unsupportedOS: return .ag("error.voxels.unsupportedOS", locale: locale)
+            case .noVoxels: return .ag("error.voxels.noVoxels", locale: locale)
             }
         }
     }

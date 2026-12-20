@@ -1,11 +1,8 @@
 import CoreGraphics
 
-public protocol CodableGraphicProtocol {
+public protocol CodableGraphicProtocol: GraphicDocumentation {
     
     static var type: CodableGraphicType { get }
-    
-    var docs: String { get }
-    var tags: [String] { get }
     
     var properties: [any AnyGraphicProperty] { get throws }
     
@@ -25,12 +22,6 @@ extension CodableGraphicProtocol {
     public var type: CodableGraphicType {
         Swift.type(of: self).type
     }
-}
-
-extension CodableGraphicProtocol {
-    
-    public var docs: String { "" }
-    public var tags: [String] { [] }
 }
 
 extension CodableGraphicProtocol {

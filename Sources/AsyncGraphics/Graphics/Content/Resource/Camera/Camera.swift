@@ -2,6 +2,7 @@
 //  Created by Anton Heestand on 2022-04-27.
 //
 
+import Foundation
 import CoreGraphics
 import AVKit
 
@@ -214,6 +215,16 @@ extension Graphic {
     }
 }
 
-enum CameraRotationError: Error {
+enum CameraRotationError: AGLocalizedError {
     case unsupportedAngle(CGFloat)
+
+    func errorResource(in locale: Locale) -> LocalizedStringResource {
+        switch self {
+        case .unsupportedAngle(let angle):
+            return LocalizedStringResource(
+                "error.cameraRotation.unsupportedAngle", defaultValue: "The camera does not support a rotation of \(String(describing: angle))°.",
+                locale: locale, bundle: .atURL(Bundle.module.bundleURL)
+            )
+        }
+    }
 }

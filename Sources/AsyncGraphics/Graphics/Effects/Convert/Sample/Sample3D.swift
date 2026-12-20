@@ -19,12 +19,12 @@ extension Graphic3D {
         let location: VectorUniform
     }
 
-    enum SubVoxelError: LocalizedError {
+    enum SubVoxelError: AGLocalizedError {
         case voxelLocationOutOfBounds
-        var errorDescription: String? {
+
+        func errorResource(in locale: Locale) -> LocalizedStringResource {
             switch self {
-            case .voxelLocationOutOfBounds:
-                "Sub voxel location is out of bounds."
+            case .voxelLocationOutOfBounds: return .ag("error.subVoxel.voxelLocationOutOfBounds", locale: locale)
             }
         }
     }

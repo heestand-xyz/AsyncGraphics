@@ -1,3 +1,4 @@
+import Foundation
 import SwiftUI
 import Spatial
 import CoreGraphics
@@ -7,12 +8,12 @@ extension CodableGraphic3D.Effect.Modifier {
     @GraphicMacro
     public final class Blend: ModifierEffectGraphic3DProtocol {
         
-        public var docs: String {
-            "Blend two graphics together."
+        public var docsResource: LocalizedStringResource? {
+            .ag("docs.graphic.effect.modifier.blend")
         }
         
-        public var tags: [String] {
-            Graphic.BlendMode.allCases.map(\.name)
+        public var tagResources: [LocalizedStringResource] {
+            Graphic.BlendMode.allCases.map(\.nameResource)
         }
         
         public var blendingMode: GraphicEnumMetadata<Graphic.BlendMode> = .init(value: .add)

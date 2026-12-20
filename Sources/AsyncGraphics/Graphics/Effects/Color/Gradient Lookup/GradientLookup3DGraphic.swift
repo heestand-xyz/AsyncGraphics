@@ -1,3 +1,4 @@
+import Foundation
 import SwiftUI
 import Spatial
 import CoreGraphics
@@ -8,8 +9,8 @@ extension CodableGraphic3D.Effect.Color {
     @GraphicMacro
     public final class GradientLookup: ColorEffectGraphic3DProtocol {
         
-        public var docs: String {
-            "Apply a gradient to a graphic, where the gradient's leading colors are applied the darker voxels, and the trailing colors are applied to the lighter voxels."
+        public var docsResource: LocalizedStringResource? {
+            .ag("docs.graphic3D.effect.color.gradientLookup")
         }
         
         public var colorStops: GraphicMetadata<[Graphic.GradientStop]> = .init(value: .fixed([
@@ -19,7 +20,7 @@ extension CodableGraphic3D.Effect.Color {
         
         public var gamma: GraphicMetadata<CGFloat> = .init(value: .one,
                                                            maximum: .fixed(2.0),
-                                                           docs: "Adjustment of light.")
+                                                           documentation: .localized("docs.graphic.effect.color.gradientLookup.property.gamma"))
         
         public func render(
             with graphic: Graphic3D,

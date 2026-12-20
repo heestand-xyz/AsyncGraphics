@@ -1,3 +1,4 @@
+import Foundation
 import SwiftUI
 import CoreGraphics
 import PixelColor
@@ -7,12 +8,12 @@ extension CodableGraphic.Effect.Space {
     @GraphicMacro
     public final class CircleBlur: SpaceEffectGraphicProtocol {
         
-        public var docs: String {
-            "Circle blur a graphic."
+        public var docsResource: LocalizedStringResource? {
+            .ag("docs.graphic.effect.space.circleBlur")
         }
         
-        public var tags: [String] {
-            ["Lens Blur"]
+        public var tagResources: [LocalizedStringResource] {
+            [.ag("tag.lensBlur")]
         }
         
         public var radius: GraphicMetadata<CGFloat> = .init(value: .resolutionMinimum(fraction: 0.1),
@@ -34,7 +35,7 @@ extension CodableGraphic.Effect.Space {
         
         public var extendMode: GraphicEnumMetadata<Graphic.ExtendMode> = .init(
             value: .stretch,
-            docs: "Pixels outside the main bounds will use the extend mode when sampled. This will mainly affect pixels on the edges."
+            documentation: .localized("docs.graphic.effect.space.circleBlur.property.extendMode")
         )
         
         public func render(

@@ -1,3 +1,4 @@
+import Foundation
 import SwiftUI
 import CoreGraphics
 import PixelColor
@@ -10,7 +11,7 @@ extension CodableGraphic.Content.Shape {
         public var count: GraphicMetadata<Int> = .init(value: .fixed(3), 
                                                        minimum: .fixed(3),
                                                        maximum: .fixed(12),
-                                                       docs: "Corner count.")
+                                                       documentation: .localized("docs.graphic.content.shape.polygon.property.count"))
 
         public var position: GraphicMetadata<CGPoint> = .init(options: .spatial)
         

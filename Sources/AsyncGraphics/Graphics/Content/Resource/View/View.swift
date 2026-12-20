@@ -1,14 +1,15 @@
+import Foundation
 import SwiftUI
 import TextureMap
 
 extension Graphic {
     
-    enum ViewError: LocalizedError {
+    enum ViewError: AGLocalizedError {
         case viewRenderFailed
-        var errorDescription: String? {
+
+        func errorResource(in locale: Locale) -> LocalizedStringResource {
             switch self {
-            case .viewRenderFailed:
-                return "AsyncGraphics - Graphic - View Render Failed"
+            case .viewRenderFailed: return .ag("error.view.viewRenderFailed", locale: locale)
             }
         }
     }

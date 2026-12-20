@@ -1,3 +1,4 @@
+import Foundation
 import SwiftUI
 import PixelColor
 import CoreGraphics
@@ -33,13 +34,13 @@ extension CodableGraphic.Effect.Convert {
         
         public var perspective: GraphicMetadata<Bool> = .init(
             value: .fixed(true),
-            docs: "Calculates a perspective correct corner pin. Useful when projection mapping from an angle.")
+            documentation: .localized("docs.graphic.effect.convert.cornerPin.property.perspective"))
         
         public var subdivisions: GraphicMetadata<Int> = .init(
             value: .fixed(32),
             minimum: .fixed(8),
             maximum: .fixed(64),
-            docs: "A higher value increases the quality of the perspective.")
+            documentation: .localized("docs.graphic.effect.convert.cornerPin.property.subdivisions"))
         
         public var backgroundColor: GraphicMetadata<PixelColor> = .init(
             value: .fixed(.clear))

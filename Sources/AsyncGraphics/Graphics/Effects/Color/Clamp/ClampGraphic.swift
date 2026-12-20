@@ -1,3 +1,4 @@
+import Foundation
 import SwiftUI
 import CoreGraphics
 import PixelColor
@@ -7,8 +8,8 @@ extension CodableGraphic.Effect.Color {
     @GraphicMacro
     public final class Clamp: ColorEffectGraphicProtocol {
         
-        public var docs: String {
-            "Apply various styles to colors outside of the set range."
+        public var docsResource: LocalizedStringResource? {
+            .ag("docs.graphic.effect.color.clamp")
         }
         
         public var style: GraphicEnumMetadata<Graphic.ClampType> = .init(value: .relative)

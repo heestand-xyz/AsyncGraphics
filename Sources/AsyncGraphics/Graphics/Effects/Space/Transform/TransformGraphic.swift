@@ -1,3 +1,4 @@
+import Foundation
 import SwiftUI
 import CoreGraphics
 import PixelColor
@@ -7,8 +8,15 @@ extension CodableGraphic.Effect.Space {
     @GraphicMacro
     public final class Transform: SpaceEffectGraphicProtocol {
         
-        public var tags: [String] {
-            ["Translation", "Offset", "Position", "Size", "Scale", "Rotation"]
+        public var tagResources: [LocalizedStringResource] {
+            [
+                .ag("tag.translation"),
+                .ag("tag.offset"),
+                .ag("tag.position"),
+                .ag("tag.size"),
+                .ag("tag.scale"),
+                .ag("tag.rotation"),
+            ]
         }
         
         public var translation: GraphicMetadata<CGPoint> = .init(value: .zero,
@@ -27,7 +35,7 @@ extension CodableGraphic.Effect.Space {
         
         public var extendMode: GraphicEnumMetadata<Graphic.ExtendMode> = .init(
             value: .zero,
-            docs: "Pixels outside the main bounds will use the extend mode when sampled. This will mainly affect pixels on the edges."
+            documentation: .localized("docs.graphic.effect.space.transform.property.extendMode")
         )
         
         public func render(

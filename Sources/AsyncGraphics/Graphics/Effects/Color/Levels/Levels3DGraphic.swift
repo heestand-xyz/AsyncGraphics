@@ -1,3 +1,4 @@
+import Foundation
 import SwiftUI
 import Spatial
 import CoreGraphics
@@ -8,8 +9,15 @@ extension CodableGraphic3D.Effect.Color {
     @GraphicMacro
     public final class Levels: ColorEffectGraphic3DProtocol {
         
-        public var tags: [String] {
-            ["Brightness", "Darkness", "Contrast", "Gamma", "Invert", "Opacity"]
+        public var tagResources: [LocalizedStringResource] {
+            [
+                .ag("tag.brightness"),
+                .ag("tag.darkness"),
+                .ag("tag.contrast"),
+                .ag("tag.gamma"),
+                .ag("tag.invert"),
+                .ag("tag.opacity"),
+            ]
         }
         
         public var brightness: GraphicMetadata<CGFloat> = .init(value: .one,
@@ -20,16 +28,16 @@ extension CodableGraphic3D.Effect.Color {
         
         public var gamma: GraphicMetadata<CGFloat> = .init(value: .one,
                                                            maximum: .fixed(2.0),
-                                                           docs: "Adjustment of light.")
+                                                           documentation: .localized("docs.graphic.effect.color.levels.property.gamma"))
         
         public var isInverted: GraphicMetadata<Bool> = .init()
         
-        public var isSmooth: GraphicMetadata<Bool> = .init(docs: "Applies an s-curve of smooth contrast to the graphic. (With a sine curve)")
+        public var isSmooth: GraphicMetadata<Bool> = .init(documentation: .localized("docs.graphic.effect.color.levels.property.isSmooth"))
         
         public var opacity: GraphicMetadata<CGFloat> = .init(value: .one)
         
         public var offset: GraphicMetadata<CGFloat> = .init(minimum: .fixed(-1.0),
-                                                            docs: "Exposure offset. (With addition)")
+                                                            documentation: .localized("docs.graphic.effect.color.levels.property.offset"))
         
         public func render(
             with graphic: Graphic3D,

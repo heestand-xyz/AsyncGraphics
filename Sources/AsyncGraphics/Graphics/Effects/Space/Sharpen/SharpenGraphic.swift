@@ -1,3 +1,4 @@
+import Foundation
 import SwiftUI
 import CoreGraphics
 import PixelColor
@@ -7,12 +8,12 @@ extension CodableGraphic.Effect.Space {
     @GraphicMacro
     public final class Sharpen: SpaceEffectGraphicProtocol {
         
-        public var docs: String {
-            "Add contrast on the pixel level."
+        public var docsResource: LocalizedStringResource? {
+            .ag("docs.graphic.effect.space.sharpen")
         }
         
-        public var tags: [String] {
-            ["Contrast"]
+        public var tagResources: [LocalizedStringResource] {
+            [.ag("tag.contrast")]
         }
         
         public var sharpness: GraphicMetadata<CGFloat> = .init()

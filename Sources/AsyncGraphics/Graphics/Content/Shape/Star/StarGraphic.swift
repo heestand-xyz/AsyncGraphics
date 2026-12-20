@@ -1,3 +1,4 @@
+import Foundation
 import SwiftUI
 import CoreGraphics
 import PixelColor
@@ -10,7 +11,7 @@ extension CodableGraphic.Content.Shape {
         public var count: GraphicMetadata<Int> = .init(value: .fixed(5),
                                                        minimum: .fixed(3),
                                                        maximum: .fixed(12),
-                                                       docs: "Count of outer points.")
+                                                       documentation: .localized("docs.graphic.content.shape.star.property.count"))
 
         public var position: GraphicMetadata<CGPoint> = .init(options: .spatial)
         
@@ -19,12 +20,12 @@ extension CodableGraphic.Content.Shape {
         public var innerRadius: GraphicMetadata<CGFloat> = .init(value: .resolutionMinimum(fraction: 0.25),
                                                                  maximum: .resolutionMaximum(fraction: 0.5),
                                                                  options: .spatial,
-                                                                 docs: "Radius of inner points.")
+                                                                 documentation: .localized("docs.graphic.content.shape.star.property.innerRadius"))
         
         public var outerRadius: GraphicMetadata<CGFloat> = .init(value: .resolutionMinimum(fraction: 0.5),
                                                                  maximum: .resolutionMaximum(fraction: 0.5),
                                                                  options: .spatial,
-                                                                 docs: "Radius of outer points.")
+                                                                 documentation: .localized("docs.graphic.content.shape.star.property.outerRadius"))
         
         public var cornerRadius: GraphicMetadata<Double> = .init(value: .fixed(0.0),
                                                                  maximum: .resolutionMinimum(fraction: 0.5),

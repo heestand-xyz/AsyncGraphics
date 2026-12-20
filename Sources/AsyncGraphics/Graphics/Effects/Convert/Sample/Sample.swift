@@ -16,12 +16,12 @@ extension Graphic {
         let location: PointUniform
     }
 
-    enum SubPixelError: LocalizedError {
+    enum SubPixelError: AGLocalizedError {
         case pixelLocationOutOfBounds
-        var errorDescription: String? {
+
+        func errorResource(in locale: Locale) -> LocalizedStringResource {
             switch self {
-            case .pixelLocationOutOfBounds:
-                "Sub pixel location is out of bounds."
+            case .pixelLocationOutOfBounds: return .ag("error.subPixel.pixelLocationOutOfBounds", locale: locale)
             }
         }
     }

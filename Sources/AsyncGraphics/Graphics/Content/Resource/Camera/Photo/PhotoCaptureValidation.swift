@@ -8,11 +8,24 @@
 import Foundation
 
 enum PhotoCaptureValidation {
-    enum ValidationError: Error, Equatable, Sendable {
+    enum ValidationError: AGLocalizedError, Equatable, Sendable {
         case invalidFocusPoint
         case invalidExposureOffsets
         case bracketedCaptureNotSupported
         case tooManyBracketedPhotos(maximum: Int)
+
+        func errorResource(in locale: Locale) -> LocalizedStringResource {
+            switch self {
+            case .invalidFocusPoint: return .ag("error.photoCamera.invalidFocusPoint", locale: locale)
+            case .invalidExposureOffsets: return .ag("error.photoCamera.invalidExposureOffsets", locale: locale)
+            case .bracketedCaptureNotSupported: return .ag("error.photoCamera.bracketedCaptureNotSupported", locale: locale)
+            case .tooManyBracketedPhotos(let maximum):
+                return LocalizedStringResource(
+                    "error.photoCamera.tooManyBracketedPhotos", defaultValue: "This camera supports up to \(maximum) shots per bracket. Reduce the number of exposure offsets.",
+                    locale: locale, bundle: .atURL(Bundle.module.bundleURL)
+                )
+            }
+        }
     }
 
     static func selectedFocusPoint(_ point: CGPoint?, autoFocus: Bool) throws(ValidationError) -> CGPoint? {

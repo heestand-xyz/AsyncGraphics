@@ -1,3 +1,4 @@
+import Foundation
 import SwiftUI
 import CoreGraphics
 
@@ -6,25 +7,25 @@ extension CodableGraphic.Effect.Color {
     @GraphicMacro
     public final class ChannelMix: ColorEffectGraphicProtocol {
         
-        public var docs: String {
-            "Mix red, green, blue and alpha channels."
+        public var docsResource: LocalizedStringResource? {
+            .ag("docs.graphic.effect.color.channelMix")
         }
         
-        public var tags: [String] {
-            ["Swizzle"]
+        public var tagResources: [LocalizedStringResource] {
+            [.ag("tag.swizzle")]
         }
         
         public var red: GraphicEnumMetadata<Graphic.ColorChannel> = .init(value: .red,
-                                                                          docs: "The source of the red channel.")
+                                                                          documentation: .localized("docs.graphic.effect.color.channelMix.property.red"))
         
         public var green: GraphicEnumMetadata<Graphic.ColorChannel> = .init(value: .green,
-                                                                            docs: "The source of the green channel.")
+                                                                            documentation: .localized("docs.graphic.effect.color.channelMix.property.green"))
         
         public var blue: GraphicEnumMetadata<Graphic.ColorChannel> = .init(value: .blue,
-                                                                           docs: "The source of the blue channel.")
+                                                                           documentation: .localized("docs.graphic.effect.color.channelMix.property.blue"))
         
         public var alpha: GraphicEnumMetadata<Graphic.ColorChannel> = .init(value: .alpha,
-                                                                            docs: "The source of the alpha channel.")
+                                                                            documentation: .localized("docs.graphic.effect.color.channelMix.property.alpha"))
         
         public func render(
             with graphic: Graphic,

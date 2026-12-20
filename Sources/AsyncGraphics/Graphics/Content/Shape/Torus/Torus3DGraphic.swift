@@ -1,3 +1,4 @@
+import Foundation
 import Spatial
 import CoreGraphics
 import PixelColor
@@ -7,8 +8,8 @@ extension CodableGraphic3D.Content.Shape {
     @GraphicMacro
     public final class Torus: ShapeContentGraphic3DProtocol {
         
-        public var docs: String {
-            "A 3D donut shape."
+        public var docsResource: LocalizedStringResource? {
+            .ag("docs.graphic.content.shape.torus")
         }
         
         public var axis: GraphicEnumMetadata<Graphic3D.Axis> = .init(value: .z)

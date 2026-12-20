@@ -6,7 +6,7 @@ import Foundation
 
 extension Renderer {
     
-    enum RendererError: LocalizedError {
+    enum RendererError: AGLocalizedError {
         
         case metalLibraryNotFound
         case badMetadata
@@ -22,37 +22,27 @@ extension Renderer {
         case failedToMakeComputeCommandEncoder
         case graphic3dIsCurrentlyOnlySupportedOnMacOS
         case noTargetTextureFound
-        
-        var errorDescription: String? {
+
+        func errorResource(in locale: Locale) -> LocalizedStringResource {
             switch self {
-            case .metalLibraryNotFound:
-                return "AsyncGraphics - Renderer - Metal Library Not Found"
-            case .badMetadata:
-                return "AsyncGraphics - Renderer - Bad Metadata"
-            case .failedToMakeVertexQuadBuffer:
-                return "AsyncGraphics - Renderer - Failed to Make Vertex Quad Buffer"
+            case .metalLibraryNotFound: return .ag("error.renderer.metalLibraryNotFound", locale: locale)
+            case .badMetadata: return .ag("error.renderer.badMetadata", locale: locale)
+            case .failedToMakeVertexQuadBuffer: return .ag("error.renderer.failedToMakeVertexQuadBuffer", locale: locale)
             case .shaderFunctionNotFound(let name):
-                return "AsyncGraphics - Renderer - Shader Function Not Found (\"\(name)\")"
-            case .failedToMakeCommandBuffer:
-                return "AsyncGraphics - Renderer - Failed to Make Command Buffer"
-            case .failedToMakeCommandEncoder:
-                return "AsyncGraphics - Renderer - Failed to Make Command Encoder"
-            case .failedToMakeCommandQueue:
-                return "AsyncGraphics - Renderer - Failed to Make Command Queue"
-            case .failedToMakeSampler:
-                return "AsyncGraphics - Renderer - Failed to Make Sampler"
-            case .failedToMakeUniformBuffer:
-                return "AsyncGraphics - Renderer - Failed to Make Uniform Buffer"
-            case .failedToMakeArrayUniformBuffer:
-                return "AsyncGraphics - Renderer - Failed to Make Array Uniform Buffer"
-            case .failedToMakeVertexUniformBuffer:
-                return "AsyncGraphics - Renderer - Failed to Make Vertex Uniform Buffer"
-            case .failedToMakeComputeCommandEncoder:
-                return "AsyncGraphics - Renderer - Failed to Make Compute Command Encoder"
-            case .graphic3dIsCurrentlyOnlySupportedOnMacOS:
-                return "AsyncGraphics - Renderer - Graphic3D is Currently Only Supported on macOS"
-            case .noTargetTextureFound:
-                return "AsyncGraphics - Renderer - No Target Texture Found"
+                return LocalizedStringResource(
+                    "error.renderer.shaderFunctionNotFound", defaultValue: "The Metal shader function “\(name)” could not be found.",
+                    locale: locale, bundle: .atURL(Bundle.module.bundleURL)
+                )
+            case .failedToMakeCommandBuffer: return .ag("error.renderer.failedToMakeCommandBuffer", locale: locale)
+            case .failedToMakeCommandEncoder: return .ag("error.renderer.failedToMakeCommandEncoder", locale: locale)
+            case .failedToMakeCommandQueue: return .ag("error.renderer.failedToMakeCommandQueue", locale: locale)
+            case .failedToMakeSampler: return .ag("error.renderer.failedToMakeSampler", locale: locale)
+            case .failedToMakeUniformBuffer: return .ag("error.renderer.failedToMakeUniformBuffer", locale: locale)
+            case .failedToMakeArrayUniformBuffer: return .ag("error.renderer.failedToMakeArrayUniformBuffer", locale: locale)
+            case .failedToMakeVertexUniformBuffer: return .ag("error.renderer.failedToMakeVertexUniformBuffer", locale: locale)
+            case .failedToMakeComputeCommandEncoder: return .ag("error.renderer.failedToMakeComputeCommandEncoder", locale: locale)
+            case .graphic3dIsCurrentlyOnlySupportedOnMacOS: return .ag("error.renderer.graphic3dIsCurrentlyOnlySupportedOnMacOS", locale: locale)
+            case .noTargetTextureFound: return .ag("error.renderer.noTargetTextureFound", locale: locale)
             }
         }
     }

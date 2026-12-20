@@ -1,3 +1,4 @@
+import Foundation
 import SwiftUI
 import CoreGraphics
 
@@ -6,12 +7,12 @@ extension CodableGraphic.Effect.Space {
     @GraphicMacro
     public final class Blur: SpaceEffectGraphicProtocol {
         
-        public var docs: String {
-            "Blur a graphic. Gaussian blur is the fastest."
+        public var docsResource: LocalizedStringResource? {
+            .ag("docs.graphic.effect.space.blur")
         }
         
-        public var tags: [String] {
-            Graphic.BlurType.allCases.map(\.name)
+        public var tagResources: [LocalizedStringResource] {
+            Graphic.BlurType.allCases.map(\.nameResource)
         }
         
         public var style: GraphicEnumMetadata<Graphic.BlurType> = .init(value: .gaussian)
@@ -34,7 +35,7 @@ extension CodableGraphic.Effect.Space {
         
         public var extendMode: GraphicEnumMetadata<Graphic.ExtendMode> = .init(
             value: .stretch,
-            docs: "Pixels outside the main bounds will use the extend mode when sampled. This will mainly affect pixels on the edges."
+            documentation: .localized("docs.graphic.effect.space.blur.property.extendMode")
         )
         
         public func render(

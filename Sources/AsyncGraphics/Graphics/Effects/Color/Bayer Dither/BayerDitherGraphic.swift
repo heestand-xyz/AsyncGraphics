@@ -1,3 +1,4 @@
+import Foundation
 import SwiftUI
 import CoreGraphics
 import PixelColor
@@ -7,12 +8,8 @@ extension CodableGraphic.Effect.Color {
     @GraphicMacro
     public final class BayerDither: ColorEffectGraphicProtocol {
         
-        public var docs: String {
-            "Applies ordered Bayer dithering to the image with adjustable strength, levels, and optional monochrome output."
-        }
-        
-        public var tags: [String] {
-            []
+        public var docsResource: LocalizedStringResource? {
+            .ag("docs.graphic.effect.color.bayerDither")
         }
         
         public var strength: GraphicMetadata<CGFloat> = .init(value: .fixed(1.0),

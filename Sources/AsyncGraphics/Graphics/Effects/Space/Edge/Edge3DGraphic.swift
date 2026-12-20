@@ -1,3 +1,4 @@
+import Foundation
 import SwiftUI
 import Spatial
 import CoreGraphics
@@ -8,8 +9,8 @@ extension CodableGraphic3D.Effect.Space {
     @GraphicMacro
     public final class Edge: SpaceEffectGraphic3DProtocol {
         
-        public var docs: String {
-            "Highlight the edges of a graphic."
+        public var docsResource: LocalizedStringResource? {
+            .ag("docs.graphic.effect.space.edge")
         }
         
         public var amplitude: GraphicMetadata<CGFloat> = .init(value: .one,

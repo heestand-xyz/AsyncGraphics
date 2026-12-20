@@ -51,9 +51,16 @@ public final class GraphicImageRenderer: Sendable {
         try await render(graphic: graphic)
     }
     
-    public enum RenderError: String, Error {
+    public enum RenderError: String, AGLocalizedError {
         case renderFailed
         case viewNotReady
+
+        public func errorResource(in locale: Locale) -> LocalizedStringResource {
+            switch self {
+            case .renderFailed: return .ag("error.render.renderFailed", locale: locale)
+            case .viewNotReady: return .ag("error.render.viewNotReady", locale: locale)
+            }
+        }
     }
     
     private func render(graphic: Graphic) async throws {

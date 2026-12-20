@@ -58,9 +58,16 @@ public final class Graphic3DImageRenderer {
         try await render(graphic3D: graphic3D, progress: progress)
     }
     
-    public enum RenderError: String, Error {
+    public enum RenderError: String, AGLocalizedError {
         case renderFailed
         case viewNotReady
+
+        public func errorResource(in locale: Locale) -> LocalizedStringResource {
+            switch self {
+            case .renderFailed: return .ag("error.render.renderFailed", locale: locale)
+            case .viewNotReady: return .ag("error.render.viewNotReady", locale: locale)
+            }
+        }
     }
     
     public struct Progress {

@@ -1,6 +1,5 @@
 
-public protocol AnyGraphicProperty {
+public protocol AnyGraphicProperty: GraphicDocumented {
     var key: String { get }
     var name: String { get }
-    var docs: String { get }
 }

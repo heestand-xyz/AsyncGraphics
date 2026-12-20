@@ -2,6 +2,7 @@
 //  Created by Anton Heestand on 2022-04-21.
 //
 
+import Foundation
 import Metal
 import MetalPerformanceShaders
 import CoreGraphics
@@ -101,8 +102,14 @@ extension Graphic {
             .resized(to: resolution, placement: placement)
     }
     
-    enum ResizeError: Error {
+    enum ResizeError: AGLocalizedError {
         case resolutionToLow
+
+        func errorResource(in locale: Locale) -> LocalizedStringResource {
+            switch self {
+            case .resolutionToLow: return .ag("error.resize.resolutionToLow", locale: locale)
+            }
+        }
     }
     
     public func resizedStretched(

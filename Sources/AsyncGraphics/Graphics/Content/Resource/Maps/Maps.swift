@@ -2,6 +2,7 @@
 //  Created by Anton Heestand on 2022-09-20.
 //
 
+import Foundation
 import SwiftUI
 import CoreGraphics
 import MapKit
@@ -48,24 +49,24 @@ extension Graphic {
         }
     }
    
-    private enum MapsError: LocalizedError {
+    private enum MapsError: AGLocalizedError {
         case invalidResolution
         case invalidSpan(Angle)
         case invalidRegion
         case snapshotFailed
         case imageDataConversionFailed
-        var errorDescription: String? {
+
+        func errorResource(in locale: Locale) -> LocalizedStringResource {
             switch self {
-            case .invalidResolution:
-                return "AsyncGraphics - Maps - Invalid Resolution"
+            case .invalidResolution: return .ag("error.maps.invalidResolution", locale: locale)
             case .invalidSpan(let angle):
-                return "AsyncGraphics - Maps - Invalid Span (\(angle.degrees)°)"
-            case .invalidRegion:
-                return "AsyncGraphics - Maps - Invalid Region"
-            case .snapshotFailed:
-                return "AsyncGraphics - Maps - Snapshot Failed"
-            case .imageDataConversionFailed:
-                return "AsyncGraphics - Maps - Image Data Conversion Failed"
+                return LocalizedStringResource(
+                    "error.maps.invalidSpan", defaultValue: "The map span (\(String(describing: angle.degrees))°) must be greater than zero.",
+                    locale: locale, bundle: .atURL(Bundle.module.bundleURL)
+                )
+            case .invalidRegion: return .ag("error.maps.invalidRegion", locale: locale)
+            case .snapshotFailed: return .ag("error.maps.snapshotFailed", locale: locale)
+            case .imageDataConversionFailed: return .ag("error.maps.imageDataConversionFailed", locale: locale)
             }
         }
     }

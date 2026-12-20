@@ -14,14 +14,13 @@ extension Graphic3D {
         let axis: UInt32
     }
     
-    enum ConstructError: LocalizedError {
+    enum ConstructError: AGLocalizedError {
         
         case noGraphics
 
-        var errorDescription: String? {
+        func errorResource(in locale: Locale) -> LocalizedStringResource {
             switch self {
-            case .noGraphics:
-                return "Async Graphics - Construct - No Graphics"
+            case .noGraphics: return .ag("error.construct.noGraphics", locale: locale)
             }
         }
     }

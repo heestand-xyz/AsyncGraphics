@@ -1,3 +1,4 @@
+import Foundation
 import SwiftUI
 import CoreGraphics
 import PixelColor
@@ -7,8 +8,8 @@ extension CodableGraphic.Effect.Color {
     @GraphicMacro
     public final class GradientLookup: ColorEffectGraphicProtocol {
         
-        public var docs: String {
-            "Apply a gradient to a graphic, where the gradient's leading colors are applied the darker pixels, and the trailing colors are applied to the lighter pixels."
+        public var docsResource: LocalizedStringResource? {
+            .ag("docs.graphic.effect.color.gradientLookup")
         }
         
         public var colorStops: GraphicMetadata<[Graphic.GradientStop]> = .init(value: .fixed([
@@ -18,7 +19,7 @@ extension CodableGraphic.Effect.Color {
         
         public var gamma: GraphicMetadata<CGFloat> = .init(value: .one,
                                                            maximum: .fixed(2.0),
-                                                           docs: "Adjustment of light.")
+                                                           documentation: .localized("docs.graphic.effect.color.gradientLookup.property.gamma"))
         
         public func render(
             with graphic: Graphic,

@@ -29,25 +29,20 @@ extension Graphic {
         }
     }
 
-    public enum ShapePathError: Error, LocalizedError, Sendable {
+    public enum ShapePathError: AGLocalizedError, Sendable {
         case invalidPath
         case invalidResolution
         case invalidCornerRadius
         case invalidStrokeStyle
         case excessiveComplexity
 
-        public var errorDescription: String? {
+        public func errorResource(in locale: Locale) -> LocalizedStringResource {
             switch self {
-            case .invalidPath:
-                return "Shape path coordinates must be finite."
-            case .invalidResolution:
-                return "Shape resolution must be finite and greater than zero."
-            case .invalidCornerRadius:
-                return "Shape corner radius must be finite and nonnegative."
-            case .invalidStrokeStyle:
-                return "Stroke width, miter limit, and dash lengths must be finite and nonnegative; a dash pattern must have a positive total length and a finite phase."
-            case .excessiveComplexity:
-                return "The shape path is too complex to render safely."
+            case .invalidPath: return .ag("error.shapePath.invalidPath", locale: locale)
+            case .invalidResolution: return .ag("error.shapePath.invalidResolution", locale: locale)
+            case .invalidCornerRadius: return .ag("error.shapePath.invalidCornerRadius", locale: locale)
+            case .invalidStrokeStyle: return .ag("error.shapePath.invalidStrokeStyle", locale: locale)
+            case .excessiveComplexity: return .ag("error.shapePath.excessiveComplexity", locale: locale)
             }
         }
     }

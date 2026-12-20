@@ -5,6 +5,7 @@
 //  Created by a-heestand on 2025/02/16.
 //
 
+import Foundation
 import CoreGraphics
 import CoreGraphicsExtensions
 

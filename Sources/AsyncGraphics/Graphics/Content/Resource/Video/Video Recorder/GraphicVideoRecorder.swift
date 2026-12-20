@@ -3,6 +3,7 @@
 //
 
 @preconcurrency import AVFoundation
+import Foundation
 import TextureMap
 
 @available(*, deprecated, renamed: "GraphicVideoRecorder")
@@ -72,7 +73,7 @@ public actor GraphicVideoRecorder: GraphicVideoRecordable {
     private var appending: Bool = false
     private var stopping: Bool = false
     
-    enum RecordError: LocalizedError {
+    enum RecordError: AGLocalizedError {
         
         case alreadyStarted
         case startNotCalled
@@ -84,29 +85,24 @@ public actor GraphicVideoRecorder: GraphicVideoRecordable {
         case appendFailed
         case currentlyAppending
         case noFrameRateProvided
-        
-        var errorDescription: String? {
+
+        func errorResource(in locale: Locale) -> LocalizedStringResource {
             switch self {
-            case .alreadyStarted:
-                return "AsyncGraphics - GraphicVideoRecorder - Already Started"
-            case .startNotCalled:
-                return "AsyncGraphics - GraphicVideoRecorder - Start Not Called"
-            case .noFramesRecorded:
-                return "AsyncGraphics - GraphicVideoRecorder - No Frames Recorded"
-            case .mismatchResolution:
-                return "AsyncGraphics - GraphicVideoRecorder - Mismatch Resolution"
-            case .isNotReadyForMoreMediaData:
-                return "AsyncGraphics - GraphicVideoRecorder - Is Not Ready For More Media Data"
+            case .alreadyStarted: return .ag("error.record.alreadyStarted", locale: locale)
+            case .startNotCalled: return .ag("error.record.startNotCalled", locale: locale)
+            case .noFramesRecorded: return .ag("error.record.noFramesRecorded", locale: locale)
+            case .mismatchResolution: return .ag("error.record.mismatchResolution", locale: locale)
+            case .isNotReadyForMoreMediaData: return .ag("error.record.isNotReadyForMoreMediaData", locale: locale)
             case .badWriterState(let status, let error):
-                return "AsyncGraphics - GraphicVideoRecorder - Bad Writer State (\(status))\(error != nil ? "\n\n\(error!)" : "")"
-            case .writerFailed:
-                return "AsyncGraphics - GraphicVideoRecorder - Writer Failed"
-            case .appendFailed:
-                return "AsyncGraphics - GraphicVideoRecorder - Append Failed"
-            case .currentlyAppending:
-                return "AsyncGraphics - GraphicVideoRecorder - Currently Appending"
-            case .noFrameRateProvided:
-                return "AsyncGraphics - GraphicVideoRecorder - No Frame Rate (FPS) Provided"
+                let detail: String = error.map { "\n\n" + $0 } ?? ""
+                return LocalizedStringResource(
+                    "error.record.badWriterState", defaultValue: "The video writer is in an invalid state (\(status)).\(detail)",
+                    locale: locale, bundle: .atURL(Bundle.module.bundleURL)
+                )
+            case .writerFailed: return .ag("error.record.writerFailed", locale: locale)
+            case .appendFailed: return .ag("error.record.appendFailed", locale: locale)
+            case .currentlyAppending: return .ag("error.record.currentlyAppending", locale: locale)
+            case .noFrameRateProvided: return .ag("error.record.noFrameRateProvided", locale: locale)
             }
         }
     }
@@ -196,11 +192,7 @@ public actor GraphicVideoRecorder: GraphicVideoRecordable {
         }
         
         guard av.writer.status == .writing else {
-            var errorString: String?
-            if let error = av.writer.error {
-                errorString = error.localizedDescription + "\n\n" + String(describing: error)
-            }
-            throw RecordError.badWriterState(av.writer.status.rawValue, errorString)
+            throw RecordError.badWriterState(av.writer.status.rawValue, av.writer.error?.localizedDescription)
         }
         
         guard graphic.resolution == resolution else {

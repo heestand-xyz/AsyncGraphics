@@ -2,6 +2,7 @@
 //  Created by Anton Heestand on 2022-04-06.
 //
 
+import Foundation
 import CoreGraphics
 import Metal
 import PixelColor

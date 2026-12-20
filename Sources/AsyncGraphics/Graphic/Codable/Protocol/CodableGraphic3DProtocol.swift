@@ -1,11 +1,8 @@
 import Spatial
 
-public protocol CodableGraphic3DProtocol {
+public protocol CodableGraphic3DProtocol: GraphicDocumentation {
    
     static var type: CodableGraphic3DType { get }
-    
-    var docs: String { get }
-    var tags: [String] { get }
     
     var properties: [any AnyGraphicProperty] { get throws }
         
@@ -25,12 +22,6 @@ extension CodableGraphic3DProtocol {
     public var type: CodableGraphic3DType {
         Swift.type(of: self).type
     }
-}
-
-extension CodableGraphic3DProtocol {
-    
-    public var docs: String { "" }
-    public var tags: [String] { [] }
 }
 
 extension CodableGraphic3DProtocol {

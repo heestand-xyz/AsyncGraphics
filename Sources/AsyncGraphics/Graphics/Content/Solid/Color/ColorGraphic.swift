@@ -1,3 +1,4 @@
+import Foundation
 import CoreGraphics
 import PixelColor
 
@@ -6,8 +7,8 @@ extension CodableGraphic.Content.Solid {
     @GraphicMacro
     public final class Color: SolidContentGraphicProtocol {
         
-        public var docs: String {
-            "A plain solid color, filling the area."
+        public var docsResource: LocalizedStringResource? {
+            .ag("docs.graphic.content.solid.color")
         }
         
         public var color: GraphicMetadata<PixelColor> = .init(value: .fixed(.white))

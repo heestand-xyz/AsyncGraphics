@@ -1,3 +1,4 @@
+import Foundation
 import SwiftUI
 import CoreGraphics
 import PixelColor
@@ -7,8 +8,8 @@ extension CodableGraphic.Effect.Modifier {
     @GraphicMacro
     public final class Displace: ModifierEffectGraphicProtocol, PlacedModifierEffectGraphicProtocol {
         
-        public var docs: String {
-            "Displace the first graphic with the seconds graphics red (x) and green (y) colors."
+        public var docsResource: LocalizedStringResource? {
+            .ag("docs.graphic.effect.modifier.displace")
         }
         
         public var offset: GraphicMetadata<CGFloat> = .init(value: .resolutionMinimum(fraction: 0.1),
@@ -20,7 +21,7 @@ extension CodableGraphic.Effect.Modifier {
         
         public var extendMode: GraphicEnumMetadata<Graphic.ExtendMode> = .init(
             value: .stretch,
-            docs: "Pixels outside the main bounds will use the extend mode when sampled. This will mainly affect pixels on the edges."
+            documentation: .localized("docs.graphic.effect.modifier.displace.property.extendMode")
         )
         
         public func requiresFullResolutionSource(at resolution: CGSize) -> Bool {

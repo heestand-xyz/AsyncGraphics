@@ -1,6 +1,4647 @@
 {
   "sourceLanguage" : "en",
   "strings" : {
+    "docs.graphic.content.shape.arc.property.angle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Center of the arc."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "円弧の中心の角度です。"
+          }
+        }
+      }
+    },
+    "docs.graphic.content.shape.arc.property.length" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The angle length of the arc."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "円弧が描く角度です。"
+          }
+        }
+      }
+    },
+    "docs.graphic.content.shape.box.property.cornerRadius" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Also know as fillet radius."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "フィレット半径とも呼ばれます。"
+          }
+        }
+      }
+    },
+    "docs.graphic.content.shape.cylinder" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A 3D tube shape."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "筒状の3D図形です。"
+          }
+        }
+      }
+    },
+    "docs.graphic.content.shape.cylinder.property.cornerRadius" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Also know as fillet radius."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "フィレット半径とも呼ばれます。"
+          }
+        }
+      }
+    },
+    "docs.graphic.content.shape.line.property.lineCap" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The shape of the ends of the line."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "線の両端の形状です。"
+          }
+        }
+      }
+    },
+    "docs.graphic.content.shape.polygon.property.count" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Corner count."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "頂点の数です。"
+          }
+        }
+      }
+    },
+    "docs.graphic.content.shape.star.property.count" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Count of outer points."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "星の外側の頂点の数です。"
+          }
+        }
+      }
+    },
+    "docs.graphic.content.shape.star.property.innerRadius" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Radius of inner points."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "中心から内側の頂点までの距離です。"
+          }
+        }
+      }
+    },
+    "docs.graphic.content.shape.star.property.outerRadius" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Radius of outer points."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "中心から外側の頂点までの距離です。"
+          }
+        }
+      }
+    },
+    "docs.graphic.content.shape.tetrahedron" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A 3D shape with four triangular faces, six edges, and four vertices."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "三角形の面が4つ、辺が6本、頂点が4つある3D図形です。"
+          }
+        }
+      }
+    },
+    "docs.graphic.content.shape.tetrahedron.property.axis" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The axis in which the base plane and top point goes through."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "底面と頂点を通る軸です。"
+          }
+        }
+      }
+    },
+    "docs.graphic.content.shape.torus" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A 3D donut shape."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ドーナツ状の3D図形です。"
+          }
+        }
+      }
+    },
+    "docs.graphic.content.solid.color" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A plain solid color, filling the area."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "領域全体を単色で塗りつぶします。"
+          }
+        }
+      }
+    },
+    "docs.graphic.content.solid.gradient.property.extend" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Property for what to do with values extending above 1.0 and below 0.0. This property has no effect until position, scale or offset are modified."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "値が0.0未満または1.0を超えたときの処理を指定します。位置、拡大率、オフセットのいずれかを変更したときに効果が現れます。"
+          }
+        }
+      }
+    },
+    "docs.graphic.content.solid.gradient.property.gamma" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Adjustment of light."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "明るさを調整します。"
+          }
+        }
+      }
+    },
+    "docs.graphic.content.solid.gradient.property.smooth" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cosine interpolation between color stops."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "コサイン曲線を使ってカラーストップの間をなめらかに補間します。"
+          }
+        }
+      }
+    },
+    "docs.graphic.content.solid.noise" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Generate random, cloudy or smooth noise."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ランダムなノイズ、雲状のノイズ、なめらかなノイズを生成します。"
+          }
+        }
+      }
+    },
+    "docs.graphic.content.solid.noise.property.depthOffset" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "An offset in the motion dimension."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アニメーション用の軸に沿ってノイズの位置をずらします。"
+          }
+        }
+      }
+    },
+    "docs.graphic.content.solid.noise.property.isRandom" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Every pixel gets a random but persistent color, change the seed to animate."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "各ピクセルにランダムな色を割り当てます。色はシードを変えるまで固定されます。アニメーションにするにはシードを変化させてください。"
+          }
+        }
+      }
+    },
+    "docs.graphic.content.solid.noise.property.octaves" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A value between 1 and 10, the lower the smoother, the higher the more cloudy detail."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1から10までの値を指定します。値が小さいほどなめらかになり、大きいほど雲のような細かい模様が現れます。"
+          }
+        }
+      }
+    },
+    "docs.graphic.content.solid.noise.property.seed" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Noise with the same seed always looks the same. Change for variation."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "同じシードでは常に同じノイズが生成されます。別のパターンにするにはシードを変更してください。"
+          }
+        }
+      }
+    },
+    "docs.graphic.effect.color.bayerDither" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Applies ordered Bayer dithering to the image with adjustable strength, levels, and optional monochrome output."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ベイヤー行列を使って画像に規則的なディザを適用します。強さと階調数を調整でき、モノクロでも出力できます。"
+          }
+        }
+      }
+    },
+    "docs.graphic.effect.color.channelMix" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mix red, green, blue and alpha channels."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "赤、緑、青、アルファの各チャンネルを組み替えます。"
+          }
+        }
+      }
+    },
+    "docs.graphic.effect.color.channelMix.property.alpha" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The source of the alpha channel."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アルファチャンネルの出力に使う入力チャンネルです。"
+          }
+        }
+      }
+    },
+    "docs.graphic.effect.color.channelMix.property.blue" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The source of the blue channel."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "青チャンネルの出力に使う入力チャンネルです。"
+          }
+        }
+      }
+    },
+    "docs.graphic.effect.color.channelMix.property.green" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The source of the green channel."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "緑チャンネルの出力に使う入力チャンネルです。"
+          }
+        }
+      }
+    },
+    "docs.graphic.effect.color.channelMix.property.red" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The source of the red channel."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "赤チャンネルの出力に使う入力チャンネルです。"
+          }
+        }
+      }
+    },
+    "docs.graphic.effect.color.chromaKey" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Green screen background removal."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "グリーンスクリーンの背景を取り除きます。"
+          }
+        }
+      }
+    },
+    "docs.graphic.effect.color.chromaKey.property.alphaCrop" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clip semi transparent pixels."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "半透明のピクセルを切り捨てます。"
+          }
+        }
+      }
+    },
+    "docs.graphic.effect.color.chromaKey.property.color" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Key color to remove."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "取り除くキーの色です。"
+          }
+        }
+      }
+    },
+    "docs.graphic.effect.color.chromaKey.property.edgeDesaturation" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A higher value makes the edges of the alpha mask more monochrome."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "値を大きくすると、アルファマスクの境界の色がモノクロに近づきます。"
+          }
+        }
+      }
+    },
+    "docs.graphic.effect.color.chromaKey.property.range" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hue range of the key color."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "キーの色を基準に、取り除く色相の範囲を指定します。"
+          }
+        }
+      }
+    },
+    "docs.graphic.effect.color.chromaKey.property.softness" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Smooths the alpha mask."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アルファマスクをなめらかにします。"
+          }
+        }
+      }
+    },
+    "docs.graphic.effect.color.clamp" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apply various styles to colors outside of the set range."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "指定した範囲から外れた色の処理方法を選択できます。"
+          }
+        }
+      }
+    },
+    "docs.graphic.effect.color.colorConvert" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Convert between color models.\nFor HSV and the all channel option; hue is red, saturation is green, and value / brightness is blue."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "カラーモデルを変換します。\nHSVで「すべて」のチャンネルを選ぶと、赤が色相、緑が彩度、青が明度に対応します。"
+          }
+        }
+      }
+    },
+    "docs.graphic.effect.color.colorMap" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Map colors with a 2 stop gradient, from background to foreground."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "背景色から前景色までの2色のグラデーションに色を置き換えます。"
+          }
+        }
+      }
+    },
+    "docs.graphic.effect.color.colorShift" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Shift colors in a graphic."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "色相や彩度などを調整して色を変化させます。"
+          }
+        }
+      }
+    },
+    "docs.graphic.effect.color.gradientLookup" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apply a gradient to a graphic, where the gradient's leading colors are applied the darker pixels, and the trailing colors are applied to the lighter pixels."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "暗いピクセルにはグラデーションの始点側の色を、明るいピクセルには終点側の色を割り当てます。"
+          }
+        }
+      }
+    },
+    "docs.graphic.effect.color.gradientLookup.property.gamma" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Adjustment of light."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "明るさを調整します。"
+          }
+        }
+      }
+    },
+    "docs.graphic.effect.color.levels.property.gamma" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Adjustment of light."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "明るさを調整します。"
+          }
+        }
+      }
+    },
+    "docs.graphic.effect.color.levels.property.isSmooth" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Applies an s-curve of smooth contrast to the graphic. (With a sine curve)"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "サイン曲線を使ったなめらかなS字カーブでコントラストを調整します。"
+          }
+        }
+      }
+    },
+    "docs.graphic.effect.color.levels.property.offset" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Exposure offset. (With addition)"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "値を加算して露出を調整します。"
+          }
+        }
+      }
+    },
+    "docs.graphic.effect.color.personSegmentation" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Background removal."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "人物の背景を取り除きます。"
+          }
+        }
+      }
+    },
+    "docs.graphic.effect.color.quantize" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lowers the color detail."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "色の階調数を減らします。"
+          }
+        }
+      }
+    },
+    "docs.graphic.effect.color.quantize.property.fraction" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A higher value results in lower quality graphic, and a value approaching zero is closer to the original graphic. The default value of 0.25 results in 4 steps of quantization."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "値を大きくすると階調が粗くなり、0に近づけると元の色に近づきます。デフォルトの0.25では4段階に量子化します。"
+          }
+        }
+      }
+    },
+    "docs.graphic.effect.color.range" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Range a graphics colors from a reference low and high to a target low and high."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "入力の下限から上限までの色の値を、指定した出力範囲に変換します。"
+          }
+        }
+      }
+    },
+    "docs.graphic.effect.color.saliency" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Detect attention or objectness of a graphic, as a monochrome heat map."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "画像内で視線を引く領域や物体がありそうな領域を検出し、モノクロのヒートマップで表示します。"
+          }
+        }
+      }
+    },
+    "docs.graphic.effect.color.saliency.property.keepResolution" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keep the same resolution as the input, by scaling up the output."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "出力を拡大して、入力と同じ解像度にします。"
+          }
+        }
+      }
+    },
+    "docs.graphic.effect.color.saliency.property.saliencyType" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The saliency type defines the strategy used to estimate visual importance in an image, attention for relevance weighting and objectness for detecting potential object regions."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "画像のどこが重要かを推定する方法を選びます。「視覚的注意」は視線を引きやすい領域を重視し、「物体の目立ちやすさ」は物体がありそうな領域を検出します。"
+          }
+        }
+      }
+    },
+    "docs.graphic.effect.color.slope" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Calculate the slope between neighboring pixels by generating a normal map. 16 or 32 bit recommended."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "法線マップを生成して隣接するピクセル間の傾斜を計算します。16ビットまたは32ビットを推奨します。"
+          }
+        }
+      }
+    },
+    "docs.graphic.effect.color.threshold" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Divide the graphic into two regions: one with a value below the threshold (background), and one with a value above (foreground)."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "しきい値を境に、値が低い領域を背景、高い領域を前景に分けます。"
+          }
+        }
+      }
+    },
+    "docs.graphic.effect.convert.bits" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Change the color depth of a graphic."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "色のビット深度を変更します。"
+          }
+        }
+      }
+    },
+    "docs.graphic.effect.convert.cornerPin.property.perspective" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Calculates a perspective correct corner pin. Useful when projection mapping from an angle."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "遠近感を補正しながら四隅の位置を調整します。斜めからのプロジェクションマッピングに便利です。"
+          }
+        }
+      }
+    },
+    "docs.graphic.effect.convert.cornerPin.property.subdivisions" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A higher value increases the quality of the perspective."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "値を大きくすると、遠近感の補正がより正確になります。"
+          }
+        }
+      }
+    },
+    "docs.graphic.effect.convert.cubeMapToEquirect" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unwrap a cube map, laid out as a horizontal cross in a 4x3 atlas, into an equirectangular graphic. Columns are left, front, right and back, rows are top, sides and bottom. The result is twice as wide as it is tall, with the north pole at the top and the front at the center."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "4列3行の横十字型に配置したキューブマップを正距円筒図法の画像に展開します。中央の行は左から左面、前面、右面、背面の順で、前面の上下に上面と下面を配置します。出力の縦横比は横2対縦1で、北極が上、正面が中央になります。"
+          }
+        }
+      }
+    },
+    "docs.graphic.effect.convert.cubeMapToEquirect.property.inside" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mirrors the mapping, for an environment map seen from inside the cube."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "キューブの内側から見る環境マップ用に、マッピングを左右反転します。"
+          }
+        }
+      }
+    },
+    "docs.graphic.effect.convert.equirectToCubeMap" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Project an equirectangular graphic onto the six faces of a cube map, laid out as a horizontal cross in a 4x3 atlas. Columns are left, front, right and back, rows are top, sides and bottom. Each face is a square quarter of the width, keeping the width of the graphic. The graphic is expected to have a 2:1 aspect ratio, with the north pole at the top and the front at the center."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "正距円筒図法の画像をキューブの6面に投影し、4列3行の横十字型に配置します。中央の行は左から左面、前面、右面、背面の順で、前面の上下に上面と下面を配置します。出力の幅は元の画像と同じで、各面は幅の4分の1を一辺とする正方形です。北極が上、正面が中央にある横2対縦1の画像を使用してください。"
+          }
+        }
+      }
+    },
+    "docs.graphic.effect.convert.equirectToCubeMap.property.inside" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mirrors the mapping, for an environment map seen from inside the cube."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "キューブの内側から見る環境マップ用に、マッピングを左右反転します。"
+          }
+        }
+      }
+    },
+    "docs.graphic.effect.modifier.blend" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Blend two graphics together."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "2つのグラフィックを合成します。"
+          }
+        }
+      }
+    },
+    "docs.graphic.effect.modifier.cross" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Average two graphics together."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "2つのグラフィックの値を平均します。"
+          }
+        }
+      }
+    },
+    "docs.graphic.effect.modifier.displace" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Displace the first graphic with the seconds graphics red (x) and green (y) colors."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "2つ目の画像の赤と緑のチャンネルに応じて、1つ目の画像をそれぞれX方向とY方向にずらします。"
+          }
+        }
+      }
+    },
+    "docs.graphic.effect.modifier.displace.property.extendMode" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pixels outside the main bounds will use the extend mode when sampled. This will mainly affect pixels on the edges."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "画像の範囲外をサンプリングするときに拡張モードを使用します。主に画像の端のピクセルに影響します。"
+          }
+        }
+      }
+    },
+    "docs.graphic.effect.modifier.frameBlend" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Blend two graphics together and place the trailing graphic in a frame."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "2つ目の画像をフレーム内に配置して、1つ目の画像と合成します。"
+          }
+        }
+      }
+    },
+    "docs.graphic.effect.modifier.frameBlend.property.extendMode" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pixels outside the main bounds will use the extend mode when sampled. This will mainly affect pixels on the edges."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "画像の範囲外をサンプリングするときに拡張モードを使用します。主に画像の端のピクセルに影響します。"
+          }
+        }
+      }
+    },
+    "docs.graphic.effect.modifier.lookup" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lookup colors in the second graphic based on the first graphics luminance."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1つ目のグラフィックの輝度を使って、2つ目のグラフィックから色を取得します。"
+          }
+        }
+      }
+    },
+    "docs.graphic.effect.modifier.lumaBlur" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Blur the first graphic based on the second graphic's luminance."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "2つ目のグラフィックの輝度に応じて、1つ目のグラフィックをぼかします。"
+          }
+        }
+      }
+    },
+    "docs.graphic.effect.modifier.lumaBlur.property.extendMode" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pixels outside the main bounds will use the extend mode when sampled. This will mainly affect pixels on the edges."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "画像の範囲外をサンプリングするときに拡張モードを使用します。主に画像の端のピクセルに影響します。"
+          }
+        }
+      }
+    },
+    "docs.graphic.effect.modifier.lumaBlur.property.lumaGamma" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Adjustment of light on the modifier graphic."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "合成に使う2つ目のグラフィックの明るさを調整します。"
+          }
+        }
+      }
+    },
+    "docs.graphic.effect.modifier.lumaColorShift" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Shift colors in the first graphic based on the second graphic's luminance."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "2つ目のグラフィックの輝度に応じて、1つ目のグラフィックの色を変化させます。"
+          }
+        }
+      }
+    },
+    "docs.graphic.effect.modifier.lumaColorShift.property.lumaGamma" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Adjustment of light on the modifier graphic."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "合成に使う2つ目のグラフィックの明るさを調整します。"
+          }
+        }
+      }
+    },
+    "docs.graphic.effect.modifier.lumaLevels" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Level the first graphic based on the second graphic's luminance."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "2つ目のグラフィックの輝度に応じて、1つ目のグラフィックのレベルを補正します。"
+          }
+        }
+      }
+    },
+    "docs.graphic.effect.modifier.lumaLevels.property.gamma" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Adjustment of light."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "明るさを調整します。"
+          }
+        }
+      }
+    },
+    "docs.graphic.effect.modifier.lumaLevels.property.isSmooth" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Applies an s-curve of smooth contrast to the graphic. (With a sine curve)"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "サイン曲線を使ったなめらかなS字カーブでコントラストを調整します。"
+          }
+        }
+      }
+    },
+    "docs.graphic.effect.modifier.lumaLevels.property.lumaGamma" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Adjustment of light on the modifier graphic."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "合成に使う2つ目のグラフィックの明るさを調整します。"
+          }
+        }
+      }
+    },
+    "docs.graphic.effect.modifier.lumaLevels.property.offset" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Exposure offset. (With addition)"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "値を加算して露出を調整します。"
+          }
+        }
+      }
+    },
+    "docs.graphic.effect.modifier.lumaRainbowBlur" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rainbow blur the first graphic based on the second graphic's luminance."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "2つ目のグラフィックの輝度に応じて、1つ目のグラフィックにレインボーぼかしを適用します。"
+          }
+        }
+      }
+    },
+    "docs.graphic.effect.modifier.lumaRainbowBlur.property.extendMode" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pixels outside the main bounds will use the extend mode when sampled. This will mainly affect pixels on the edges."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "画像の範囲外をサンプリングするときに拡張モードを使用します。主に画像の端のピクセルに影響します。"
+          }
+        }
+      }
+    },
+    "docs.graphic.effect.modifier.lumaRainbowBlur.property.lumaGamma" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Adjustment of light on the modifier graphic."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "合成に使う2つ目のグラフィックの明るさを調整します。"
+          }
+        }
+      }
+    },
+    "docs.graphic.effect.modifier.lumaTransform" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Transform the first graphic based on the second graphic's luminance."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "2つ目のグラフィックの輝度に応じて、1つ目のグラフィックを変形します。"
+          }
+        }
+      }
+    },
+    "docs.graphic.effect.modifier.lumaTransform.property.extendMode" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pixels outside the main bounds will use the extend mode when sampled. This will mainly affect pixels on the edges."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "画像の範囲外をサンプリングするときに拡張モードを使用します。主に画像の端のピクセルに影響します。"
+          }
+        }
+      }
+    },
+    "docs.graphic.effect.modifier.lumaTransform.property.lumaGamma" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Adjustment of light on the modifier graphic."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "合成に使う2つ目のグラフィックの明るさを調整します。"
+          }
+        }
+      }
+    },
+    "docs.graphic.effect.modifier.transformBlend" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Blend two graphics together and apply a transform to the trailing graphic."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "2つ目の画像を変形してから、1つ目の画像と合成します。"
+          }
+        }
+      }
+    },
+    "docs.graphic.effect.modifier.transformBlend.property.extendMode" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pixels outside the main bounds will use the extend mode when sampled. This will mainly affect pixels on the edges."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "画像の範囲外をサンプリングするときに拡張モードを使用します。主に画像の端のピクセルに影響します。"
+          }
+        }
+      }
+    },
+    "docs.graphic.effect.space.blur" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Blur a graphic. Gaussian blur is the fastest."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "画像をぼかします。ガウスぼかしが最も高速です。"
+          }
+        }
+      }
+    },
+    "docs.graphic.effect.space.blur.property.extendMode" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pixels outside the main bounds will use the extend mode when sampled. This will mainly affect pixels on the edges."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "画像の範囲外をサンプリングするときに拡張モードを使用します。主に画像の端のピクセルに影響します。"
+          }
+        }
+      }
+    },
+    "docs.graphic.effect.space.circleBlur" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Circle blur a graphic."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "画像に円形のぼかしを適用します。"
+          }
+        }
+      }
+    },
+    "docs.graphic.effect.space.circleBlur.property.extendMode" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pixels outside the main bounds will use the extend mode when sampled. This will mainly affect pixels on the edges."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "画像の範囲外をサンプリングするときに拡張モードを使用します。主に画像の端のピクセルに影響します。"
+          }
+        }
+      }
+    },
+    "docs.graphic.effect.space.edge" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Highlight the edges of a graphic."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "グラフィックの輪郭を強調します。"
+          }
+        }
+      }
+    },
+    "docs.graphic.effect.space.kaleidoscope.property.extendMode" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pixels outside the main bounds will use the extend mode when sampled. This will mainly affect pixels on the edges."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "画像の範囲外をサンプリングするときに拡張モードを使用します。主に画像の端のピクセルに影響します。"
+          }
+        }
+      }
+    },
+    "docs.graphic.effect.space.rainbowBlur" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rainbow Blur a graphic."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "画像にレインボーぼかしを適用します。"
+          }
+        }
+      }
+    },
+    "docs.graphic.effect.space.rainbowBlur.property.extendMode" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pixels outside the main bounds will use the extend mode when sampled. This will mainly affect pixels on the edges."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "画像の範囲外をサンプリングするときに拡張モードを使用します。主に画像の端のピクセルに影響します。"
+          }
+        }
+      }
+    },
+    "docs.graphic.effect.space.sharpen" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Add contrast on the pixel level."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ピクセル単位でコントラストを高めます。"
+          }
+        }
+      }
+    },
+    "docs.graphic.effect.space.transform.property.extendMode" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pixels outside the main bounds will use the extend mode when sampled. This will mainly affect pixels on the edges."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "画像の範囲外をサンプリングするときに拡張モードを使用します。主に画像の端のピクセルに影響します。"
+          }
+        }
+      }
+    },
+    "docs.graphic3D.content.solid.color" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A plain solid color, filling the volume."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ボリューム全体を単色で塗りつぶします。"
+          }
+        }
+      }
+    },
+    "docs.graphic3D.content.solid.noise.property.isRandom" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Every voxel gets a random but persistent color, change the seed to animate."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "各ボクセルにランダムな色を割り当てます。色はシードを変えるまで固定されます。アニメーションにするにはシードを変化させてください。"
+          }
+        }
+      }
+    },
+    "docs.graphic3D.effect.color.gradientLookup" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apply a gradient to a graphic, where the gradient's leading colors are applied the darker voxels, and the trailing colors are applied to the lighter voxels."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "暗いボクセルにはグラデーションの始点側の色を、明るいボクセルには終点側の色を割り当てます。"
+          }
+        }
+      }
+    },
+    "docs.graphic3D.effect.color.slope" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Calculate the slope between neighboring voxels by generating a normal map. 16 or 32 bit recommended."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "法線マップを生成して隣接するボクセル間の傾斜を計算します。16ビットまたは32ビットを推奨します。"
+          }
+        }
+      }
+    },
+    "docs.graphic3D.effect.modifier.displace" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Displace the first graphic with the seconds graphics red (x), green (y) and blue (z) colors."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "2つ目のグラフィックの赤、緑、青チャンネルに応じて、1つ目のグラフィックをそれぞれX、Y、Z方向にずらします。"
+          }
+        }
+      }
+    },
+    "docs.graphic3D.effect.modifier.displace.property.extendMode" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Voxels outside the main bounds will use the extend mode when sampled. This will mainly affect voxels on the edges."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ボリュームの範囲外をサンプリングするときに拡張モードを使用します。主に端のボクセルに影響します。"
+          }
+        }
+      }
+    },
+    "docs.graphic3D.effect.modifier.lumaBlur.property.extendMode" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Voxels outside the main bounds will use the extend mode when sampled. This will mainly affect voxels on the edges."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ボリュームの範囲外をサンプリングするときに拡張モードを使用します。主に端のボクセルに影響します。"
+          }
+        }
+      }
+    },
+    "docs.graphic3D.effect.modifier.lumaRainbowBlur.property.extendMode" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Voxels outside the main bounds will use the extend mode when sampled. This will mainly affect voxels on the edges."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ボリュームの範囲外をサンプリングするときに拡張モードを使用します。主に端のボクセルに影響します。"
+          }
+        }
+      }
+    },
+    "docs.graphic3D.effect.modifier.lumaTransform.property.extendMode" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Voxels outside the main bounds will use the extend mode when sampled. This will mainly affect voxels on the edges."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ボリュームの範囲外をサンプリングするときに拡張モードを使用します。主に端のボクセルに影響します。"
+          }
+        }
+      }
+    },
+    "docs.graphic3D.effect.space.blur" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Blur a graphic."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "グラフィックをぼかします。"
+          }
+        }
+      }
+    },
+    "docs.graphic3D.effect.space.blur.property.extendMode" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Voxels outside the main bounds will use the extend mode when sampled. This will mainly affect voxels on the edges."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ボリュームの範囲外をサンプリングするときに拡張モードを使用します。主に端のボクセルに影響します。"
+          }
+        }
+      }
+    },
+    "docs.graphic3D.effect.space.transform.property.extendMode" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Voxels outside the main bounds will use the extend mode when sampled. This will mainly affect voxels on the edges."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ボリュームの範囲外をサンプリングするときに拡張モードを使用します。主に端のボクセルに影響します。"
+          }
+        }
+      }
+    },
+    "error.arrayMerge.emptyArray" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Provide at least one item to merge."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "結合する項目を1つ以上指定してください。"
+          }
+        }
+      }
+    },
+    "error.buffer.cmSampleBufferGetImageBufferFailed" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The sample buffer did not provide a pixel buffer."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "サンプルバッファからピクセルバッファを取得できませんでした。"
+          }
+        }
+      }
+    },
+    "error.buffer.unsupportedType" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This image buffer type is unsupported."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "この画像バッファの種類には対応していません。"
+          }
+        }
+      }
+    },
+    "error.camera.captureDeviceNotSupported" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choose a supported camera."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "対応しているカメラを選択してください。"
+          }
+        }
+      }
+    },
+    "error.camera.inputCanNotBeAdded" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The camera input could not be added to the capture session."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "撮影セッションにカメラ入力を追加できませんでした。"
+          }
+        }
+      }
+    },
+    "error.camera.outputCanNotBeAdded" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The camera output could not be added to the capture session."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "撮影セッションにカメラ出力を追加できませんでした。"
+          }
+        }
+      }
+    },
+    "error.camera.sessionPresetCanNotBeSet" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choose a capture preset supported by this camera."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このカメラに対応した撮影プリセットを選択してください。"
+          }
+        }
+      }
+    },
+    "error.cameraRotation.unsupportedAngle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The camera does not support a rotation of %@°."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このカメラは%@度の回転に対応していません。"
+          }
+        }
+      }
+    },
+    "error.construct.noGraphics" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Provide at least one image to construct a volume."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ボリュームを作成するには、画像を1枚以上指定してください。"
+          }
+        }
+      }
+    },
+    "error.cubeRoot.nonIntAfterCubeRoot" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The cube root of the LUT size must be an integer."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LUTサイズの立方根が整数になるようにしてください。"
+          }
+        }
+      }
+    },
+    "error.extrapolate.invalidCorners" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choose four distinct corners that form a convex quadrilateral."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "凸四角形を作る4つの異なる頂点を選択してください。"
+          }
+        }
+      }
+    },
+    "error.extrapolate.invalidResolution" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Set the output width and height to at least one pixel each."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "出力の幅と高さをそれぞれ1ピクセル以上に設定してください。"
+          }
+        }
+      }
+    },
+    "error.extrapolate.invalidSubdivisions" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Set the number of subdivisions to at least one."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "分割数を1以上に設定してください。"
+          }
+        }
+      }
+    },
+    "error.floodFill.positionOutOfBounds" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choose a starting position within the image."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "塗りつぶしの開始位置を画像内に指定してください。"
+          }
+        }
+      }
+    },
+    "error.graphicEnum.caseUnknown" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choose a valid option for this property."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このプロパティに有効なオプションを選択してください。"
+          }
+        }
+      }
+    },
+    "error.image.imageDataCorrupt" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The image data is damaged."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "画像データが破損しています。"
+          }
+        }
+      }
+    },
+    "error.image.imageNotFound" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The image could not be found."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "画像が見つかりませんでした。"
+          }
+        }
+      }
+    },
+    "error.image.rawPhotoCorrupt" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The RAW photo data is damaged."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "RAW写真のデータが破損しています。"
+          }
+        }
+      }
+    },
+    "error.image.rawPhotoNotSupported" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This RAW photo format is unsupported."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このRAW写真の形式には対応していません。"
+          }
+        }
+      }
+    },
+    "error.imageData.exrDataNotFound" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The EXR image data is unavailable."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "EXR画像のデータを取得できませんでした。"
+          }
+        }
+      }
+    },
+    "error.imageData.heicDataNotFound" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The HEIC image data is unavailable."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HEIC画像のデータを取得できませんでした。"
+          }
+        }
+      }
+    },
+    "error.imageData.jpegDataNotFound" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The JPEG image data is unavailable."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "JPEG画像のデータを取得できませんでした。"
+          }
+        }
+      }
+    },
+    "error.imageData.mappingFailed" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The image data could not be mapped into memory."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "画像データをメモリにマッピングできませんでした。"
+          }
+        }
+      }
+    },
+    "error.imageData.pngDataNotFound" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The PNG image data is unavailable."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PNG画像のデータを取得できませんでした。"
+          }
+        }
+      }
+    },
+    "error.imageData.tiffDataNotFound" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The TIFF image data is unavailable."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "TIFF画像のデータを取得できませんでした。"
+          }
+        }
+      }
+    },
+    "error.locationFromDepth.invalidOrthographicDepthRange" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choose a valid depth range for orthographic projection."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "平行投影に有効な奥行きの範囲を指定してください。"
+          }
+        }
+      }
+    },
+    "error.locationFromDepth.nonInvertibleViewProjectionMatrix" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The view-projection matrix cannot be inverted."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ビュー投影行列の逆行列を求められません。"
+          }
+        }
+      }
+    },
+    "error.lut.badColorCount" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The color count does not match the LUT size."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "色数がLUTのサイズと一致しません。"
+          }
+        }
+      }
+    },
+    "error.lut.corruptFormat" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The LUT data is malformed."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LUTデータの形式が正しくありません。"
+          }
+        }
+      }
+    },
+    "error.lut.dataToStringFailed" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The LUT file could not be read as text."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LUTファイルをテキストとして読み込めませんでした。"
+          }
+        }
+      }
+    },
+    "error.lut.fileNotFound" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The LUT file could not be found."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LUTファイルが見つかりませんでした。"
+          }
+        }
+      }
+    },
+    "error.lut.indexOutOfBounds" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The requested index is outside the LUT."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "指定したインデックスがLUTの範囲外です。"
+          }
+        }
+      }
+    },
+    "error.lut.resolutionIsNonSquareAspectRatio" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Use a square image for this LUT layout."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このLUTレイアウトには正方形の画像を使用してください。"
+          }
+        }
+      }
+    },
+    "error.lut.resolutionIsNotLinear" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "For a linear LUT, the width must equal the height squared."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "横一列のLUTでは、幅を高さの2乗にしてください。"
+          }
+        }
+      }
+    },
+    "error.lut.resolutionIsNotPowerOfTwo" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Use a LUT resolution that is a power of two."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LUTの解像度には2の累乗を指定してください。"
+          }
+        }
+      }
+    },
+    "error.lut.resolutionUnknown" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The LUT resolution could not be determined."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LUTの解像度を取得できませんでした。"
+          }
+        }
+      }
+    },
+    "error.lut.sizeCorrupt" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The LUT size is invalid."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LUTのサイズが無効です。"
+          }
+        }
+      }
+    },
+    "error.lut.sizeNotAPowerOfTwo" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Use a LUT size that is a power of two."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LUTのサイズには2の累乗を指定してください。"
+          }
+        }
+      }
+    },
+    "error.lut.sizeNotFound" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The LUT size is missing."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LUTのサイズが指定されていません。"
+          }
+        }
+      }
+    },
+    "error.lut.tooLargeSize" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Set the LUT size to 65 or less."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LUTのサイズを65以下にしてください。"
+          }
+        }
+      }
+    },
+    "error.lut.tooSmallSize" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Set the LUT size to at least 2."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LUTのサイズを2以上にしてください。"
+          }
+        }
+      }
+    },
+    "error.lut.unknownFormat" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choose a supported LUT format."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "対応しているLUT形式を選択してください。"
+          }
+        }
+      }
+    },
+    "error.maps.imageDataConversionFailed" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The map snapshot could not be converted to image data."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "地図のスナップショットを画像データに変換できませんでした。"
+          }
+        }
+      }
+    },
+    "error.maps.invalidRegion" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choose a valid map region."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "有効な地図の範囲を指定してください。"
+          }
+        }
+      }
+    },
+    "error.maps.invalidResolution" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Set the map width and height to positive values."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "地図の幅と高さに正の値を指定してください。"
+          }
+        }
+      }
+    },
+    "error.maps.invalidSpan" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The map span (%@°) must be greater than zero."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "地図の表示範囲（%@度）には正の値を指定してください。"
+          }
+        }
+      }
+    },
+    "error.maps.snapshotFailed" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The map snapshot could not be captured."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "地図のスナップショットを撮影できませんでした。"
+          }
+        }
+      }
+    },
+    "error.metal.metalFileNotFound" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The Metal shader file could not be found."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Metalシェーダーファイルが見つかりませんでした。"
+          }
+        }
+      }
+    },
+    "error.opticalFlow.opticalFlowRequestFailed" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Optical flow request failed."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "オプティカルフローの計算に失敗しました。"
+          }
+        }
+      }
+    },
+    "error.personSegmentation.noResults" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Person segmentation returned no results."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "人物の切り抜き結果を取得できませんでした。"
+          }
+        }
+      }
+    },
+    "error.photoCamera.alreadyCapturing" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Another photo capture is in progress. Wait for it to finish and try again."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "別の写真を撮影中です。撮影が終わってから、もう一度お試しください。"
+          }
+        }
+      }
+    },
+    "error.photoCamera.autoFocusNotSupported" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This camera does not support focusing before photo capture. Choose another camera."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このカメラは撮影前のピント調整に対応していません。別のカメラを選択してください。"
+          }
+        }
+      }
+    },
+    "error.photoCamera.bracketedCaptureNotSupported" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This camera does not support bracketed photos. Choose another camera."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このカメラはブラケット撮影に対応していません。別のカメラを選択してください。"
+          }
+        }
+      }
+    },
+    "error.photoCamera.cameraNotAuthorized" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Allow camera access in Settings before capturing a photo."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "写真を撮影するには、設定でカメラへのアクセスを許可してください。"
+          }
+        }
+      }
+    },
+    "error.photoCamera.canNotAddInput" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The camera cannot add an input. Stop other capture sessions and try again."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "カメラ入力を追加できません。他の撮影セッションを停止してから、もう一度お試しください。"
+          }
+        }
+      }
+    },
+    "error.photoCamera.canNotAddOutput" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The camera cannot add a photo output. Stop other capture sessions and try again."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "写真の出力を追加できません。他の撮影セッションを停止してから、もう一度お試しください。"
+          }
+        }
+      }
+    },
+    "error.photoCamera.cancelled" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The photo capture was cancelled."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "写真の撮影をキャンセルしました。"
+          }
+        }
+      }
+    },
+    "error.photoCamera.captureConnectionNotFound" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The photo camera connection is unavailable. Choose another camera and try again."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "カメラに接続できません。別のカメラを選択して、もう一度お試しください。"
+          }
+        }
+      }
+    },
+    "error.photoCamera.captureDeviceInputFailure" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The camera input could not be opened. %@"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "カメラ入力を開けませんでした。%@"
+          }
+        }
+      }
+    },
+    "error.photoCamera.captureDeviceNotFound" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The selected camera is no longer available. Reconnect it or choose another camera."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "選択したカメラを利用できなくなりました。接続し直すか、別のカメラを選択してください。"
+          }
+        }
+      }
+    },
+    "error.photoCamera.captureFailed" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The photo could not be captured. %@"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "写真を撮影できませんでした。%@"
+          }
+        }
+      }
+    },
+    "error.photoCamera.captureOrientationNotSupported" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This camera does not support the requested photo orientation. Choose another camera."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このカメラは指定した写真の向きに対応していません。別のカメラを選択してください。"
+          }
+        }
+      }
+    },
+    "error.photoCamera.captureReadinessTimedOut" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The camera did not become ready to capture. Try capturing again or choose another camera."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "撮影の準備が時間内に完了しませんでした。もう一度撮影するか、別のカメラを選択してください。"
+          }
+        }
+      }
+    },
+    "error.photoCamera.captureSessionNotFound" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The photo capture session is unavailable. Try capturing again."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "撮影セッションを利用できません。もう一度撮影してください。"
+          }
+        }
+      }
+    },
+    "error.photoCamera.captureSessionNotRunning" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The photo camera could not start. Stop other capture sessions and try again."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "カメラを起動できませんでした。他の撮影セッションを停止してから、もう一度お試しください。"
+          }
+        }
+      }
+    },
+    "error.photoCamera.captureTimedOut" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The camera did not finish capturing in time. The session stopped. Try capturing again."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "撮影が時間内に完了しなかったため、セッションを停止しました。もう一度撮影してください。"
+          }
+        }
+      }
+    },
+    "error.photoCamera.configureOfCameraFailed" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The camera settings could not be changed. Stop other capture sessions and try again."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "カメラの設定を変更できませんでした。他の撮影セッションを停止してから、もう一度お試しください。"
+          }
+        }
+      }
+    },
+    "error.photoCamera.deliveryFailed" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The captured photo could not be delivered. %@"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "撮影した写真を受け渡せませんでした。%@"
+          }
+        }
+      }
+    },
+    "error.photoCamera.exposureTimedOut" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The camera could not finish adjusting exposure. Try capturing again in steadier light or choose another camera."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "露出調整が時間内に完了しませんでした。明るさが安定した場所でもう一度撮影するか、別のカメラを選択してください。"
+          }
+        }
+      }
+    },
+    "error.photoCamera.focusLockNotSupported" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This camera cannot lock focus for photo capture. Choose another camera."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このカメラでは撮影時にピントを固定できません。別のカメラを選択してください。"
+          }
+        }
+      }
+    },
+    "error.photoCamera.focusPointNotSupported" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This camera does not support a focus point. Turn on automatic focus or choose another camera."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このカメラはフォーカスポイントの指定に対応していません。オートフォーカスをオンにするか、別のカメラを選択してください。"
+          }
+        }
+      }
+    },
+    "error.photoCamera.focusTimedOut" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The camera could not finish focusing. Try capturing again or choose another camera."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ピント調整が時間内に完了しませんでした。もう一度撮影するか、別のカメラを選択してください。"
+          }
+        }
+      }
+    },
+    "error.photoCamera.imageConversionToGraphicFailed" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The captured photo could not be decoded. %@"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "撮影した写真をデコードできませんでした。%@"
+          }
+        }
+      }
+    },
+    "error.photoCamera.inputNotFound" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The camera input is unavailable. Choose a camera and try again."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "カメラ入力を利用できません。カメラを選び直して、もう一度お試しください。"
+          }
+        }
+      }
+    },
+    "error.photoCamera.invalidExposureOffsets" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Set \"Exposure Offsets\" to a nonempty list of finite values within the camera's exposure range."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "「露出オフセット」に、カメラの露出範囲内の有限の値を1つ以上指定してください。"
+          }
+        }
+      }
+    },
+    "error.photoCamera.invalidFocusPoint" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Set both coordinates of \"Focus Point\" to finite values between 0 and 1."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "「フォーカスポイント」の両方の座標に、0以上1以下の有限の値を指定してください。"
+          }
+        }
+      }
+    },
+    "error.photoCamera.noImageCapture" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The camera did not return a photo. Try capturing again."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "カメラから写真を取得できませんでした。もう一度撮影してください。"
+          }
+        }
+      }
+    },
+    "error.photoCamera.outputNotFound" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The photo output is unavailable. Try capturing again."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "写真の出力を利用できません。もう一度撮影してください。"
+          }
+        }
+      }
+    },
+    "error.photoCamera.photoCodecNotSupported" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This camera does not support a compatible photo format. Choose another camera."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このカメラでは対応する写真形式を利用できません。別のカメラを選択してください。"
+          }
+        }
+      }
+    },
+    "error.photoCamera.sessionPresetNotSupported" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choose a photo quality supported by this camera."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このカメラに対応した写真の画質を選択してください。"
+          }
+        }
+      }
+    },
+    "error.photoCamera.tooManyBracketedPhotos" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This camera supports up to %lld shots per bracket. Reduce the number of exposure offsets."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このカメラのブラケット撮影は最大%lld枚です。「露出オフセット」の数を減らしてください。"
+          }
+        }
+      }
+    },
+    "error.photoCapture.cameraNotFound" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Camera not found."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "カメラが見つかりません。"
+          }
+        }
+      }
+    },
+    "error.pixel.badChannelCount" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The pixel channel count does not match the image."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ピクセルのチャンネル数が画像と一致しません。"
+          }
+        }
+      }
+    },
+    "error.pixel.noChannelsFound" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The image has no pixel channels."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "画像にピクセルのチャンネルがありません。"
+          }
+        }
+      }
+    },
+    "error.pixels.noPixels" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Provide at least one pixel."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ピクセルを1つ以上指定してください。"
+          }
+        }
+      }
+    },
+    "error.pixels.unevenPixels" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Use the same number of pixels in each row."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "各行のピクセル数をそろえてください。"
+          }
+        }
+      }
+    },
+    "error.pixels.unsupportedOS" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This system cannot create images from pixels."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このシステムではピクセルから画像を作成できません。"
+          }
+        }
+      }
+    },
+    "error.rasterizedPath.bitmapCreationFailed" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The bitmap for the path could not be created."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "パスのビットマップを作成できませんでした。"
+          }
+        }
+      }
+    },
+    "error.rasterizedPath.invalidResolution" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choose a valid resolution for the path."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "パスの描画に有効な解像度を指定してください。"
+          }
+        }
+      }
+    },
+    "error.rasterizedPath.textureCreationFailed" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The texture for the path could not be created."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "パスのテクスチャを作成できませんでした。"
+          }
+        }
+      }
+    },
+    "error.record.alreadyStarted" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recording has already started."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "すでに録画を開始しています。"
+          }
+        }
+      }
+    },
+    "error.record.appendFailed" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The frame could not be added to the video."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ビデオにフレームを追加できませんでした。"
+          }
+        }
+      }
+    },
+    "error.record.badWriterState" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The video writer is in an invalid state (%lld).%@"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ビデオの書き込み状態が無効です（%lld）。%@"
+          }
+        }
+      }
+    },
+    "error.record.bufferPoolNotFound" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The stereo recording buffer pool is unavailable."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ステレオ録画のバッファプールを利用できません。"
+          }
+        }
+      }
+    },
+    "error.record.currentlyAppending" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wait for the current frame to finish writing."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "現在のフレームの書き込みが完了するまでお待ちください。"
+          }
+        }
+      }
+    },
+    "error.record.failedToConvertFrame" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The stereo frame could not be converted (code %lld)."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ステレオフレームを変換できませんでした（コード%lld）。"
+          }
+        }
+      }
+    },
+    "error.record.failedToCreateSession" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The stereo recording session could not be created."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ステレオ録画のセッションを作成できませんでした。"
+          }
+        }
+      }
+    },
+    "error.record.failedToGetImageBuffer" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The stereo image buffer could not be read."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ステレオ画像バッファを読み取れませんでした。"
+          }
+        }
+      }
+    },
+    "error.record.isNotReadyForMoreMediaData" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wait until the recorder is ready for another frame."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "次のフレームを記録できる状態になるまでお待ちください。"
+          }
+        }
+      }
+    },
+    "error.record.mismatchResolution" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Use the same resolution for every frame."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "すべてのフレームの解像度をそろえてください。"
+          }
+        }
+      }
+    },
+    "error.record.noFrameRateProvided" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Specify a frame rate for the recording."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "録画のフレームレートを指定してください。"
+          }
+        }
+      }
+    },
+    "error.record.noFramesRecorded" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Record at least one frame before finishing."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "録画を終了する前にフレームを1つ以上記録してください。"
+          }
+        }
+      }
+    },
+    "error.record.settingsFailedToApply" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The stereo recording settings could not be applied."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ステレオ録画の設定を適用できませんでした。"
+          }
+        }
+      }
+    },
+    "error.record.startNotCalled" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Start recording before adding frames."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "フレームを追加する前に録画を開始してください。"
+          }
+        }
+      }
+    },
+    "error.record.writerFailed" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The video could not be written."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ビデオを書き込めませんでした。"
+          }
+        }
+      }
+    },
+    "error.render.renderFailed" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The image could not be rendered."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "画像を描画できませんでした。"
+          }
+        }
+      }
+    },
+    "error.render.viewNotReady" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wait for the view to finish loading and try again."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ビューの読み込みが完了してから、もう一度お試しください。"
+          }
+        }
+      }
+    },
+    "error.renderer.badMetadata" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The rendering metadata is invalid."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "描画用のメタデータが無効です。"
+          }
+        }
+      }
+    },
+    "error.renderer.failedToMakeArrayUniformBuffer" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The shader uniform array buffer could not be created."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "シェーダーのユニフォーム配列バッファを作成できませんでした。"
+          }
+        }
+      }
+    },
+    "error.renderer.failedToMakeCommandBuffer" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The Metal command buffer could not be created."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Metalのコマンドバッファを作成できませんでした。"
+          }
+        }
+      }
+    },
+    "error.renderer.failedToMakeCommandEncoder" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The Metal command encoder could not be created."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Metalのコマンドエンコーダを作成できませんでした。"
+          }
+        }
+      }
+    },
+    "error.renderer.failedToMakeCommandQueue" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The Metal command queue could not be created."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Metalのコマンドキューを作成できませんでした。"
+          }
+        }
+      }
+    },
+    "error.renderer.failedToMakeComputeCommandEncoder" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The Metal compute command encoder could not be created."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Metalのコンピュートコマンドエンコーダを作成できませんでした。"
+          }
+        }
+      }
+    },
+    "error.renderer.failedToMakeSampler" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The texture sampler could not be created."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "テクスチャサンプラを作成できませんでした。"
+          }
+        }
+      }
+    },
+    "error.renderer.failedToMakeUniformBuffer" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The shader uniform buffer could not be created."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "シェーダーのユニフォームバッファを作成できませんでした。"
+          }
+        }
+      }
+    },
+    "error.renderer.failedToMakeVertexQuadBuffer" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The quad vertex buffer could not be created."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "四角形の頂点バッファを作成できませんでした。"
+          }
+        }
+      }
+    },
+    "error.renderer.failedToMakeVertexUniformBuffer" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The vertex shader uniform buffer could not be created."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "頂点シェーダーのユニフォームバッファを作成できませんでした。"
+          }
+        }
+      }
+    },
+    "error.renderer.graphic3dIsCurrentlyOnlySupportedOnMacOS" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Use macOS for this 3D operation."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "この3D処理にはmacOSを使用してください。"
+          }
+        }
+      }
+    },
+    "error.renderer.metalLibraryNotFound" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The Metal shader library could not be found."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Metalシェーダーライブラリが見つかりませんでした。"
+          }
+        }
+      }
+    },
+    "error.renderer.noTargetTextureFound" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The destination texture is missing."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "出力先のテクスチャがありません。"
+          }
+        }
+      }
+    },
+    "error.renderer.shaderFunctionNotFound" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The Metal shader function “%@” could not be found."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Metalのシェーダー関数「%@」が見つかりませんでした。"
+          }
+        }
+      }
+    },
+    "error.resize.resolutionToLow" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choose a higher output resolution."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "出力解像度を上げてください。"
+          }
+        }
+      }
+    },
+    "error.saliency.noResults" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The saliency map could not be generated."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "顕著性マップを生成できませんでした。"
+          }
+        }
+      }
+    },
+    "error.screen.indexOutOfBounds" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Select an available display."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "利用できるディスプレイを選択してください。"
+          }
+        }
+      }
+    },
+    "error.screen.inputCanNotBeAdded" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The screen capture input could not be added."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "画面収録の入力を追加できませんでした。"
+          }
+        }
+      }
+    },
+    "error.screen.inputCanNotBeCreated" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The screen capture input could not be created."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "画面収録の入力を作成できませんでした。"
+          }
+        }
+      }
+    },
+    "error.screen.outputCanNotBeAdded" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The screen capture output could not be added."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "画面収録の出力を追加できませんでした。"
+          }
+        }
+      }
+    },
+    "error.screen.sessionPresetCanNotBeSet" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choose a supported screen capture preset."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "対応している画面収録プリセットを選択してください。"
+          }
+        }
+      }
+    },
+    "error.sequence.duplicateIndex" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The camera returned photo index %lld more than once. Try capturing again."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "カメラが同じ写真番号（%lld）を複数回返しました。もう一度撮影してください。"
+          }
+        }
+      }
+    },
+    "error.sequence.incompleteCapture" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The camera returned %lld of %lld requested photos. Try capturing again."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%2$lld枚のうち%1$lld枚しか取得できませんでした。もう一度撮影してください。"
+          }
+        }
+      }
+    },
+    "error.sequence.invalidIndex" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The camera returned an invalid photo index (%lld). Try capturing again."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "カメラが無効な写真番号（%lld）を返しました。もう一度撮影してください。"
+          }
+        }
+      }
+    },
+    "error.shapePath.excessiveComplexity" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Simplify the shape path before rendering it."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "図形のパスを簡略化してから描画してください。"
+          }
+        }
+      }
+    },
+    "error.shapePath.invalidCornerRadius" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Shape corner radius must be finite and nonnegative."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "図形の角の半径には0以上の有限の値を指定してください。"
+          }
+        }
+      }
+    },
+    "error.shapePath.invalidPath" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Shape path coordinates must be finite."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "図形のパスの座標には有限の値を指定してください。"
+          }
+        }
+      }
+    },
+    "error.shapePath.invalidResolution" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Shape resolution must be finite and greater than zero."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "図形の解像度には0より大きい有限の値を指定してください。"
+          }
+        }
+      }
+    },
+    "error.shapePath.invalidStrokeStyle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Use finite, nonnegative values for stroke width, miter limit and dash lengths. The dash pattern must have a positive total length and a finite phase."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "線の太さ、マイター制限、破線の長さには0以上の有限の値を指定してください。破線パターンの全長は正の値、位相は有限の値にしてください。"
+          }
+        }
+      }
+    },
+    "error.sprites.maximumSpriteCountExceeded" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reduce the sprite count to %lld or fewer."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "スプライトの数を%lld以下にしてください。"
+          }
+        }
+      }
+    },
+    "error.sprites.mixedSpriteGraphicResolutions" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Use the same resolution for all sprite images."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "すべてのスプライト画像の解像度をそろえてください。"
+          }
+        }
+      }
+    },
+    "error.stack.noGraphicsProvided" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Provide at least one image to create a stack."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "スタックを作成するには、画像を1枚以上指定してください。"
+          }
+        }
+      }
+    },
+    "error.stack3D.noGraphicsProvided" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Provide at least one 3D graphic to stack."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "重ねる3Dグラフィックを1つ以上指定してください。"
+          }
+        }
+      }
+    },
+    "error.stereoscopic.failedToCreateStereoImage" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The stereo image could not be created."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ステレオ画像を作成できませんでした。"
+          }
+        }
+      }
+    },
+    "error.stereoscopic.failedToFinializeStereoImage" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The stereo image could not be finalized."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ステレオ画像の書き出しを完了できませんでした。"
+          }
+        }
+      }
+    },
+    "error.stereoscopic.imageGroupsNotFound" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The file contains no image groups."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ファイルに画像グループがありません。"
+          }
+        }
+      }
+    },
+    "error.stereoscopic.imageIsNotStereoscopic" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choose a stereoscopic image."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "立体視用の画像を選択してください。"
+          }
+        }
+      }
+    },
+    "error.stereoscopic.imageNotFound" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "An image in the stereo pair could not be loaded."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ステレオペアの画像を読み込めませんでした。"
+          }
+        }
+      }
+    },
+    "error.stereoscopic.imageSourceCreateFailed" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The stereo image source could not be opened."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ステレオ画像の読み込み元を開けませんでした。"
+          }
+        }
+      }
+    },
+    "error.stereoscopic.imageSourcePropertiesNotFound" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The stereo image metadata is missing."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ステレオ画像のメタデータがありません。"
+          }
+        }
+      }
+    },
+    "error.stereoscopic.imageStereoPairNotFound" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The left and right images could not be found."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "左右の画像が見つかりませんでした。"
+          }
+        }
+      }
+    },
+    "error.stereoscopic.imageStereoPropertiesNotFound" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The stereo pair metadata is missing."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ステレオペアのメタデータがありません。"
+          }
+        }
+      }
+    },
+    "error.stereoscopic.invalidCalibration" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Use a positive baseline, a horizontal field of view between 0 and 180 degrees, and a disparity adjustment between -1 and 1."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "基線長には正の値、水平視野角には0度より大きく180度未満の値、視差調整には−1から1までの値を指定してください。"
+          }
+        }
+      }
+    },
+    "error.stereoscopic.stereoscopicResolutionMismatch" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Use the same resolution for the left and right images."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "左右の画像の解像度をそろえてください。"
+          }
+        }
+      }
+    },
+    "error.subPixel.pixelLocationOutOfBounds" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choose a pixel position within the image."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "画像内のピクセル位置を指定してください。"
+          }
+        }
+      }
+    },
+    "error.subVoxel.voxelLocationOutOfBounds" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choose a voxel position within the volume."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ボリューム内のボクセル位置を指定してください。"
+          }
+        }
+      }
+    },
+    "error.texture.unsupportedType" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choose a supported 2D texture type."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "対応している2Dテクスチャの種類を選択してください。"
+          }
+        }
+      }
+    },
+    "error.texture3D.unsupportedType" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choose a supported 3D texture type."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "対応している3Dテクスチャの種類を選択してください。"
+          }
+        }
+      }
+    },
+    "error.tile.badCount" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Use at least one tile along each axis."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "各軸のタイル数を1以上にしてください。"
+          }
+        }
+      }
+    },
+    "error.tile.badResolution" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Each image dimension must exceed the tile count along that axis."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "画像の各辺のピクセル数を、その方向のタイル数より大きくしてください。"
+          }
+        }
+      }
+    },
+    "error.videoController.copyPixelBufferFailed" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The video frame could not be copied."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ビデオフレームをコピーできませんでした。"
+          }
+        }
+      }
+    },
+    "error.videoController.hasNoNewPixelBuffer" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No new video frame is available."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "新しいビデオフレームがありません。"
+          }
+        }
+      }
+    },
+    "error.videoPlayer.assetNotFound" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The video asset could not be found."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ビデオ素材が見つかりませんでした。"
+          }
+        }
+      }
+    },
+    "error.videoPlayer.resolutionNotFound" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The video resolution could not be determined."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ビデオの解像度を取得できませんでした。"
+          }
+        }
+      }
+    },
+    "error.videoPlayer.videoNotFound" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The video “%@” could not be found."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ビデオ「%@」が見つかりませんでした。"
+          }
+        }
+      }
+    },
+    "error.view.viewRenderFailed" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The view could not be rendered."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ビューを描画できませんでした。"
+          }
+        }
+      }
+    },
+    "error.voxel.badChannelCount" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The voxel channel count does not match the volume."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ボクセルのチャンネル数がボリュームと一致しません。"
+          }
+        }
+      }
+    },
+    "error.voxel.noChannelsFound" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The volume has no voxel channels."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ボクセルのチャンネルがありません。"
+          }
+        }
+      }
+    },
+    "error.voxels.noVoxels" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Provide at least one voxel."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ボクセルを1つ以上指定してください。"
+          }
+        }
+      }
+    },
+    "error.voxels.unsupportedOS" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This system cannot create a volume from voxels."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このシステムではボクセルからボリュームを作成できません。"
+          }
+        }
+      }
+    },
     "graphic.content.shape.arc" : {
       "localizations" : {
         "en" : {
@@ -1891,33 +6532,6 @@
         }
       }
     },
-    "option.bits.bit8" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "8 Bit"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "8ビット"
-          }
-        }
-      }
-    },
-    "option.bits.bit8.kana" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "はちビット"
-          }
-        }
-      }
-    },
     "option.bits.bit16" : {
       "localizations" : {
         "en" : {
@@ -1968,6 +6582,33 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "さんじゅうにビット"
+          }
+        }
+      }
+    },
+    "option.bits.bit8" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "8 Bit"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "8ビット"
+          }
+        }
+      }
+    },
+    "option.bits.bit8.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "はちビット"
           }
         }
       }
@@ -8722,6 +13363,635 @@
         }
       }
     },
+    "tag.360" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "360"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "360度"
+          }
+        }
+      }
+    },
+    "tag.attention" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Attention"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "視覚的注意"
+          }
+        }
+      }
+    },
+    "tag.average" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Average"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "平均"
+          }
+        }
+      }
+    },
+    "tag.backgroundRemoval" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Background Removal"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "背景除去"
+          }
+        }
+      }
+    },
+    "tag.brightness" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Brightness"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "明るさ"
+          }
+        }
+      }
+    },
+    "tag.channels" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Channels"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "チャンネル"
+          }
+        }
+      }
+    },
+    "tag.cloud" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cloud"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "雲"
+          }
+        }
+      }
+    },
+    "tag.colorDepth" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Color Depth"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "色深度"
+          }
+        }
+      }
+    },
+    "tag.contrast" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Contrast"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "コントラスト"
+          }
+        }
+      }
+    },
+    "tag.cross" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cross"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "十字型"
+          }
+        }
+      }
+    },
+    "tag.cubeMap" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cube Map"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "キューブマップ"
+          }
+        }
+      }
+    },
+    "tag.darkness" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Darkness"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "暗さ"
+          }
+        }
+      }
+    },
+    "tag.equirectangular" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Equirectangular"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "正距円筒図法"
+          }
+        }
+      }
+    },
+    "tag.gamma" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gamma"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ガンマ"
+          }
+        }
+      }
+    },
+    "tag.greenScreen" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Green Screen"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "グリーンスクリーン"
+          }
+        }
+      }
+    },
+    "tag.heatMap" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Heat Map"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ヒートマップ"
+          }
+        }
+      }
+    },
+    "tag.hsv" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HSV"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HSV"
+          }
+        }
+      }
+    },
+    "tag.hue" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hue"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "色相"
+          }
+        }
+      }
+    },
+    "tag.invert" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Invert"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "反転"
+          }
+        }
+      }
+    },
+    "tag.lensBlur" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lens Blur"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "レンズぼかし"
+          }
+        }
+      }
+    },
+    "tag.luminance" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Luminance"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "輝度"
+          }
+        }
+      }
+    },
+    "tag.normalMap" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Normal Map"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "法線マップ"
+          }
+        }
+      }
+    },
+    "tag.objectness" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Objectness"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "物体検出"
+          }
+        }
+      }
+    },
+    "tag.offset" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Offset"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "オフセット"
+          }
+        }
+      }
+    },
+    "tag.opacity" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Opacity"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "不透明度"
+          }
+        }
+      }
+    },
+    "tag.panorama" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Panorama"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "パノラマ"
+          }
+        }
+      }
+    },
+    "tag.position" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Position"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "位置"
+          }
+        }
+      }
+    },
+    "tag.random" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Random"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ランダム"
+          }
+        }
+      }
+    },
+    "tag.rgb" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "RGB"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "RGB"
+          }
+        }
+      }
+    },
+    "tag.rotation" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rotation"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "回転"
+          }
+        }
+      }
+    },
+    "tag.saturation" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Saturation"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "彩度"
+          }
+        }
+      }
+    },
+    "tag.scale" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scale"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "拡大率"
+          }
+        }
+      }
+    },
+    "tag.size" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Size"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "サイズ"
+          }
+        }
+      }
+    },
+    "tag.skybox" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skybox"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "スカイボックス"
+          }
+        }
+      }
+    },
+    "tag.swizzle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Swizzle"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "チャンネル入れ替え"
+          }
+        }
+      }
+    },
+    "tag.tint" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tint"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "色合い"
+          }
+        }
+      }
+    },
+    "tag.translation" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Translation"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "平行移動"
+          }
+        }
+      }
+    },
     "variant.angle" : {
       "localizations" : {
         "en" : {
@@ -9640,60 +14910,6 @@
         }
       }
     },
-    "variant.length45" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Length 45°"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "45°の円弧"
-          }
-        }
-      }
-    },
-    "variant.length45.kana" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "よんじゅうごどのえんこ"
-          }
-        }
-      }
-    },
-    "variant.length90" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Length 90°"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "90°の円弧"
-          }
-        }
-      }
-    },
-    "variant.length90.kana" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "きゅうじゅうどのえんこ"
-          }
-        }
-      }
-    },
     "variant.length120" : {
       "localizations" : {
         "en" : {
@@ -9744,6 +14960,60 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "ひゃくはちじゅうどのえんこ"
+          }
+        }
+      }
+    },
+    "variant.length45" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Length 45°"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "45°の円弧"
+          }
+        }
+      }
+    },
+    "variant.length45.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "よんじゅうごどのえんこ"
+          }
+        }
+      }
+    },
+    "variant.length90" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Length 90°"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "90°の円弧"
+          }
+        }
+      }
+    },
+    "variant.length90.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "きゅうじゅうどのえんこ"
           }
         }
       }

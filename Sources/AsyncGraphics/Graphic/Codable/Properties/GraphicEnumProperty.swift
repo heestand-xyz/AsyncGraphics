@@ -33,7 +33,7 @@ extension GraphicEnumProperty {
         AnyGraphicEnumProperty(
             key: key,
             name: name,
-            docs: wrappedValue.docs,
+            documentation: wrappedValue.documentation,
             value: wrappedValue.value,
             defaultValue: wrappedValue.defaultValue,
             allCases: allCases

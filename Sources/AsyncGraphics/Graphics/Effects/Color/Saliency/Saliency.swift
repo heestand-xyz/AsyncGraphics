@@ -1,3 +1,4 @@
+import Foundation
 import Vision
 import TextureMap
 import CoreGraphicsExtensions
@@ -10,12 +11,12 @@ extension Graphic {
         case objectness
     }
     
-    enum SaliencyError: LocalizedError {
+    enum SaliencyError: AGLocalizedError {
         case noResults
-        var errorDescription: String? {
+
+        func errorResource(in locale: Locale) -> LocalizedStringResource {
             switch self {
-            case .noResults:
-                return "AsyncGraphics - Saliency - No Results"
+            case .noResults: return .ag("error.saliency.noResults", locale: locale)
             }
         }
     }

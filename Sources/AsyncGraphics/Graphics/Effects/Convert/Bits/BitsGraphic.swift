@@ -1,3 +1,4 @@
+import Foundation
 import SwiftUI
 import CoreGraphics
 
@@ -6,12 +7,12 @@ extension CodableGraphic.Effect.Convert {
     @GraphicMacro
     public final class Bits: ConvertEffectGraphicProtocol {
         
-        public var docs: String {
-            "Change the color depth of a graphic."
+        public var docsResource: LocalizedStringResource? {
+            .ag("docs.graphic.effect.convert.bits")
         }
         
-        public var tags: [String] {
-            ["Color Depth"]
+        public var tagResources: [LocalizedStringResource] {
+            [.ag("tag.colorDepth")]
         }
         
         public var bits: GraphicEnumMetadata<Graphic.Bits> = .init(value: .bit8)

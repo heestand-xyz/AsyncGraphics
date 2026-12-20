@@ -7,16 +7,17 @@
 
 #if os(iOS) || os(macOS)
 
+import Foundation
 import AVKit
 
 extension Graphic {
     
-    enum PhotoCaptureError: LocalizedError {
+    enum PhotoCaptureError: AGLocalizedError {
         case cameraNotFound
-        var errorDescription: String? {
+
+        func errorResource(in locale: Locale) -> LocalizedStringResource {
             switch self {
-            case .cameraNotFound:
-                "Camera not found."
+            case .cameraNotFound: return .ag("error.photoCapture.cameraNotFound", locale: locale)
             }
         }
     }

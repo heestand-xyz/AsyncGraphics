@@ -1,3 +1,4 @@
+import Foundation
 import SwiftUI
 import Spatial
 import CoreGraphics
@@ -7,12 +8,12 @@ extension CodableGraphic3D.Effect.Modifier {
     @GraphicMacro
     public final class Cross: ModifierEffectGraphic3DProtocol {
         
-        public var docs: String {
-            "Average two graphics together."
+        public var docsResource: LocalizedStringResource? {
+            .ag("docs.graphic.effect.modifier.cross")
         }
         
-        public var tags: [String] {
-            ["Average"]
+        public var tagResources: [LocalizedStringResource] {
+            [.ag("tag.average")]
         }
         
         public var fraction: GraphicMetadata<CGFloat> = .init(value: .fixed(0.5))

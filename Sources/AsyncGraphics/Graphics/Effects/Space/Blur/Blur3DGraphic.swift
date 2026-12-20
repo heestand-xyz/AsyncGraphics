@@ -1,3 +1,4 @@
+import Foundation
 import Spatial
 import CoreGraphics
 
@@ -6,12 +7,12 @@ extension CodableGraphic3D.Effect.Space {
     @GraphicMacro
     public final class Blur: SpaceEffectGraphic3DProtocol {
         
-        public var docs: String {
-            "Blur a graphic."
+        public var docsResource: LocalizedStringResource? {
+            .ag("docs.graphic3D.effect.space.blur")
         }
         
-        public var tags: [String] {
-            Graphic3D.Blur3DType.allCases.map(\.name)
+        public var tagResources: [LocalizedStringResource] {
+            Graphic3D.Blur3DType.allCases.map(\.nameResource)
         }
         
         public var style: GraphicEnumMetadata<Graphic3D.Blur3DType> = .init(value: .box)
@@ -36,7 +37,7 @@ extension CodableGraphic3D.Effect.Space {
         
         public var extendMode: GraphicEnumMetadata<Graphic.ExtendMode> = .init(
             value: .stretch,
-            docs: "Voxels outside the main bounds will use the extend mode when sampled. This will mainly affect voxels on the edges."
+            documentation: .localized("docs.graphic3D.effect.space.blur.property.extendMode")
         )
         
         public func render(

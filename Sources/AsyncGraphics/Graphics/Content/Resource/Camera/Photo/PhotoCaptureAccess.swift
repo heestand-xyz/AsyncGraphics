@@ -10,8 +10,14 @@ import Foundation
 /// A photo transaction keeps this lease through native completion and cleanup.
 /// Live-camera handoff remains the caller's responsibility.
 actor PhotoCaptureAccess {
-    enum AccessError: Error, Sendable {
+    enum AccessError: AGLocalizedError, Sendable {
         case alreadyCapturing
+
+        func errorResource(in locale: Locale) -> LocalizedStringResource {
+            switch self {
+            case .alreadyCapturing: return .ag("error.photoCamera.alreadyCapturing", locale: locale)
+            }
+        }
     }
 
     static let shared: PhotoCaptureAccess = PhotoCaptureAccess()
