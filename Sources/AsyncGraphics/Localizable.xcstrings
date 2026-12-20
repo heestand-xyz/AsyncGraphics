@@ -8,6 +8,23 @@
             "state" : "translated",
             "value" : "Arc"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "円弧"
+          }
+        }
+      }
+    },
+    "graphic.content.shape.arc.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "えんこ"
+          }
         }
       }
     },
@@ -44,6 +61,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Circle"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "円"
+          }
+        }
+      }
+    },
+    "graphic.content.shape.circle.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "えん"
           }
         }
       }
@@ -109,6 +143,23 @@
             "state" : "translated",
             "value" : "Line"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "直線"
+          }
+        }
+      }
+    },
+    "graphic.content.shape.line.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ちょくせん"
+          }
         }
       }
     },
@@ -119,6 +170,23 @@
             "state" : "translated",
             "value" : "Polygon"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "多角形"
+          }
+        }
+      }
+    },
+    "graphic.content.shape.polygon.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "たかくけい"
+          }
         }
       }
     },
@@ -128,6 +196,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Rectangle"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "長方形"
+          }
+        }
+      }
+    },
+    "graphic.content.shape.rectangle.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ちょうほうけい"
           }
         }
       }
@@ -165,6 +250,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Star"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "星形"
+          }
+        }
+      }
+    },
+    "graphic.content.shape.star.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ほしがた"
           }
         }
       }
@@ -256,6 +358,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Gradient"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "グラデーション"
+          }
+        }
+      }
+    },
+    "graphic.content.solid.gradient.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "グラデーション"
           }
         }
       }
@@ -482,6 +601,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Gradient Lookup"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "グラデーションマップ"
+          }
+        }
+      }
+    },
+    "graphic.effect.color.gradientLookup.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "グラデーションマップ"
           }
         }
       }
@@ -1438,6 +1574,23 @@
             "state" : "translated",
             "value" : "Bottom"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "下"
+          }
+        }
+      }
+    },
+    "option.alignment.bottom.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "した"
+          }
         }
       }
     },
@@ -1447,6 +1600,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Bottom Leading"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "左下"
+          }
+        }
+      }
+    },
+    "option.alignment.bottomLeading.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ひだりした"
           }
         }
       }
@@ -1458,6 +1628,23 @@
             "state" : "translated",
             "value" : "Bottom Trailing"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "右下"
+          }
+        }
+      }
+    },
+    "option.alignment.bottomTrailing.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "みぎした"
+          }
         }
       }
     },
@@ -1467,6 +1654,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Center"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "中央"
+          }
+        }
+      }
+    },
+    "option.alignment.center.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ちゅうおう"
           }
         }
       }
@@ -1478,6 +1682,23 @@
             "state" : "translated",
             "value" : "Leading"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "左"
+          }
+        }
+      }
+    },
+    "option.alignment.leading.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ひだり"
+          }
         }
       }
     },
@@ -1487,6 +1708,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Top"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "上"
+          }
+        }
+      }
+    },
+    "option.alignment.top.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "うえ"
           }
         }
       }
@@ -1498,6 +1736,23 @@
             "state" : "translated",
             "value" : "Top Leading"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "左上"
+          }
+        }
+      }
+    },
+    "option.alignment.topLeading.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ひだりうえ"
+          }
         }
       }
     },
@@ -1507,6 +1762,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Top Trailing"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "右上"
+          }
+        }
+      }
+    },
+    "option.alignment.topTrailing.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "みぎうえ"
           }
         }
       }
@@ -1518,6 +1790,23 @@
             "state" : "translated",
             "value" : "Trailing"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "右"
+          }
+        }
+      }
+    },
+    "option.alignment.trailing.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "みぎ"
+          }
         }
       }
     },
@@ -1527,6 +1816,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "X"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "X"
+          }
+        }
+      }
+    },
+    "option.axis.x.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "エックス"
           }
         }
       }
@@ -1538,6 +1844,23 @@
             "state" : "translated",
             "value" : "Y"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Y"
+          }
+        }
+      }
+    },
+    "option.axis.y.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ワイ"
+          }
         }
       }
     },
@@ -1547,6 +1870,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Z"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Z"
+          }
+        }
+      }
+    },
+    "option.axis.z.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ゼット"
           }
         }
       }
@@ -1558,6 +1898,23 @@
             "state" : "translated",
             "value" : "8 Bit"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "8ビット"
+          }
+        }
+      }
+    },
+    "option.bits.bit8.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "はちビット"
+          }
         }
       }
     },
@@ -1567,6 +1924,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "16 Bit"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "16ビット"
+          }
+        }
+      }
+    },
+    "option.bits.bit16.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "じゅうろくビット"
           }
         }
       }
@@ -1578,6 +1952,23 @@
             "state" : "translated",
             "value" : "32 Bit"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "32ビット"
+          }
+        }
+      }
+    },
+    "option.bits.bit32.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "さんじゅうにビット"
+          }
         }
       }
     },
@@ -1587,6 +1978,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Add"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "加算"
+          }
+        }
+      }
+    },
+    "option.blendMode.add.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "かさん"
           }
         }
       }
@@ -1598,6 +2006,23 @@
             "state" : "translated",
             "value" : "Add with Alpha"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アルファ込みで加算"
+          }
+        }
+      }
+    },
+    "option.blendMode.addWithAlpha.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アルファこみでかさん"
+          }
         }
       }
     },
@@ -1607,6 +2032,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Average"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "平均"
+          }
+        }
+      }
+    },
+    "option.blendMode.average.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "へいきん"
           }
         }
       }
@@ -1618,6 +2060,23 @@
             "state" : "translated",
             "value" : "Cosine"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "コサイン"
+          }
+        }
+      }
+    },
+    "option.blendMode.cosine.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "コサイン"
+          }
         }
       }
     },
@@ -1627,6 +2086,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Darken"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "比較（暗）"
+          }
+        }
+      }
+    },
+    "option.blendMode.darken.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ひかく・あん"
           }
         }
       }
@@ -1638,6 +2114,23 @@
             "state" : "translated",
             "value" : "Darken without Alpha"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アルファなしで比較（暗）"
+          }
+        }
+      }
+    },
+    "option.blendMode.darkenWithoutAlpha.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アルファなしでひかく・あん"
+          }
         }
       }
     },
@@ -1647,6 +2140,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Difference"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "差の絶対値"
+          }
+        }
+      }
+    },
+    "option.blendMode.difference.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "さのぜったいち"
           }
         }
       }
@@ -1658,6 +2168,23 @@
             "state" : "translated",
             "value" : "Difference with Alpha"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アルファ込みの差の絶対値"
+          }
+        }
+      }
+    },
+    "option.blendMode.differenceWithAlpha.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アルファこみのさのぜったいち"
+          }
         }
       }
     },
@@ -1667,6 +2194,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Divide"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "除算"
+          }
+        }
+      }
+    },
+    "option.blendMode.divide.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "じょざん"
           }
         }
       }
@@ -1678,6 +2222,23 @@
             "state" : "translated",
             "value" : "Exclusive Or"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "排他的論理和"
+          }
+        }
+      }
+    },
+    "option.blendMode.exclusiveOr.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "はいたてきろんりわ"
+          }
         }
       }
     },
@@ -1687,6 +2248,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Gamma"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ガンマ"
+          }
+        }
+      }
+    },
+    "option.blendMode.gamma.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ガンマ"
           }
         }
       }
@@ -1698,6 +2276,23 @@
             "state" : "translated",
             "value" : "Inside"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "内側"
+          }
+        }
+      }
+    },
+    "option.blendMode.inside.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "うちがわ"
+          }
         }
       }
     },
@@ -1707,6 +2302,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Lighten"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "比較（明）"
+          }
+        }
+      }
+    },
+    "option.blendMode.lighten.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ひかく・めい"
           }
         }
       }
@@ -1718,6 +2330,23 @@
             "state" : "translated",
             "value" : "Maximum"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "最大値"
+          }
+        }
+      }
+    },
+    "option.blendMode.maximum.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "さいだいち"
+          }
         }
       }
     },
@@ -1727,6 +2356,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Minimum"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "最小値"
+          }
+        }
+      }
+    },
+    "option.blendMode.minimum.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "さいしょうち"
           }
         }
       }
@@ -1738,6 +2384,23 @@
             "state" : "translated",
             "value" : "Multiply"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "乗算"
+          }
+        }
+      }
+    },
+    "option.blendMode.multiply.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "じょうざん"
+          }
         }
       }
     },
@@ -1747,6 +2410,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Multiply without Alpha"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アルファなしで乗算"
+          }
+        }
+      }
+    },
+    "option.blendMode.multiplyWithoutAlpha.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アルファなしでじょうざん"
           }
         }
       }
@@ -1758,6 +2438,23 @@
             "state" : "translated",
             "value" : "Outside"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "外側"
+          }
+        }
+      }
+    },
+    "option.blendMode.outside.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "そとがわ"
+          }
         }
       }
     },
@@ -1767,6 +2464,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Over"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "前面に合成"
+          }
+        }
+      }
+    },
+    "option.blendMode.over.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ぜんめんにごうせい"
           }
         }
       }
@@ -1778,6 +2492,23 @@
             "state" : "translated",
             "value" : "Over with Alpha"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アルファ込みで前面に合成"
+          }
+        }
+      }
+    },
+    "option.blendMode.overWithAlpha.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アルファこみでぜんめんにごうせい"
+          }
         }
       }
     },
@@ -1787,6 +2518,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Power"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "べき乗"
+          }
+        }
+      }
+    },
+    "option.blendMode.power.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "べきじょう"
           }
         }
       }
@@ -1798,6 +2546,23 @@
             "state" : "translated",
             "value" : "Screen"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "スクリーン"
+          }
+        }
+      }
+    },
+    "option.blendMode.screen.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "スクリーン"
+          }
         }
       }
     },
@@ -1807,6 +2572,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Subtract"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "減算"
+          }
+        }
+      }
+    },
+    "option.blendMode.subtract.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "げんざん"
           }
         }
       }
@@ -1818,6 +2600,23 @@
             "state" : "translated",
             "value" : "Subtract with Alpha"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アルファ込みで減算"
+          }
+        }
+      }
+    },
+    "option.blendMode.subtractWithAlpha.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アルファこみでげんざん"
+          }
         }
       }
     },
@@ -1827,6 +2626,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Under"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "背面に合成"
+          }
+        }
+      }
+    },
+    "option.blendMode.under.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "はいめんにごうせい"
           }
         }
       }
@@ -1838,6 +2654,23 @@
             "state" : "translated",
             "value" : "Box"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ボックス"
+          }
+        }
+      }
+    },
+    "option.blur3DType.box.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ボックス"
+          }
         }
       }
     },
@@ -1847,6 +2680,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Direction"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "方向"
+          }
+        }
+      }
+    },
+    "option.blur3DType.direction.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ほうこう"
           }
         }
       }
@@ -1858,6 +2708,23 @@
             "state" : "translated",
             "value" : "Layered"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "多層"
+          }
+        }
+      }
+    },
+    "option.blur3DType.layered.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "たそう"
+          }
         }
       }
     },
@@ -1867,6 +2734,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Random"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ランダム"
+          }
+        }
+      }
+    },
+    "option.blur3DType.random.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ランダム"
           }
         }
       }
@@ -1878,6 +2762,23 @@
             "state" : "translated",
             "value" : "Zoom"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ズーム"
+          }
+        }
+      }
+    },
+    "option.blur3DType.zoom.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ズーム"
+          }
         }
       }
     },
@@ -1887,6 +2788,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Angle"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "方向"
+          }
+        }
+      }
+    },
+    "option.blurType.angle.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ほうこう"
           }
         }
       }
@@ -1898,6 +2816,23 @@
             "state" : "translated",
             "value" : "Box"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ボックス"
+          }
+        }
+      }
+    },
+    "option.blurType.box.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ボックス"
+          }
         }
       }
     },
@@ -1907,6 +2842,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Gaussian"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ガウス"
+          }
+        }
+      }
+    },
+    "option.blurType.gaussian.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ガウス"
           }
         }
       }
@@ -1918,6 +2870,23 @@
             "state" : "translated",
             "value" : "Layered"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "多層"
+          }
+        }
+      }
+    },
+    "option.blurType.layered.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "たそう"
+          }
         }
       }
     },
@@ -1927,6 +2896,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Random"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ランダム"
+          }
+        }
+      }
+    },
+    "option.blurType.random.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ランダム"
           }
         }
       }
@@ -1938,6 +2924,23 @@
             "state" : "translated",
             "value" : "Zoom"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ズーム"
+          }
+        }
+      }
+    },
+    "option.blurType.zoom.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ズーム"
+          }
         }
       }
     },
@@ -1947,6 +2950,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Hold"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "端の値を保持"
+          }
+        }
+      }
+    },
+    "option.clampType.hold.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "はしのあたいをほじ"
           }
         }
       }
@@ -1958,6 +2978,23 @@
             "state" : "translated",
             "value" : "Loop"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "繰り返し"
+          }
+        }
+      }
+    },
+    "option.clampType.loop.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "くりかえし"
+          }
         }
       }
     },
@@ -1967,6 +3004,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Mirror"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ミラー"
+          }
+        }
+      }
+    },
+    "option.clampType.mirror.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ミラー"
           }
         }
       }
@@ -1978,6 +3032,23 @@
             "state" : "translated",
             "value" : "Relative"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "相対値"
+          }
+        }
+      }
+    },
+    "option.clampType.relative.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "そうたいち"
+          }
         }
       }
     },
@@ -1987,6 +3058,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Zero"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ゼロ"
+          }
+        }
+      }
+    },
+    "option.clampType.zero.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ゼロ"
           }
         }
       }
@@ -1998,6 +3086,23 @@
             "state" : "translated",
             "value" : "Alpha"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アルファ"
+          }
+        }
+      }
+    },
+    "option.colorChannel.alpha.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アルファ"
+          }
         }
       }
     },
@@ -2007,6 +3112,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Blue"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "青"
+          }
+        }
+      }
+    },
+    "option.colorChannel.blue.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "あお"
           }
         }
       }
@@ -2018,6 +3140,23 @@
             "state" : "translated",
             "value" : "Clear"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "透明"
+          }
+        }
+      }
+    },
+    "option.colorChannel.clear.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "とうめい"
+          }
         }
       }
     },
@@ -2027,6 +3166,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Green"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "緑"
+          }
+        }
+      }
+    },
+    "option.colorChannel.green.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "みどり"
           }
         }
       }
@@ -2038,6 +3194,23 @@
             "state" : "translated",
             "value" : "Luminance"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "輝度"
+          }
+        }
+      }
+    },
+    "option.colorChannel.luminance.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "きど"
+          }
         }
       }
     },
@@ -2047,6 +3220,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Mono"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "モノクロ"
+          }
+        }
+      }
+    },
+    "option.colorChannel.mono.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "モノクロ"
           }
         }
       }
@@ -2058,6 +3248,23 @@
             "state" : "translated",
             "value" : "One"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1"
+          }
+        }
+      }
+    },
+    "option.colorChannel.one.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "いち"
+          }
         }
       }
     },
@@ -2067,6 +3274,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Red"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "赤"
+          }
+        }
+      }
+    },
+    "option.colorChannel.red.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "あか"
           }
         }
       }
@@ -2078,6 +3302,23 @@
             "state" : "translated",
             "value" : "White"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "白"
+          }
+        }
+      }
+    },
+    "option.colorChannel.white.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "しろ"
+          }
         }
       }
     },
@@ -2087,6 +3328,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Zero"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "0"
+          }
+        }
+      }
+    },
+    "option.colorChannel.zero.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ゼロ"
           }
         }
       }
@@ -2098,6 +3356,23 @@
             "state" : "translated",
             "value" : "HSV to RGB"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HSVからRGBへ"
+          }
+        }
+      }
+    },
+    "option.colorConversion.hsvToRGB.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "エイチエスブイからアールジービーへ"
+          }
         }
       }
     },
@@ -2107,6 +3382,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "RGB to HSV"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "RGBからHSVへ"
+          }
+        }
+      }
+    },
+    "option.colorConversion.rgbToHSV.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アールジービーからエイチエスブイへ"
           }
         }
       }
@@ -2118,6 +3410,23 @@
             "state" : "translated",
             "value" : "All"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "すべて"
+          }
+        }
+      }
+    },
+    "option.colorConvertChannel.all.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "すべて"
+          }
         }
       }
     },
@@ -2127,6 +3436,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "First"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "第1チャンネル"
+          }
+        }
+      }
+    },
+    "option.colorConvertChannel.first.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "だいいちチャンネル"
           }
         }
       }
@@ -2138,6 +3464,23 @@
             "state" : "translated",
             "value" : "Second"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "第2チャンネル"
+          }
+        }
+      }
+    },
+    "option.colorConvertChannel.second.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "だいにチャンネル"
+          }
         }
       }
     },
@@ -2147,6 +3490,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Third"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "第3チャンネル"
+          }
+        }
+      }
+    },
+    "option.colorConvertChannel.third.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "だいさんチャンネル"
           }
         }
       }
@@ -2158,6 +3518,23 @@
             "state" : "translated",
             "value" : "Loop"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "繰り返し"
+          }
+        }
+      }
+    },
+    "option.extendMode.loop.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "くりかえし"
+          }
         }
       }
     },
@@ -2167,6 +3544,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Mirror"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ミラー"
+          }
+        }
+      }
+    },
+    "option.extendMode.mirror.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ミラー"
           }
         }
       }
@@ -2178,6 +3572,23 @@
             "state" : "translated",
             "value" : "Stretch"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "引き伸ばし"
+          }
+        }
+      }
+    },
+    "option.extendMode.stretch.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ひきのばし"
+          }
         }
       }
     },
@@ -2187,6 +3598,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Zero"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ゼロ"
+          }
+        }
+      }
+    },
+    "option.extendMode.zero.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ゼロ"
           }
         }
       }
@@ -2198,6 +3626,23 @@
             "state" : "translated",
             "value" : "Radial"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "放射状"
+          }
+        }
+      }
+    },
+    "option.gradient3DDirection.radial.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ほうしゃじょう"
+          }
         }
       }
     },
@@ -2207,6 +3652,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "X"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "X"
+          }
+        }
+      }
+    },
+    "option.gradient3DDirection.x.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "エックス"
           }
         }
       }
@@ -2218,6 +3680,23 @@
             "state" : "translated",
             "value" : "Y"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Y"
+          }
+        }
+      }
+    },
+    "option.gradient3DDirection.y.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ワイ"
+          }
         }
       }
     },
@@ -2227,6 +3706,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Z"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Z"
+          }
+        }
+      }
+    },
+    "option.gradient3DDirection.z.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ゼット"
           }
         }
       }
@@ -2238,6 +3734,23 @@
             "state" : "translated",
             "value" : "Angle"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "円すい状"
+          }
+        }
+      }
+    },
+    "option.gradientDirection.angle.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "えんすいじょう"
+          }
         }
       }
     },
@@ -2247,6 +3760,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Horizontal"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "水平"
+          }
+        }
+      }
+    },
+    "option.gradientDirection.horizontal.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "すいへい"
           }
         }
       }
@@ -2258,6 +3788,23 @@
             "state" : "translated",
             "value" : "Radial"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "放射状"
+          }
+        }
+      }
+    },
+    "option.gradientDirection.radial.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ほうしゃじょう"
+          }
         }
       }
     },
@@ -2267,6 +3814,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Vertical"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "垂直"
+          }
+        }
+      }
+    },
+    "option.gradientDirection.vertical.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "すいちょく"
           }
         }
       }
@@ -2278,6 +3842,23 @@
             "state" : "translated",
             "value" : "Hold"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "端の値を保持"
+          }
+        }
+      }
+    },
+    "option.gradientExtend.hold.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "はしのあたいをほじ"
+          }
         }
       }
     },
@@ -2287,6 +3868,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Loop"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "繰り返し"
+          }
+        }
+      }
+    },
+    "option.gradientExtend.loop.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "くりかえし"
           }
         }
       }
@@ -2298,6 +3896,23 @@
             "state" : "translated",
             "value" : "Mirror"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ミラー"
+          }
+        }
+      }
+    },
+    "option.gradientExtend.mirror.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ミラー"
+          }
         }
       }
     },
@@ -2307,6 +3922,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Zero"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ゼロ"
+          }
+        }
+      }
+    },
+    "option.gradientExtend.zero.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ゼロ"
           }
         }
       }
@@ -2318,6 +3950,23 @@
             "state" : "translated",
             "value" : "Diamond"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ひし形"
+          }
+        }
+      }
+    },
+    "option.lineCap.diamond.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ひしがた"
+          }
         }
       }
     },
@@ -2327,6 +3976,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Round"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "丸型"
+          }
+        }
+      }
+    },
+    "option.lineCap.round.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "まるがた"
           }
         }
       }
@@ -2338,6 +4004,23 @@
             "state" : "translated",
             "value" : "Square"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "角型"
+          }
+        }
+      }
+    },
+    "option.lineCap.square.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "かくがた"
+          }
         }
       }
     },
@@ -2347,6 +4030,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "X"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "X"
+          }
+        }
+      }
+    },
+    "option.lookup3DAxis.x.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "エックス"
           }
         }
       }
@@ -2358,6 +4058,23 @@
             "state" : "translated",
             "value" : "Y"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Y"
+          }
+        }
+      }
+    },
+    "option.lookup3DAxis.y.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ワイ"
+          }
         }
       }
     },
@@ -2367,6 +4084,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Z"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Z"
+          }
+        }
+      }
+    },
+    "option.lookup3DAxis.z.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ゼット"
           }
         }
       }
@@ -2378,6 +4112,23 @@
             "state" : "translated",
             "value" : "Horizontal"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "水平"
+          }
+        }
+      }
+    },
+    "option.lookupAxis.horizontal.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "すいへい"
+          }
         }
       }
     },
@@ -2387,6 +4138,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Vertical"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "垂直"
+          }
+        }
+      }
+    },
+    "option.lookupAxis.vertical.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "すいちょく"
           }
         }
       }
@@ -2398,6 +4166,23 @@
             "state" : "translated",
             "value" : "Box"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ボックス"
+          }
+        }
+      }
+    },
+    "option.lumaBlur3DType.box.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ボックス"
+          }
         }
       }
     },
@@ -2407,6 +4192,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Random"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ランダム"
+          }
+        }
+      }
+    },
+    "option.lumaBlur3DType.random.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ランダム"
           }
         }
       }
@@ -2418,6 +4220,23 @@
             "state" : "translated",
             "value" : "Zoom"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ズーム"
+          }
+        }
+      }
+    },
+    "option.lumaBlur3DType.zoom.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ズーム"
+          }
         }
       }
     },
@@ -2427,6 +4246,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Angle"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "方向"
+          }
+        }
+      }
+    },
+    "option.lumaBlurType.angle.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ほうこう"
           }
         }
       }
@@ -2438,6 +4274,23 @@
             "state" : "translated",
             "value" : "Box"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ボックス"
+          }
+        }
+      }
+    },
+    "option.lumaBlurType.box.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ボックス"
+          }
         }
       }
     },
@@ -2447,6 +4300,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Layered"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "多層"
+          }
+        }
+      }
+    },
+    "option.lumaBlurType.layered.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "たそう"
           }
         }
       }
@@ -2458,6 +4328,23 @@
             "state" : "translated",
             "value" : "Random"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ランダム"
+          }
+        }
+      }
+    },
+    "option.lumaBlurType.random.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ランダム"
+          }
         }
       }
     },
@@ -2467,6 +4354,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Zoom"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ズーム"
+          }
+        }
+      }
+    },
+    "option.lumaBlurType.zoom.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ズーム"
           }
         }
       }
@@ -2478,6 +4382,23 @@
             "state" : "translated",
             "value" : "Circle"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "円形"
+          }
+        }
+      }
+    },
+    "option.lumaRainbowBlur3DType.circle.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "えんけい"
+          }
         }
       }
     },
@@ -2487,6 +4408,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Zoom"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ズーム"
+          }
+        }
+      }
+    },
+    "option.lumaRainbowBlur3DType.zoom.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ズーム"
           }
         }
       }
@@ -2498,6 +4436,23 @@
             "state" : "translated",
             "value" : "Angle"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "方向"
+          }
+        }
+      }
+    },
+    "option.lumaRainbowBlurType.angle.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ほうこう"
+          }
         }
       }
     },
@@ -2507,6 +4462,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Circle"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "円形"
+          }
+        }
+      }
+    },
+    "option.lumaRainbowBlurType.circle.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "えんけい"
           }
         }
       }
@@ -2518,6 +4490,23 @@
             "state" : "translated",
             "value" : "Zoom"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ズーム"
+          }
+        }
+      }
+    },
+    "option.lumaRainbowBlurType.zoom.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ズーム"
+          }
         }
       }
     },
@@ -2527,6 +4516,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Maximum"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "最大値"
+          }
+        }
+      }
+    },
+    "option.morphType.maximum.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "さいだいち"
           }
         }
       }
@@ -2538,6 +4544,23 @@
             "state" : "translated",
             "value" : "Minimum"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "最小値"
+          }
+        }
+      }
+    },
+    "option.morphType.minimum.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "さいしょうち"
+          }
         }
       }
     },
@@ -2547,6 +4570,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Add"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "加算"
+          }
+        }
+      }
+    },
+    "option.multiBlendMode.add.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "かさん"
           }
         }
       }
@@ -2558,6 +4598,23 @@
             "state" : "translated",
             "value" : "Add with Alpha"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アルファ込みで加算"
+          }
+        }
+      }
+    },
+    "option.multiBlendMode.addWithAlpha.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アルファこみでかさん"
+          }
         }
       }
     },
@@ -2567,6 +4624,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Average"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "平均"
+          }
+        }
+      }
+    },
+    "option.multiBlendMode.average.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "へいきん"
           }
         }
       }
@@ -2578,6 +4652,23 @@
             "state" : "translated",
             "value" : "Darken"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "比較（暗）"
+          }
+        }
+      }
+    },
+    "option.multiBlendMode.darken.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ひかく・あん"
+          }
         }
       }
     },
@@ -2587,6 +4678,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Difference"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "差の絶対値"
+          }
+        }
+      }
+    },
+    "option.multiBlendMode.difference.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "さのぜったいち"
           }
         }
       }
@@ -2598,6 +4706,23 @@
             "state" : "translated",
             "value" : "Difference with Alpha"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アルファ込みの差の絶対値"
+          }
+        }
+      }
+    },
+    "option.multiBlendMode.differenceWithAlpha.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アルファこみのさのぜったいち"
+          }
         }
       }
     },
@@ -2607,6 +4732,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Divide"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "除算"
+          }
+        }
+      }
+    },
+    "option.multiBlendMode.divide.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "じょざん"
           }
         }
       }
@@ -2618,6 +4760,23 @@
             "state" : "translated",
             "value" : "Gamma"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ガンマ"
+          }
+        }
+      }
+    },
+    "option.multiBlendMode.gamma.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ガンマ"
+          }
         }
       }
     },
@@ -2627,6 +4786,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Lighten"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "比較（明）"
+          }
+        }
+      }
+    },
+    "option.multiBlendMode.lighten.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ひかく・めい"
           }
         }
       }
@@ -2638,6 +4814,23 @@
             "state" : "translated",
             "value" : "Maximum"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "最大値"
+          }
+        }
+      }
+    },
+    "option.multiBlendMode.maximum.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "さいだいち"
+          }
         }
       }
     },
@@ -2647,6 +4840,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Minimum"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "最小値"
+          }
+        }
+      }
+    },
+    "option.multiBlendMode.minimum.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "さいしょうち"
           }
         }
       }
@@ -2658,6 +4868,23 @@
             "state" : "translated",
             "value" : "Multiply"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "乗算"
+          }
+        }
+      }
+    },
+    "option.multiBlendMode.multiply.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "じょうざん"
+          }
         }
       }
     },
@@ -2667,6 +4894,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Over"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "前面に合成"
+          }
+        }
+      }
+    },
+    "option.multiBlendMode.over.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ぜんめんにごうせい"
           }
         }
       }
@@ -2678,6 +4922,23 @@
             "state" : "translated",
             "value" : "Power"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "べき乗"
+          }
+        }
+      }
+    },
+    "option.multiBlendMode.power.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "べきじょう"
+          }
         }
       }
     },
@@ -2687,6 +4948,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Screen"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "スクリーン"
+          }
+        }
+      }
+    },
+    "option.multiBlendMode.screen.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "スクリーン"
           }
         }
       }
@@ -2698,6 +4976,23 @@
             "state" : "translated",
             "value" : "Subtract"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "減算"
+          }
+        }
+      }
+    },
+    "option.multiBlendMode.subtract.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "げんざん"
+          }
         }
       }
     },
@@ -2707,6 +5002,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Subtract with Alpha"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アルファ込みで減算"
+          }
+        }
+      }
+    },
+    "option.multiBlendMode.subtractWithAlpha.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アルファこみでげんざん"
           }
         }
       }
@@ -2718,6 +5030,23 @@
             "state" : "translated",
             "value" : "Under"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "背面に合成"
+          }
+        }
+      }
+    },
+    "option.multiBlendMode.under.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "はいめんにごうせい"
+          }
         }
       }
     },
@@ -2727,6 +5056,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "High"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "高"
+          }
+        }
+      }
+    },
+    "option.opticalFlowAccuracy.high.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "こう"
           }
         }
       }
@@ -2738,6 +5084,23 @@
             "state" : "translated",
             "value" : "Low"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "低"
+          }
+        }
+      }
+    },
+    "option.opticalFlowAccuracy.low.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "てい"
+          }
         }
       }
     },
@@ -2747,6 +5110,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Medium"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "中"
+          }
+        }
+      }
+    },
+    "option.opticalFlowAccuracy.medium.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ちゅう"
           }
         }
       }
@@ -2758,6 +5138,23 @@
             "state" : "translated",
             "value" : "Very High"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "最高"
+          }
+        }
+      }
+    },
+    "option.opticalFlowAccuracy.veryHigh.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "さいこう"
+          }
         }
       }
     },
@@ -2767,6 +5164,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Fill"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "塗りつぶし"
+          }
+        }
+      }
+    },
+    "option.placement.fill.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ぬりつぶし"
           }
         }
       }
@@ -2778,6 +5192,23 @@
             "state" : "translated",
             "value" : "Fit"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "フィット"
+          }
+        }
+      }
+    },
+    "option.placement.fit.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "フィット"
+          }
         }
       }
     },
@@ -2787,6 +5218,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Fixed"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "固定"
+          }
+        }
+      }
+    },
+    "option.placement.fixed.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "こてい"
           }
         }
       }
@@ -2798,6 +5246,23 @@
             "state" : "translated",
             "value" : "Stretch"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "引き伸ばし"
+          }
+        }
+      }
+    },
+    "option.placement.stretch.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ひきのばし"
+          }
         }
       }
     },
@@ -2807,6 +5272,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Angle"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "方向"
+          }
+        }
+      }
+    },
+    "option.rainbowBlurType.angle.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ほうこう"
           }
         }
       }
@@ -2818,6 +5300,23 @@
             "state" : "translated",
             "value" : "Circle"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "円形"
+          }
+        }
+      }
+    },
+    "option.rainbowBlurType.circle.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "えんけい"
+          }
         }
       }
     },
@@ -2827,6 +5326,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Zoom"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ズーム"
+          }
+        }
+      }
+    },
+    "option.rainbowBlurType.zoom.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ズーム"
           }
         }
       }
@@ -2838,6 +5354,23 @@
             "state" : "translated",
             "value" : "Bilinear"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "バイリニア"
+          }
+        }
+      }
+    },
+    "option.resolutionInterpolation.bilinear.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "バイリニア"
+          }
         }
       }
     },
@@ -2847,6 +5380,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Lanczos"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ランチョス"
+          }
+        }
+      }
+    },
+    "option.resolutionInterpolation.lanczos.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ランチョス"
           }
         }
       }
@@ -2858,6 +5408,23 @@
             "state" : "translated",
             "value" : "Linear"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "線形"
+          }
+        }
+      }
+    },
+    "option.resolutionInterpolation.linear.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "せんけい"
+          }
         }
       }
     },
@@ -2867,6 +5434,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Pixelated"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "最近傍"
+          }
+        }
+      }
+    },
+    "option.resolutionInterpolation.pixelated.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "さいきんぼう"
           }
         }
       }
@@ -2878,6 +5462,23 @@
             "state" : "translated",
             "value" : "Attention"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "視覚的注意"
+          }
+        }
+      }
+    },
+    "option.saliencyType.attention.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "しかくてきちゅうい"
+          }
         }
       }
     },
@@ -2887,6 +5488,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Objectness"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "物体の目立ちやすさ"
+          }
+        }
+      }
+    },
+    "option.saliencyType.objectness.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ぶったいのめだちやすさ"
           }
         }
       }
@@ -2898,6 +5516,23 @@
             "state" : "translated",
             "value" : "Center"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "中央"
+          }
+        }
+      }
+    },
+    "option.x.center.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ちゅうおう"
+          }
         }
       }
     },
@@ -2907,6 +5542,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Leading"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "左"
+          }
+        }
+      }
+    },
+    "option.x.leading.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ひだり"
           }
         }
       }
@@ -2918,6 +5570,23 @@
             "state" : "translated",
             "value" : "Trailing"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "右"
+          }
+        }
+      }
+    },
+    "option.x.trailing.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "みぎ"
+          }
         }
       }
     },
@@ -2927,6 +5596,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Bottom"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "下"
+          }
+        }
+      }
+    },
+    "option.y.bottom.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "した"
           }
         }
       }
@@ -2938,6 +5624,23 @@
             "state" : "translated",
             "value" : "Center"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "中央"
+          }
+        }
+      }
+    },
+    "option.y.center.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ちゅうおう"
+          }
         }
       }
     },
@@ -2947,6 +5650,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Top"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "上"
+          }
+        }
+      }
+    },
+    "option.y.top.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "うえ"
           }
         }
       }
@@ -2958,6 +5678,23 @@
             "state" : "translated",
             "value" : "Center"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "中央"
+          }
+        }
+      }
+    },
+    "option.z.center.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ちゅうおう"
+          }
         }
       }
     },
@@ -2967,6 +5704,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Far"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "奥"
+          }
+        }
+      }
+    },
+    "option.z.far.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "おく"
           }
         }
       }
@@ -2978,6 +5732,23 @@
             "state" : "translated",
             "value" : "Near"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "手前"
+          }
+        }
+      }
+    },
+    "option.z.near.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "てまえ"
+          }
         }
       }
     },
@@ -2988,6 +5759,23 @@
             "state" : "translated",
             "value" : "Alignment"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "配置基準"
+          }
+        }
+      }
+    },
+    "property.alignment.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "はいちきじゅん"
+          }
         }
       }
     },
@@ -2997,6 +5785,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Alpha"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アルファ"
+          }
+        }
+      }
+    },
+    "property.alpha.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アルファ"
           }
         }
       }
@@ -3062,6 +5867,23 @@
             "state" : "translated",
             "value" : "Angle"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "角度"
+          }
+        }
+      }
+    },
+    "property.angle.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "かくど"
+          }
         }
       }
     },
@@ -3071,6 +5893,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Axis"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "軸"
+          }
+        }
+      }
+    },
+    "property.axis.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "じく"
           }
         }
       }
@@ -3109,6 +5948,23 @@
             "state" : "translated",
             "value" : "Bits"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ビット深度"
+          }
+        }
+      }
+    },
+    "property.bits.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ビットしんど"
+          }
         }
       }
     },
@@ -3119,6 +5975,23 @@
             "state" : "translated",
             "value" : "Blending Mode"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "描画モード"
+          }
+        }
+      }
+    },
+    "property.blendingMode.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "びょうがモード"
+          }
         }
       }
     },
@@ -3128,6 +6001,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Blue"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "青"
+          }
+        }
+      }
+    },
+    "property.blue.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "あお"
           }
         }
       }
@@ -3274,6 +6164,23 @@
             "state" : "translated",
             "value" : "Channel"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "チャンネル"
+          }
+        }
+      }
+    },
+    "property.channel.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "チャンネル"
+          }
         }
       }
     },
@@ -3311,6 +6218,23 @@
             "state" : "translated",
             "value" : "Color Stops"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "カラーストップ"
+          }
+        }
+      }
+    },
+    "property.colorStops.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "カラーストップ"
+          }
         }
       }
     },
@@ -3347,6 +6271,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Conversion"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "変換"
+          }
+        }
+      }
+    },
+    "property.conversion.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "へんかん"
           }
         }
       }
@@ -3547,6 +6488,23 @@
             "state" : "translated",
             "value" : "Extend"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "範囲外の処理"
+          }
+        }
+      }
+    },
+    "property.extend.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "はんいがいのしょり"
+          }
         }
       }
     },
@@ -3556,6 +6514,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Extend Mode"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "拡張モード"
+          }
+        }
+      }
+    },
+    "property.extendMode.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "かくちょうモード"
           }
         }
       }
@@ -3837,6 +6812,23 @@
             "state" : "translated",
             "value" : "Green"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "緑"
+          }
+        }
+      }
+    },
+    "property.green.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "みどり"
+          }
         }
       }
     },
@@ -3928,6 +6920,23 @@
             "state" : "translated",
             "value" : "Inner Radius"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "内側の半径"
+          }
+        }
+      }
+    },
+    "property.innerRadius.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "うちがわのはんけい"
+          }
         }
       }
     },
@@ -3964,6 +6973,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Interpolation"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "補間方法"
+          }
+        }
+      }
+    },
+    "property.interpolation.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ほかんほうほう"
           }
         }
       }
@@ -4110,6 +7136,23 @@
             "state" : "translated",
             "value" : "Stroked"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "輪郭のみ"
+          }
+        }
+      }
+    },
+    "property.isStroked.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "りんかくのみ"
+          }
         }
       }
     },
@@ -4200,6 +7243,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Leading Point"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "始点"
+          }
+        }
+      }
+    },
+    "property.leadingPoint.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "してん"
           }
         }
       }
@@ -4319,6 +7379,23 @@
             "state" : "translated",
             "value" : "Line Cap"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "線端の形状"
+          }
+        }
+      }
+    },
+    "property.lineCap.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "せんたんのけいじょう"
+          }
         }
       }
     },
@@ -4328,6 +7405,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Line Width"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "線の太さ"
+          }
+        }
+      }
+    },
+    "property.lineWidth.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "せんのふとさ"
           }
         }
       }
@@ -4582,6 +7676,23 @@
             "state" : "translated",
             "value" : "Outer Radius"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "外側の半径"
+          }
+        }
+      }
+    },
+    "property.outerRadius.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "そとがわのはんけい"
+          }
         }
       }
     },
@@ -4618,6 +7729,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Placement"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "配置"
+          }
+        }
+      }
+    },
+    "property.placement.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "はいち"
           }
         }
       }
@@ -4736,6 +7864,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Red"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "赤"
+          }
+        }
+      }
+    },
+    "property.red.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "あか"
           }
         }
       }
@@ -4881,6 +8026,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Saliency Type"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "顕著性の種類"
+          }
+        }
+      }
+    },
+    "property.saliencyType.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "けんちょせいのしゅるい"
           }
         }
       }
@@ -5162,6 +8324,23 @@
             "state" : "translated",
             "value" : "Smooth"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "なめらか"
+          }
+        }
+      }
+    },
+    "property.smooth.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "なめらか"
+          }
         }
       }
     },
@@ -5225,6 +8404,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Style"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "スタイル"
+          }
+        }
+      }
+    },
+    "property.style.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "スタイル"
           }
         }
       }
@@ -5452,6 +8648,23 @@
             "state" : "translated",
             "value" : "Trailing Point"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "終点"
+          }
+        }
+      }
+    },
+    "property.trailingPoint.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "しゅうてん"
+          }
         }
       }
     },
@@ -5516,6 +8729,23 @@
             "state" : "translated",
             "value" : "Angle"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "角度"
+          }
+        }
+      }
+    },
+    "variant.angle.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "かくど"
+          }
         }
       }
     },
@@ -5525,6 +8755,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Attention"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "視覚的注意"
+          }
+        }
+      }
+    },
+    "variant.attention.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "しかくてきちゅうい"
           }
         }
       }
@@ -5536,6 +8783,23 @@
             "state" : "translated",
             "value" : "Black"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "黒"
+          }
+        }
+      }
+    },
+    "variant.black.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "くろ"
+          }
         }
       }
     },
@@ -5545,6 +8809,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Blue"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "青"
+          }
+        }
+      }
+    },
+    "variant.blue.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "あお"
           }
         }
       }
@@ -5556,6 +8837,23 @@
             "state" : "translated",
             "value" : "Blue Red"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "青と赤を入れ替え"
+          }
+        }
+      }
+    },
+    "variant.blueRed.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "あおとあかをいれかえ"
+          }
         }
       }
     },
@@ -5565,6 +8863,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Blue Screen"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ブルースクリーン"
+          }
+        }
+      }
+    },
+    "variant.blueScreen.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ブルースクリーン"
           }
         }
       }
@@ -5576,6 +8891,23 @@
             "state" : "translated",
             "value" : "Bright"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "明るく"
+          }
+        }
+      }
+    },
+    "variant.bright.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "あかるく"
+          }
         }
       }
     },
@@ -5585,6 +8917,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Circle"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "円形"
+          }
+        }
+      }
+    },
+    "variant.circle.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "えんけい"
           }
         }
       }
@@ -5596,6 +8945,23 @@
             "state" : "translated",
             "value" : "Clear"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "透明"
+          }
+        }
+      }
+    },
+    "variant.clear.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "とうめい"
+          }
         }
       }
     },
@@ -5605,6 +8971,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Colored"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "カラー"
+          }
+        }
+      }
+    },
+    "variant.colored.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "カラー"
           }
         }
       }
@@ -5616,6 +8999,23 @@
             "state" : "translated",
             "value" : "Contrast"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "コントラスト"
+          }
+        }
+      }
+    },
+    "variant.contrast.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "コントラスト"
+          }
         }
       }
     },
@@ -5625,6 +9025,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Dark"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "暗く"
+          }
+        }
+      }
+    },
+    "variant.dark.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "くらく"
           }
         }
       }
@@ -5636,6 +9053,23 @@
             "state" : "translated",
             "value" : "Detailed"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "細かい"
+          }
+        }
+      }
+    },
+    "variant.detailed.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "こまかい"
+          }
         }
       }
     },
@@ -5645,6 +9079,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Detailed Colored"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "細かいカラーノイズ"
+          }
+        }
+      }
+    },
+    "variant.detailedColored.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "こまかいカラーノイズ"
           }
         }
       }
@@ -5656,6 +9107,23 @@
             "state" : "translated",
             "value" : "Diamond"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ひし形"
+          }
+        }
+      }
+    },
+    "variant.diamond.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ひしがた"
+          }
         }
       }
     },
@@ -5665,6 +9133,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Dim"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "明るさを半分に"
+          }
+        }
+      }
+    },
+    "variant.dim.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "あかるさをはんぶんに"
           }
         }
       }
@@ -5676,6 +9161,23 @@
             "state" : "translated",
             "value" : "Eight"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1/8"
+          }
+        }
+      }
+    },
+    "variant.eight.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "はちぶんのいち"
+          }
         }
       }
     },
@@ -5685,6 +9187,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Fire"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "炎"
+          }
+        }
+      }
+    },
+    "variant.fire.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ほのお"
           }
         }
       }
@@ -5696,6 +9215,23 @@
             "state" : "translated",
             "value" : "Gamma Double"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ガンマ2倍"
+          }
+        }
+      }
+    },
+    "variant.gammaDouble.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ガンマにばい"
+          }
         }
       }
     },
@@ -5705,6 +9241,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Gamma Half"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ガンマ半分"
+          }
+        }
+      }
+    },
+    "variant.gammaHalf.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ガンマはんぶん"
           }
         }
       }
@@ -5716,6 +9269,23 @@
             "state" : "translated",
             "value" : "Green"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "緑"
+          }
+        }
+      }
+    },
+    "variant.green.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "みどり"
+          }
         }
       }
     },
@@ -5725,6 +9295,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Green Blue"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "緑と青を入れ替え"
+          }
+        }
+      }
+    },
+    "variant.greenBlue.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "みどりとあおをいれかえ"
           }
         }
       }
@@ -5736,6 +9323,23 @@
             "state" : "translated",
             "value" : "Green Screen"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "グリーンスクリーン"
+          }
+        }
+      }
+    },
+    "variant.greenScreen.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "グリーンスクリーン"
+          }
         }
       }
     },
@@ -5745,6 +9349,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Half"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1/2"
+          }
+        }
+      }
+    },
+    "variant.half.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "にぶんのいち"
           }
         }
       }
@@ -5756,6 +9377,23 @@
             "state" : "translated",
             "value" : "Heavy"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "強"
+          }
+        }
+      }
+    },
+    "variant.heavy.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "きょう"
+          }
         }
       }
     },
@@ -5765,6 +9403,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Hexagon"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "六角形"
+          }
+        }
+      }
+    },
+    "variant.hexagon.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ろっかくけい"
           }
         }
       }
@@ -5776,6 +9431,23 @@
             "state" : "translated",
             "value" : "High"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "高"
+          }
+        }
+      }
+    },
+    "variant.high.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "こう"
+          }
         }
       }
     },
@@ -5785,6 +9457,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Hold"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "端の値を保持"
+          }
+        }
+      }
+    },
+    "variant.hold.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "はしのあたいをほじ"
           }
         }
       }
@@ -5796,6 +9485,23 @@
             "state" : "translated",
             "value" : "Horizontal"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "水平"
+          }
+        }
+      }
+    },
+    "variant.horizontal.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "すいへい"
+          }
         }
       }
     },
@@ -5805,6 +9511,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "HSV to RGB"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HSVからRGBへ"
+          }
+        }
+      }
+    },
+    "variant.hsvToRGB.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "エイチエスブイからアールジービーへ"
           }
         }
       }
@@ -5816,6 +9539,23 @@
             "state" : "translated",
             "value" : "Hue 120"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "色相120°"
+          }
+        }
+      }
+    },
+    "variant.hue120.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "しきそうひゃくにじゅうど"
+          }
         }
       }
     },
@@ -5825,6 +9565,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Hue 240"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "色相240°"
+          }
+        }
+      }
+    },
+    "variant.hue240.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "しきそうにひゃくよんじゅうど"
           }
         }
       }
@@ -5836,6 +9593,23 @@
             "state" : "translated",
             "value" : "Ice"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "氷"
+          }
+        }
+      }
+    },
+    "variant.ice.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "こおり"
+          }
         }
       }
     },
@@ -5845,6 +9619,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Inverted"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "反転"
+          }
+        }
+      }
+    },
+    "variant.inverted.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "はんてん"
           }
         }
       }
@@ -5856,6 +9647,23 @@
             "state" : "translated",
             "value" : "Length 45°"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "45°の円弧"
+          }
+        }
+      }
+    },
+    "variant.length45.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "よんじゅうごどのえんこ"
+          }
         }
       }
     },
@@ -5865,6 +9673,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Length 90°"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "90°の円弧"
+          }
+        }
+      }
+    },
+    "variant.length90.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "きゅうじゅうどのえんこ"
           }
         }
       }
@@ -5876,6 +9701,23 @@
             "state" : "translated",
             "value" : "Length 120°"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "120°の円弧"
+          }
+        }
+      }
+    },
+    "variant.length120.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ひゃくにじゅうどのえんこ"
+          }
         }
       }
     },
@@ -5885,6 +9727,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Length 180°"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "180°の円弧"
+          }
+        }
+      }
+    },
+    "variant.length180.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ひゃくはちじゅうどのえんこ"
           }
         }
       }
@@ -5896,6 +9755,23 @@
             "state" : "translated",
             "value" : "Light"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "弱"
+          }
+        }
+      }
+    },
+    "variant.light.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "じゃく"
+          }
         }
       }
     },
@@ -5905,6 +9781,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Loop"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "繰り返し"
+          }
+        }
+      }
+    },
+    "variant.loop.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "くりかえし"
           }
         }
       }
@@ -5916,6 +9809,23 @@
             "state" : "translated",
             "value" : "Low"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "低"
+          }
+        }
+      }
+    },
+    "variant.low.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "てい"
+          }
         }
       }
     },
@@ -5925,6 +9835,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Mask"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "マスク"
+          }
+        }
+      }
+    },
+    "variant.mask.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "マスク"
           }
         }
       }
@@ -5936,6 +9863,23 @@
             "state" : "translated",
             "value" : "Medium"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "中"
+          }
+        }
+      }
+    },
+    "variant.medium.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ちゅう"
+          }
         }
       }
     },
@@ -5945,6 +9889,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Mid"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "中間"
+          }
+        }
+      }
+    },
+    "variant.mid.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ちゅうかん"
           }
         }
       }
@@ -5956,6 +9917,23 @@
             "state" : "translated",
             "value" : "Mirror"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ミラー"
+          }
+        }
+      }
+    },
+    "variant.mirror.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ミラー"
+          }
         }
       }
     },
@@ -5965,6 +9943,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Monochrome"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "モノクロ"
+          }
+        }
+      }
+    },
+    "variant.monochrome.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "モノクロ"
           }
         }
       }
@@ -5976,6 +9971,23 @@
             "state" : "translated",
             "value" : "Objectness"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "物体の目立ちやすさ"
+          }
+        }
+      }
+    },
+    "variant.objectness.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ぶったいのめだちやすさ"
+          }
         }
       }
     },
@@ -5985,6 +9997,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "One"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1"
+          }
+        }
+      }
+    },
+    "variant.one.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "いち"
           }
         }
       }
@@ -5996,6 +10025,23 @@
             "state" : "translated",
             "value" : "One Hundred"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "100"
+          }
+        }
+      }
+    },
+    "variant.oneHundred.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ひゃく"
+          }
         }
       }
     },
@@ -6005,6 +10051,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "One Thousand"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1000"
+          }
+        }
+      }
+    },
+    "variant.oneThousand.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "せん"
           }
         }
       }
@@ -6016,6 +10079,23 @@
             "state" : "translated",
             "value" : "Pentagon"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "五角形"
+          }
+        }
+      }
+    },
+    "variant.pentagon.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ごかくけい"
+          }
         }
       }
     },
@@ -6025,6 +10105,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Quarter"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1/4"
+          }
+        }
+      }
+    },
+    "variant.quarter.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "よんぶんのいち"
           }
         }
       }
@@ -6036,6 +10133,23 @@
             "state" : "translated",
             "value" : "Radial"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "放射状"
+          }
+        }
+      }
+    },
+    "variant.radial.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ほうしゃじょう"
+          }
         }
       }
     },
@@ -6045,6 +10159,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Rainbow"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "虹"
+          }
+        }
+      }
+    },
+    "variant.rainbow.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "にじ"
           }
         }
       }
@@ -6056,6 +10187,23 @@
             "state" : "translated",
             "value" : "Random"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ランダム"
+          }
+        }
+      }
+    },
+    "variant.random.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ランダム"
+          }
         }
       }
     },
@@ -6065,6 +10213,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Random Colored"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ランダムなカラーノイズ"
+          }
+        }
+      }
+    },
+    "variant.randomColored.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ランダムなカラーノイズ"
           }
         }
       }
@@ -6076,6 +10241,23 @@
             "state" : "translated",
             "value" : "Red"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "赤"
+          }
+        }
+      }
+    },
+    "variant.red.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "あか"
+          }
         }
       }
     },
@@ -6085,6 +10267,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Red Green"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "赤と緑を入れ替え"
+          }
+        }
+      }
+    },
+    "variant.redGreen.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "あかとみどりをいれかえ"
           }
         }
       }
@@ -6096,6 +10295,23 @@
             "state" : "translated",
             "value" : "Regular"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "標準"
+          }
+        }
+      }
+    },
+    "variant.regular.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ひょうじゅん"
+          }
         }
       }
     },
@@ -6105,6 +10321,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Relative"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "相対値"
+          }
+        }
+      }
+    },
+    "variant.relative.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "そうたいち"
           }
         }
       }
@@ -6116,6 +10349,23 @@
             "state" : "translated",
             "value" : "RGB to HSV"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "RGBからHSVへ"
+          }
+        }
+      }
+    },
+    "variant.rgbToHSV.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アールジービーからエイチエスブイへ"
+          }
         }
       }
     },
@@ -6125,6 +10375,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Rounded"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "角丸"
+          }
+        }
+      }
+    },
+    "variant.rounded.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "かどまる"
           }
         }
       }
@@ -6136,6 +10403,23 @@
             "state" : "translated",
             "value" : "Saturated"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "高彩度"
+          }
+        }
+      }
+    },
+    "variant.saturated.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "こうさいど"
+          }
         }
       }
     },
@@ -6145,6 +10429,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Scaled Down"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "縮小"
+          }
+        }
+      }
+    },
+    "variant.scaledDown.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "しゅくしょう"
           }
         }
       }
@@ -6156,6 +10457,23 @@
             "state" : "translated",
             "value" : "Scaled Up"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "拡大"
+          }
+        }
+      }
+    },
+    "variant.scaledUp.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "かくだい"
+          }
         }
       }
     },
@@ -6165,6 +10483,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Semi Transparent"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "半透明"
+          }
+        }
+      }
+    },
+    "variant.semiTransparent.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "はんとうめい"
           }
         }
       }
@@ -6176,6 +10511,23 @@
             "state" : "translated",
             "value" : "Smooth"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "なめらか"
+          }
+        }
+      }
+    },
+    "variant.smooth.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "なめらか"
+          }
         }
       }
     },
@@ -6185,6 +10537,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Smooth Colored"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "なめらかなカラーノイズ"
+          }
+        }
+      }
+    },
+    "variant.smoothColored.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "なめらかなカラーノイズ"
           }
         }
       }
@@ -6196,6 +10565,23 @@
             "state" : "translated",
             "value" : "Ten"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "10"
+          }
+        }
+      }
+    },
+    "variant.ten.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "じゅう"
+          }
         }
       }
     },
@@ -6205,6 +10591,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Transparent"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "透明"
+          }
+        }
+      }
+    },
+    "variant.transparent.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "とうめい"
           }
         }
       }
@@ -6216,6 +10619,23 @@
             "state" : "translated",
             "value" : "Triangle"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "三角形"
+          }
+        }
+      }
+    },
+    "variant.triangle.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "さんかくけい"
+          }
         }
       }
     },
@@ -6225,6 +10645,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Vertical"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "垂直"
+          }
+        }
+      }
+    },
+    "variant.vertical.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "すいちょく"
           }
         }
       }
@@ -6236,6 +10673,23 @@
             "state" : "translated",
             "value" : "White"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "白"
+          }
+        }
+      }
+    },
+    "variant.white.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "しろ"
+          }
         }
       }
     },
@@ -6245,6 +10699,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "X"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "X"
+          }
+        }
+      }
+    },
+    "variant.x.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "エックス"
           }
         }
       }
@@ -6256,6 +10727,23 @@
             "state" : "translated",
             "value" : "Y"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Y"
+          }
+        }
+      }
+    },
+    "variant.y.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ワイ"
+          }
         }
       }
     },
@@ -6265,6 +10753,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Z"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Z"
+          }
+        }
+      }
+    },
+    "variant.z.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ゼット"
           }
         }
       }
@@ -6276,6 +10781,23 @@
             "state" : "translated",
             "value" : "Zero"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ゼロ"
+          }
+        }
+      }
+    },
+    "variant.zero.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ゼロ"
+          }
         }
       }
     },
@@ -6285,6 +10807,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Zoom"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ズーム"
+          }
+        }
+      }
+    },
+    "variant.zoom.kana" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ズーム"
           }
         }
       }
