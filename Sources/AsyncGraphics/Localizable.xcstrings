@@ -5555,7 +5555,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "キューブマップからせいきょえんとうずほうへ"
+            "value" : "キューブマップからせいきょえんとうへ"
           }
         }
       }
@@ -5582,7 +5582,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "せいきょえんとうずほうからキューブマップへ"
+            "value" : "せいきょえんとうからキューブマップへ"
           }
         }
       }
@@ -6473,7 +6473,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "エックス"
+            "value" : "X"
           }
         }
       }
@@ -6500,7 +6500,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ワイ"
+            "value" : "Y"
           }
         }
       }
@@ -6527,7 +6527,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ゼット"
+            "value" : "Z"
           }
         }
       }
@@ -6554,7 +6554,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "じゅうろくビット"
+            "value" : "16ビット"
           }
         }
       }
@@ -6581,7 +6581,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "さんじゅうにビット"
+            "value" : "32ビット"
           }
         }
       }
@@ -6608,7 +6608,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "はちビット"
+            "value" : "8ビット"
           }
         }
       }
@@ -7904,7 +7904,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "いち"
+            "value" : "1"
           }
         }
       }
@@ -7985,7 +7985,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ゼロ"
+            "value" : "0"
           }
         }
       }
@@ -8012,7 +8012,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "エイチエスブイからアールジービーへ"
+            "value" : "HSVからRGBへ"
           }
         }
       }
@@ -8039,7 +8039,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "アールジービーからエイチエスブイへ"
+            "value" : "RGBからHSVへ"
           }
         }
       }
@@ -8093,7 +8093,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "だいいちチャンネル"
+            "value" : "だい1チャンネル"
           }
         }
       }
@@ -8120,7 +8120,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "だいにチャンネル"
+            "value" : "だい2チャンネル"
           }
         }
       }
@@ -8147,7 +8147,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "だいさんチャンネル"
+            "value" : "だい3チャンネル"
           }
         }
       }
@@ -8309,7 +8309,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "エックス"
+            "value" : "X"
           }
         }
       }
@@ -8336,7 +8336,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ワイ"
+            "value" : "Y"
           }
         }
       }
@@ -8363,7 +8363,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ゼット"
+            "value" : "Z"
           }
         }
       }
@@ -8687,7 +8687,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "エックス"
+            "value" : "X"
           }
         }
       }
@@ -8714,7 +8714,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ワイ"
+            "value" : "Y"
           }
         }
       }
@@ -8741,7 +8741,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ゼット"
+            "value" : "Z"
           }
         }
       }
@@ -14446,7 +14446,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "はちぶんのいち"
+            "value" : "1/8"
           }
         }
       }
@@ -14500,7 +14500,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ガンマにばい"
+            "value" : "ガンマ2ばい"
           }
         }
       }
@@ -14635,7 +14635,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "にぶんのいち"
+            "value" : "1/2"
           }
         }
       }
@@ -14797,7 +14797,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "エイチエスブイからアールジービーへ"
+            "value" : "HSVからRGBへ"
           }
         }
       }
@@ -14824,7 +14824,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "しきそうひゃくにじゅうど"
+            "value" : "しきそう120ど"
           }
         }
       }
@@ -14851,7 +14851,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "しきそうにひゃくよんじゅうど"
+            "value" : "しきそう240ど"
           }
         }
       }
@@ -14932,7 +14932,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ひゃくにじゅうどのえんこ"
+            "value" : "120どのえんこ"
           }
         }
       }
@@ -14959,7 +14959,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ひゃくはちじゅうどのえんこ"
+            "value" : "180どのえんこ"
           }
         }
       }
@@ -14986,7 +14986,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "よんじゅうごどのえんこ"
+            "value" : "45どのえんこ"
           }
         }
       }
@@ -15013,7 +15013,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "きゅうじゅうどのえんこ"
+            "value" : "90どのえんこ"
           }
         }
       }
@@ -15283,7 +15283,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "いち"
+            "value" : "1"
           }
         }
       }
@@ -15310,7 +15310,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ひゃく"
+            "value" : "100"
           }
         }
       }
@@ -15337,7 +15337,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "せん"
+            "value" : "1000"
           }
         }
       }
@@ -15391,7 +15391,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "よんぶんのいち"
+            "value" : "1/4"
           }
         }
       }
@@ -15634,7 +15634,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "アールジービーからエイチエスブイへ"
+            "value" : "RGBからHSVへ"
           }
         }
       }
@@ -15850,7 +15850,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "じゅう"
+            "value" : "10"
           }
         }
       }
@@ -15985,7 +15985,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "エックス"
+            "value" : "X"
           }
         }
       }
@@ -16012,7 +16012,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ワイ"
+            "value" : "Y"
           }
         }
       }
@@ -16039,7 +16039,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ゼット"
+            "value" : "Z"
           }
         }
       }
