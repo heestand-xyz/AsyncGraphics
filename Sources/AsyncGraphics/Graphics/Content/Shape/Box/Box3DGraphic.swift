@@ -7,6 +7,10 @@ extension CodableGraphic3D.Content.Shape {
     
     @GraphicMacro
     public final class Box: ShapeContentGraphic3DProtocol {
+
+        public var docsResource: LocalizedStringResource? {
+            .ag("docs.graphic.content.shape.box")
+        }
         
         public var size: GraphicMetadata<Size3D> = .init(options: .spatial)
         public var position: GraphicMetadata<Point3D> = .init(options: .spatial)

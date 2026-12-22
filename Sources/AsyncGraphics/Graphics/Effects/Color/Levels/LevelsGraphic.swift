@@ -7,6 +7,10 @@ extension CodableGraphic.Effect.Color {
     
     @GraphicMacro
     public final class Levels: ColorEffectGraphicProtocol {
+
+        public var docsResource: LocalizedStringResource? {
+            .ag("docs.graphic.effect.color.levels")
+        }
         
         public var tagResources: [LocalizedStringResource] {
             [

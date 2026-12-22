@@ -1,3 +1,4 @@
+import Foundation
 import Spatial
 import CoreGraphics
 import PixelColor
@@ -6,6 +7,10 @@ extension CodableGraphic3D.Content.Shape {
     
     @GraphicMacro
     public final class Sphere: ShapeContentGraphic3DProtocol {
+
+        public var docsResource: LocalizedStringResource? {
+            .ag("docs.graphic.content.shape.sphere")
+        }
         
         public var position: GraphicMetadata<Point3D> = .init(options: .spatial)
         

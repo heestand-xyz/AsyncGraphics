@@ -8,6 +8,10 @@ extension CodableGraphic3D.Effect.Color {
     
     @GraphicMacro
     public final class Levels: ColorEffectGraphic3DProtocol {
+
+        public var docsResource: LocalizedStringResource? {
+            .ag("docs.graphic.effect.color.levels")
+        }
         
         public var tagResources: [LocalizedStringResource] {
             [

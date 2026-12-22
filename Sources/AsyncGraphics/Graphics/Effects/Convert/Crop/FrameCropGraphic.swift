@@ -1,3 +1,4 @@
+import Foundation
 import SwiftUI
 import CoreGraphics
 
@@ -5,6 +6,10 @@ extension CodableGraphic.Effect.Convert {
     
     @GraphicMacro
     public final class FrameCrop: ConvertEffectGraphicProtocol {
+
+        public var docsResource: LocalizedStringResource? {
+            .ag("docs.graphic.effect.convert.frameCrop")
+        }
         
         public var frame: GraphicMetadata<CGRect> = .init(
             value: .resolution,

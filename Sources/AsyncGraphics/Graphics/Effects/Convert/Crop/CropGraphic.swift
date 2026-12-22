@@ -1,3 +1,4 @@
+import Foundation
 import SwiftUI
 import CoreGraphics
 
@@ -5,6 +6,10 @@ extension CodableGraphic.Effect.Convert {
     
     @GraphicMacro
     public final class Crop: ConvertEffectGraphicProtocol {
+
+        public var docsResource: LocalizedStringResource? {
+            .ag("docs.graphic.effect.convert.crop")
+        }
         
         public var fromLeft: GraphicMetadata<CGFloat> = .init(
             value: .fixed(0),

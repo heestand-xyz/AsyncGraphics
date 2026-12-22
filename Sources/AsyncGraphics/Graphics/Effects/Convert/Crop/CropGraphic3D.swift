@@ -1,3 +1,4 @@
+import Foundation
 import SwiftUI
 import CoreGraphics
 import Spatial
@@ -6,6 +7,10 @@ extension CodableGraphic3D.Effect.Convert {
     
     @GraphicMacro
     public final class Crop: ConvertEffectGraphic3DProtocol {
+
+        public var docsResource: LocalizedStringResource? {
+            .ag("docs.graphic3D.effect.convert.crop")
+        }
         
         public var fromLeft: GraphicMetadata<CGFloat> = .init(
             value: .fixed(0),

@@ -7,6 +7,10 @@ extension CodableGraphic.Effect.Space {
     
     @GraphicMacro
     public final class Kaleidoscope: SpaceEffectGraphicProtocol {
+
+        public var docsResource: LocalizedStringResource? {
+            .ag("docs.graphic.effect.space.kaleidoscope")
+        }
         
         public var count: GraphicMetadata<Int> = .init(value: .fixed(12),
                                                        maximum: .fixed(24))

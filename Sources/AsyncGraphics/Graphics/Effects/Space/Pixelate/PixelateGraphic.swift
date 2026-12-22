@@ -1,3 +1,4 @@
+import Foundation
 import SwiftUI
 import CoreGraphics
 import PixelColor
@@ -6,6 +7,10 @@ extension CodableGraphic.Effect.Space {
     
     @GraphicMacro
     public final class Pixelate: SpaceEffectGraphicProtocol {
+
+        public var docsResource: LocalizedStringResource? {
+            .ag("docs.graphic.effect.space.pixelate")
+        }
         
         public var fraction: GraphicMetadata<CGFloat> = .init(value: .fixed(0.1))
         

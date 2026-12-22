@@ -9,6 +9,10 @@ extension CodableGraphic3D.Effect.Space {
     
     @GraphicMacro
     public final class Transform: SpaceEffectGraphic3DProtocol {
+
+        public var docsResource: LocalizedStringResource? {
+            .ag("docs.graphic3D.effect.space.transform")
+        }
         
         public var tagResources: [LocalizedStringResource] {
             [

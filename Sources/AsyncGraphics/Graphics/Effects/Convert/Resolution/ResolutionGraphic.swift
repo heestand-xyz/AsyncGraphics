@@ -1,3 +1,4 @@
+import Foundation
 import SwiftUI
 import CoreGraphics
 
@@ -5,6 +6,10 @@ extension CodableGraphic.Effect.Convert {
     
     @GraphicMacro
     public final class Resolution: ConvertEffectGraphicProtocol {
+
+        public var docsResource: LocalizedStringResource? {
+            .ag("docs.graphic.effect.convert.resolution")
+        }
         
         public var resolution: GraphicMetadata<CGSize> = .init(
             value: .resolution,

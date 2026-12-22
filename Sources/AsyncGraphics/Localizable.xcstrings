@@ -35,6 +35,23 @@
         }
       }
     },
+    "docs.graphic.content.shape.box" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Create a box with optional rounded corners."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "角を丸くできる直方体を作成します。"
+          }
+        }
+      }
+    },
     "docs.graphic.content.shape.box.property.cornerRadius" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -48,6 +65,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "フィレット半径とも呼ばれます。"
+          }
+        }
+      }
+    },
+    "docs.graphic.content.shape.cone" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Create a cone with independently adjustable radii at each end."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "両端の半径を個別に調整できる円錐を作成します。"
           }
         }
       }
@@ -116,6 +150,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "頂点の数です。"
+          }
+        }
+      }
+    },
+    "docs.graphic.content.shape.sphere" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Create a solid sphere or a hollow shell."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "中身の詰まった球体または中空の球体を作成します。"
           }
         }
       }
@@ -681,6 +732,23 @@
         }
       }
     },
+    "docs.graphic.effect.color.levels" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Adjust brightness, contrast, gamma, and opacity."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "明るさ、コントラスト、ガンマ、不透明度を調整します。"
+          }
+        }
+      }
+    },
     "docs.graphic.effect.color.levels.property.gamma" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -789,7 +857,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Range a graphics colors from a reference low and high to a target low and high."
+            "value" : "Remap color values from the reference range to the target range."
           }
         },
         "ja" : {
@@ -902,6 +970,23 @@
         }
       }
     },
+    "docs.graphic.effect.convert.cornerPin" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Warp the graphic by moving each corner independently."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "四隅を個別に移動してグラフィックを変形します。"
+          }
+        }
+      }
+    },
     "docs.graphic.effect.convert.cornerPin.property.perspective" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -932,6 +1017,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "値を大きくすると、遠近感の補正がより正確になります。"
+          }
+        }
+      }
+    },
+    "docs.graphic.effect.convert.crop" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Crop the graphic by setting how much to remove from each edge."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "上下左右の各辺から切り取る量を指定してグラフィックを切り抜きます。"
           }
         }
       }
@@ -1004,6 +1106,40 @@
         }
       }
     },
+    "docs.graphic.effect.convert.frameCrop" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Crop the graphic to a rectangle defined by its position and size."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "位置とサイズで指定した長方形の範囲を切り抜きます。"
+          }
+        }
+      }
+    },
+    "docs.graphic.effect.convert.resolution" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Resize the graphic to the specified resolution."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "グラフィックを指定した解像度に変更します。"
+          }
+        }
+      }
+    },
     "docs.graphic.effect.modifier.blend" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -1044,7 +1180,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Displace the first graphic with the seconds graphics red (x) and green (y) colors."
+            "value" : "Use the second graphic’s red and green channels to displace the first graphic along the X and Y axes, respectively."
           }
         },
         "ja" : {
@@ -1112,7 +1248,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Lookup colors in the second graphic based on the first graphics luminance."
+            "value" : "Use the first graphic’s luminance to look up colors in the second graphic."
           }
         },
         "ja" : {
@@ -1395,6 +1531,23 @@
         }
       }
     },
+    "docs.graphic.effect.modifier.mask" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Multiply the colors of the two graphics, optionally including alpha."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "2つのグラフィックの色を乗算します。アルファも乗算できます。"
+          }
+        }
+      }
+    },
     "docs.graphic.effect.modifier.transformBlend" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -1514,6 +1667,23 @@
         }
       }
     },
+    "docs.graphic.effect.space.kaleidoscope" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Repeat a section of the graphic around a center point to create a kaleidoscope pattern."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "グラフィックの一部を中心点の周りに繰り返し配置して、万華鏡のような模様を作ります。"
+          }
+        }
+      }
+    },
     "docs.graphic.effect.space.kaleidoscope.property.extendMode" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -1527,6 +1697,40 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "画像の範囲外をサンプリングするときに拡張モードを使用します。主に画像の端のピクセルに影響します。"
+          }
+        }
+      }
+    },
+    "docs.graphic.effect.space.morph" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Replace each pixel with the minimum or maximum value of each channel in the surrounding area."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "各ピクセルのチャンネルごとに、周囲の範囲内の最小値または最大値を適用します。"
+          }
+        }
+      }
+    },
+    "docs.graphic.effect.space.pixelate" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Divide the graphic into square blocks of uniform color."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "グラフィックを正方形のブロックに分け、各ブロックを単色で塗りつぶします。"
           }
         }
       }
@@ -1667,13 +1871,30 @@
         }
       }
     },
+    "docs.graphic3D.effect.convert.crop" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Crop the volume by setting how much to remove from each face."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "各面から切り取る量を指定してボリュームを切り抜きます。"
+          }
+        }
+      }
+    },
     "docs.graphic3D.effect.modifier.displace" : {
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Displace the first graphic with the seconds graphics red (x), green (y) and blue (z) colors."
+            "value" : "Use the second graphic’s red, green, and blue channels to displace the first graphic along the X, Y, and Z axes, respectively."
           }
         },
         "ja" : {
@@ -1782,6 +2003,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "ボリュームの範囲外をサンプリングするときに拡張モードを使用します。主に端のボクセルに影響します。"
+          }
+        }
+      }
+    },
+    "docs.graphic3D.effect.space.transform" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Move, rotate, and scale the 3D graphic."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "3Dグラフィックを移動、回転、拡大縮小します。"
           }
         }
       }

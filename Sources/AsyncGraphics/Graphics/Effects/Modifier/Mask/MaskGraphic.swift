@@ -1,3 +1,4 @@
+import Foundation
 import SwiftUI
 import CoreGraphics
 
@@ -5,6 +6,10 @@ extension CodableGraphic.Effect.Modifier {
     
     @GraphicMacro
     public final class Mask: ModifierEffectGraphicProtocol, BlendEffectGraphicProtocol {
+
+        public var docsResource: LocalizedStringResource? {
+            .ag("docs.graphic.effect.modifier.mask")
+        }
         
         public var includeAlpha: GraphicMetadata<Bool> = .init(value: .fixed(true))
 

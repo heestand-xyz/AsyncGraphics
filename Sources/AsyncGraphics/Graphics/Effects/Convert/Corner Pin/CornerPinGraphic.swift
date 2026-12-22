@@ -7,6 +7,10 @@ extension CodableGraphic.Effect.Convert {
     
     @GraphicMacro
     public final class CornerPin: ConvertEffectGraphicProtocol {
+
+        public var docsResource: LocalizedStringResource? {
+            .ag("docs.graphic.effect.convert.cornerPin")
+        }
         
         public var topLeft: GraphicMetadata<CGPoint> = .init(
             value: .resolutionAlignment(.topLeading),

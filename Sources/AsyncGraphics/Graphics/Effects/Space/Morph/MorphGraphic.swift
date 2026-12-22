@@ -1,3 +1,4 @@
+import Foundation
 import SwiftUI
 import CoreGraphics
 import PixelColor
@@ -6,6 +7,10 @@ extension CodableGraphic.Effect.Space {
     
     @GraphicMacro
     public final class Morph: SpaceEffectGraphicProtocol {
+
+        public var docsResource: LocalizedStringResource? {
+            .ag("docs.graphic.effect.space.morph")
+        }
         
         public var style: GraphicEnumMetadata<Graphic.MorphType> = .init(value: .maximum)
         

@@ -1,3 +1,4 @@
+import Foundation
 import Spatial
 import CoreGraphics
 import PixelColor
@@ -6,6 +7,10 @@ extension CodableGraphic3D.Content.Shape {
     
     @GraphicMacro
     public final class Cone: ShapeContentGraphic3DProtocol {
+
+        public var docsResource: LocalizedStringResource? {
+            .ag("docs.graphic.content.shape.cone")
+        }
         
         public var axis: GraphicEnumMetadata<Graphic3D.Axis> = .init(value: .z)
         
