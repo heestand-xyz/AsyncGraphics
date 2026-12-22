@@ -25,6 +25,7 @@ public actor GraphicVideoRecorder: GraphicVideoRecordable {
         let input: AVAssetWriterInput
         let adaptor: AVAssetWriterInputPixelBufferAdaptor
         let url: URL
+        let hdr: Bool
     }
     var av: AV?
     
@@ -117,10 +118,18 @@ public actor GraphicVideoRecorder: GraphicVideoRecordable {
     
     public func start() throws {
         
-        guard av == nil else {
+        guard !recording, av == nil else {
             throw RecordError.alreadyStarted
         }
         
+        // A ProRes track has one color profile. Its first frame determines that profile.
+        if codec != .proRes {
+            av = try makeWriter(hdr: false)
+        }
+        recording = true
+    }
+
+    private func makeWriter(hdr: Bool) throws -> AV {
         let id = UUID().uuidString.split(separator: "-").first!
         let name: String = "AsyncGraphics_\(id).\(format.rawValue)"
         
@@ -141,25 +150,33 @@ public actor GraphicVideoRecorder: GraphicVideoRecordable {
             let bps: Int = kbps * 1_000
             settings[AVVideoCompressionPropertiesKey] = [AVVideoAverageBitRateKey: bps]
         }
+        if hdr {
+            settings[AVVideoColorPropertiesKey] = Self.hdrColorProperties
+        }
+        guard writer.canApply(outputSettings: settings, forMediaType: .video) else {
+            throw RecordError.writerFailed
+        }
         let input = AVAssetWriterInput(mediaType: .video, outputSettings: settings)
         input.expectsMediaDataInRealTime = true
         
+        guard writer.canAdd(input) else { throw RecordError.writerFailed }
         writer.add(input)
         
-        let adaptor = AVAssetWriterInputPixelBufferAdaptor(assetWriterInput: input, sourcePixelBufferAttributes: [
-            kCVPixelBufferPixelFormatTypeKey as String : Int(kCVPixelFormatType_32ARGB),
-            kCVPixelBufferWidthKey as String : resolution.width,
-            kCVPixelBufferHeightKey as String : resolution.height,
-        ])
-        
-        writer.startWriting()
+        var attributes: [String: Any] = [
+            kCVPixelBufferPixelFormatTypeKey as String: hdr ? kCVPixelFormatType_64RGBAHalf : kCVPixelFormatType_32BGRA,
+            kCVPixelBufferWidthKey as String: resolution.width,
+            kCVPixelBufferHeightKey as String: resolution.height
+        ]
+        if hdr {
+            attributes[kCVPixelBufferMetalCompatibilityKey as String] = true
+            attributes[kCVPixelBufferIOSurfacePropertiesKey as String] = [:] as [String: Any]
+        }
+        let adaptor = AVAssetWriterInputPixelBufferAdaptor(assetWriterInput: input, sourcePixelBufferAttributes: attributes)
+        guard writer.startWriting() else { throw writer.error ?? RecordError.writerFailed }
         writer.startSession(atSourceTime: .zero)
-        
-        av = AV(writer: writer, input: input, adaptor: adaptor, url: url)
-        
-        recording = true
+        return AV(writer: writer, input: input, adaptor: adaptor, url: url, hdr: hdr)
     }
-    
+
     public func append(graphic: Graphic) async throws {
         guard let fps else {
             throw RecordError.noFrameRateProvided
@@ -187,24 +204,29 @@ public actor GraphicVideoRecorder: GraphicVideoRecordable {
             appending = false
         }
         
-        guard let av: AV else {
-            throw RecordError.startNotCalled
-        }
-        
-        guard av.writer.status == .writing else {
-            throw RecordError.badWriterState(av.writer.status.rawValue, av.writer.error?.localizedDescription)
-        }
-        
         guard graphic.resolution == resolution else {
             throw RecordError.mismatchResolution
         }
-        
-        let graphic = try await graphic
-            .channelMix(red: .blue, blue: .red)
+        if av == nil {
+            #if os(visionOS)
+            av = try makeWriter(hdr: false)
+            #else
+            let highPrecision: Bool = graphic.bits == ._16 || graphic.bits == ._32
+            av = try makeWriter(hdr: codec.type == .proRes4444 && highPrecision)
+            #endif
+        }
+        guard let av else { throw RecordError.startNotCalled }
+        guard av.writer.status == .writing else {
+            throw RecordError.badWriterState(av.writer.status.rawValue, av.writer.error?.localizedDescription)
+        }
 
-        let pixelBuffer: CVPixelBuffer = try TextureMap.pixelBuffer(
-            texture: graphic.texture
-        )
+        let pixelBuffer: CVPixelBuffer
+        if av.hdr {
+            pixelBuffer = try Self.hdrPixelBuffer(for: graphic, adaptor: av.adaptor)
+        } else {
+            let bgra: Graphic = try await graphic.withBits(.bit8).channelMix(red: .blue, blue: .red)
+            pixelBuffer = try TextureMap.pixelBuffer(texture: bgra.texture)
+        }
 
         while !av.input.isReadyForMoreMediaData {
             guard recording, !stopping, self.av?.writer === av.writer else { throw CancellationError() }
@@ -242,8 +264,8 @@ public actor GraphicVideoRecorder: GraphicVideoRecordable {
             stopping = false
         }
         
-        guard let av: AV else {
-            throw RecordError.startNotCalled
+        guard let av else {
+            throw recording ? RecordError.noFramesRecorded : RecordError.startNotCalled
         }
         
         guard frameIndex > 0 else {

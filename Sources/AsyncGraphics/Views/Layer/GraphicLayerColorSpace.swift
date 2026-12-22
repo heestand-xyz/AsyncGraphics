@@ -20,7 +20,7 @@ enum GraphicLayerColorSpace {
     }
 
     /// Matches GraphicRepresentableView's XDR interpretation, including values above 1.
-    static func source(for graphic: Graphic, extendedDynamicRange: Bool) -> CGColorSpace {
+    nonisolated static func source(for graphic: Graphic, extendedDynamicRange: Bool) -> CGColorSpace {
         guard extendedDynamicRange else { return graphic.colorSpace.cgColorSpace }
         switch graphic.colorSpace {
         case .nonLinearSRGB:
