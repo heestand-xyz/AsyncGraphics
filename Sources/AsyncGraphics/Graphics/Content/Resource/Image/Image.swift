@@ -84,10 +84,16 @@ extension Graphic {
             }
             
             if colorSpace.isMonochrome {
+                let alpha: ColorChannel = switch texture.pixelFormat {
+                case .r8Unorm, .r8Unorm_srgb, .r16Unorm, .r16Float, .r32Float:
+                    .one
+                default:
+                    .green
+                }
                 graphic = try await graphic.channelMix(
                     green: .red,
                     blue: .red,
-                    alpha: .green
+                    alpha: alpha
                 )
                 .assignColorSpace(.sRGB)
             } else {
